@@ -1,8 +1,34 @@
+# Original corpus
 texts/
+
+# Unused manual labeling
+wealth_manual_labels.csv
+wealth_non_material_review.csv
+
 data/merchant_labeled_chunks.json
 models/w2v_full.bin.syn1neg.npy
 models/w2v_full.bin.wv.vectors.npy
 models/w2v_full.bin
+
+# Intermediate processing checkpoints
+ner_checkpoints/
+bert_checkpoints/
+
+# Large intermediate NLP outputs
+entities_raw.json
+wealth_embeddings.npy
+wealth_embedding_metadata.json
+wealth_entity_cooccurrences.json
+
+# Trained model artifacts
+*.joblib
+
+# Python environment
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

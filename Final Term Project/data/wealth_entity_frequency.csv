@@ -1,0 +1,8323 @@
+entity_label,entity_text,cooccurrence_count
+PERSON,citie,99
+PERSON,guiana,66
+PERSON,chan,63
+PERSON,king,62
+PERSON,law,58
+PERSON,john,52
+PERSON,turk,48
+PERSON,alexander,46
+PERSON,hee,46
+PERSON,plato,46
+PERSON,fez,46
+PERSON,charles,44
+PERSON,david,42
+PERSON,solomon,37
+PERSON,maiestie,37
+PERSON,barbary,36
+PERSON,knowne,34
+PERSON,abraham,33
+PERSON,councell,33
+PERSON,henry,32
+PERSON,kent,32
+PERSON,thomas,30
+PERSON,paul,29
+PERSON,atlas,29
+PERSON,chinois,28
+PERSON,philip,27
+PERSON,lawes,26
+PERSON,mervin,26
+PERSON,queene,25
+PERSON,francis,24
+PERSON,lambert,24
+PERSON,armie,23
+PERSON,genoa,23
+PERSON,al,23
+PERSON,wealth,23
+PERSON,cittie,22
+PERSON,generall,22
+PERSON,james,22
+PERSON,clergie,21
+PERSON,midas,21
+PERSON,countrie,20
+PERSON,tamerlan,20
+PERSON,kings,19
+PERSON,ovid,19
+PERSON,elizabeth,18
+PERSON,honour,18
+PERSON,soliman,18
+PERSON,william,17
+PERSON,edward,17
+PERSON,noah,17
+PERSON,god,16
+PERSON,minerva,16
+PERSON,bin,16
+PERSON,vorstius,16
+PERSON,selim,16
+PERSON,mahomet,15
+PERSON,osman,15
+PERSON,earle,15
+PERSON,peter,15
+PERSON,rice,15
+PERSON,scriptures,14
+PERSON,countrey,14
+PERSON,jove,14
+PERSON,venus,14
+PERSON,adam,14
+PERSON,kinsman,14
+PERSON,walter rauleigh,14
+PERSON,sabbath,14
+PERSON,walter,13
+PERSON,warre,13
+PERSON,psal,13
+PERSON,bush,13
+PERSON,jack,13
+PERSON,george,13
+PERSON,lycurgus,13
+PERSON,francis drake,13
+PERSON,jewel,13
+PERSON,bridges,13
+PERSON,siluer,13
+PERSON,ulster,13
+PERSON,ali,13
+PERSON,richard,12
+PERSON,rich,12
+PERSON,pompey,12
+PERSON,counsell,12
+PERSON,robin,12
+PERSON,colles,12
+PERSON,robert dudley,12
+PERSON,inga,12
+PERSON,fernandes,12
+PERSON,frank,12
+PERSON,aristotle,11
+PERSON,grace,11
+PERSON,order,11
+PERSON,citizens,11
+PERSON,ile,11
+PERSON,hundreth,11
+PERSON,augustus,11
+PERSON,mahumet,11
+PERSON,emanuel,11
+PERSON,barbin,11
+PERSON,gallien,11
+PERSON,bassa,11
+PERSON,noble,10
+PERSON,apostle,10
+PERSON,babylon,10
+PERSON,gospell,10
+PERSON,laird,10
+PERSON,martin,10
+PERSON,fergusius,10
+PERSON,phoenicia,10
+PERSON,brahmin,10
+PERSON,jesus christ,9
+PERSON,aesop,9
+PERSON,darius,9
+PERSON,alexandria,9
+PERSON,mary,9
+PERSON,alcoran,9
+PERSON,monkes,9
+PERSON,wherein,9
+PERSON,nai bessan,9
+PERSON,dido,9
+PERSON,senat,9
+PERSON,faith,9
+PERSON,king henry,9
+PERSON,brandis,9
+PERSON,don john,9
+PERSON,michael,9
+PERSON,brittany,9
+PERSON,bantam,9
+PERSON,lyma,9
+PERSON,mustafa,9
+PERSON,polypus,8
+PERSON,nero,8
+PERSON,statutes,8
+PERSON,pallace,8
+PERSON,greekes,8
+PERSON,euerie one,8
+PERSON,genoueses,8
+PERSON,germanie,8
+PERSON,diana,8
+PERSON,adad,8
+PERSON,wit,8
+PERSON,thou,8
+PERSON,cressus,8
+PERSON,loue,8
+PERSON,art,8
+PERSON,antichrist,8
+PERSON,knoweth,8
+PERSON,fighig,8
+PERSON,joseph,8
+PERSON,niger,8
+PERSON,omar,8
+PERSON,barwick,8
+PERSON,hyde,8
+PERSON,assapano,8
+PERSON,welter,8
+PERSON,pisa,8
+PERSON,cicala bassa,8
+PERSON,asmulin,8
+PERSON,cublai,8
+PERSON,chapman,8
+PERSON,sergius,8
+PERSON,raga gaginat,8
+PERSON,musco,8
+PERSON,¦,8
+PERSON,goa,8
+PERSON,jesus,7
+PERSON,wolf,7
+PERSON,homer,7
+PERSON,haman,7
+PERSON,senatours,7
+PERSON,gospel,7
+PERSON,againe,7
+PERSON,barbarossa,7
+PERSON,falleth,7
+PERSON,pontanus,7
+PERSON,desireth,7
+PERSON,artificers,7
+PERSON,iuno,7
+PERSON,queene elizabeth,7
+PERSON,keepeth,7
+PERSON,testecana,7
+PERSON,bishops,7
+PERSON,ruth,7
+PERSON,majesty,7
+PERSON,euerie,7
+PERSON,sheepe,7
+PERSON,honor,7
+PERSON,iupiter,7
+PERSON,cotulossa,7
+PERSON,bread,7
+PERSON,matthew,7
+PERSON,mat,6
+PERSON,simon,6
+PERSON,verona,6
+PERSON,corfou,6
+PERSON,pope,6
+PERSON,monarchie,6
+PERSON,prometheus,6
+PERSON,leo,6
+PERSON,flora,6
+PERSON,horace,6
+PERSON,phaeton,6
+PERSON,giueth,6
+PERSON,cotton,6
+PERSON,robert,6
+PERSON,nicholas,6
+PERSON,samuel,6
+PERSON,normandy,6
+PERSON,dauid,6
+PERSON,ioseph,6
+PERSON,mistris,6
+PERSON,hammare,6
+PERSON,amirsileh,6
+PERSON,ichmin,6
+PERSON,annan,6
+PERSON,charles the,6
+PERSON,bellowmound,6
+PERSON,goatfield hill,6
+PERSON,lithgow,6
+PERSON,navarre,6
+PERSON,kenneth,6
+PERSON,wallace bruce,6
+PERSON,pindus permessis,6
+PERSON,delphian bay,6
+PERSON,leander,6
+PERSON,b^t,6
+PERSON,kingstreete,6
+PERSON,jack thome,6
+PERSON,earl knight,6
+PERSON,mahometan ley,6
+PERSON,russia lituan,6
+PERSON,lynx,6
+PERSON,gabelle,6
+PERSON,wallace,6
+PERSON,bailie,6
+PERSON,archdeane,6
+PERSON,commisser,6
+PERSON,leith inchkeith,6
+PERSON,tay,6
+PERSON,menstrie,6
+PERSON,consuls,6
+PERSON,pescaro,6
+PERSON,missen,6
+PERSON,francisco lopez,6
+PERSON,martin a spaniard,6
+PERSON,manoa,6
+PERSON,morequito,6
+PERSON,tribes,6
+PERSON,tyrus,6
+PERSON,esclamart,6
+PERSON,goham,6
+PERSON,bandus,6
+PERSON,desmond,6
+PERSON,earl,6
+PERSON,gothia,6
+PERSON,ditmarcia,6
+PERSON,borussia,6
+PERSON,andrew,6
+PERSON,ciuill,6
+PERSON,turret,6
+PERSON,caismi,6
+PERSON,fredrick,6
+PERSON,galli,6
+PERSON,guascar,6
+PERSON,messiah,6
+PERSON,lahor,6
+PERSON,volga,6
+PERSON,lawe,6
+PERSON,rom,6
+PERSON,achien,6
+PERSON,javan,6
+PERSON,cossero,6
+PERSON,muscovite,6
+PERSON,russ,6
+PERSON,solamon,5
+PERSON,daniel,5
+PERSON,thomas smith,5
+PERSON,sacraments,5
+PERSON,heathen,5
+PERSON,civill,5
+PERSON,heathens,5
+PERSON,vsurer,5
+PERSON,gouernours,5
+PERSON,italie,5
+PERSON,maximilian,5
+PERSON,bee taken,5
+PERSON,lorraine,5
+PERSON,lucian,5
+PERSON,proserpina,5
+PERSON,aurora,5
+PERSON,wanteth,5
+PERSON,prophet,5
+PERSON,idolatrie,5
+PERSON,metropolis,5
+PERSON,friers,5
+PERSON,nobleman,5
+PERSON,proiect,5
+PERSON,pharaoh,5
+PERSON,joseph scaliger,5
+PERSON,lewis,5
+PERSON,musicke,5
+PERSON,warres,5
+PERSON,shippes,5
+PERSON,epaminondas,5
+PERSON,bardeoa,5
+PERSON,inn,5
+PERSON,pedro,5
+PERSON,ormuz,5
+PERSON,reader,5
+PERSON,cyrus,5
+PERSON,cannae,5
+PERSON,fro^,5
+PERSON,palestina,5
+PERSON,iosephus,5
+PERSON,bookes,5
+PERSON,lordships,5
+PERSON,denmarke,5
+PERSON,clarissa,5
+PERSON,bertran,5
+PERSON,solyman,5
+PERSON,mac,5
+PERSON,shall,5
+PERSON,hanno,5
+PERSON,reason,5
+PERSON,caesarea,5
+PERSON,gazara,5
+PERSON,selden,5
+PERSON,smith,5
+PERSON,rachel,5
+PERSON,maune,5
+PERSON,hawkins,5
+PERSON,worlds,5
+PERSON,subiects,5
+PERSON,goddesse,5
+PERSON,aitao,5
+PERSON,hien,5
+PERSON,wichida,5
+PERSON,charybdis,4
+PERSON,lucre,4
+PERSON,austin,4
+PERSON,robert earl,4
+PERSON,rhine,4
+PERSON,corne,4
+PERSON,writers,4
+PERSON,runne,4
+PERSON,monasterie,4
+PERSON,treasurer,4
+PERSON,armour,4
+PERSON,marriners,4
+PERSON,victor,4
+PERSON,souldier,4
+PERSON,alreadie,4
+PERSON,turke,4
+PERSON,wherein hee,4
+PERSON,marquis,4
+PERSON,whereof hee,4
+PERSON,contaren,4
+PERSON,baily,4
+PERSON,bailiffes,4
+PERSON,reporteth,4
+PERSON,astraea,4
+PERSON,minos,4
+PERSON,latona,4
+PERSON,geryon,4
+PERSON,aesculapius,4
+PERSON,daphne,4
+PERSON,clymene,4
+PERSON,battus,4
+PERSON,merchants,4
+PERSON,godlinesse,4
+PERSON,yea,4
+PERSON,drinke,4
+PERSON,soules,4
+PERSON,vertues,4
+PERSON,zaed-cawn,4
+PERSON,greeke,4
+PERSON,crassus,4
+PERSON,ladie,4
+PERSON,thinke,4
+PERSON,gentleman,4
+PERSON,saint paul,4
+PERSON,outward peace,4
+PERSON,outward blessings,4
+PERSON,societies,4
+PERSON,sabra,4
+PERSON,leon,4
+PERSON,ciro,4
+PERSON,souldiores,4
+PERSON,isaac,4
+PERSON,john leo,4
+PERSON,zibibbo,4
+PERSON,marie,4
+PERSON,don diego,4
+PERSON,romains,4
+PERSON,thome will,4
+PERSON,dick,4
+PERSON,messinger,4
+PERSON,faillie,4
+PERSON,earl lord,4
+PERSON,gallowedian nage consort,4
+PERSON,consull,4
+PERSON,anniball,4
+PERSON,mela,4
+PERSON,hugh willoughby,4
+PERSON,martin forbisher,4
+PERSON,satin damask,4
+PERSON,amana,4
+PERSON,bereo,4
+PERSON,guina,4
+PERSON,domingo,4
+PERSON,anthony bereo,4
+PERSON,vsurie,4
+PERSON,gouernement,4
+PERSON,gardiner,4
+PERSON,king edward,4
+PERSON,granado,4
+PERSON,roger williams,4
+PERSON,haven,4
+PERSON,frederick the,4
+PERSON,popedome,4
+PERSON,sathan,4
+PERSON,ferdinand,4
+PERSON,fiorenza,4
+PERSON,suecia,4
+PERSON,thomas bodley,4
+PERSON,maurice,4
+PERSON,callias,4
+PERSON,al manner,4
+PERSON,anselme,4
+PERSON,alban,4
+PERSON,hope,4
+PERSON,dola,4
+PERSON,dyasares,4
+PERSON,gadisa,4
+PERSON,java molucca,4
+PERSON,cambaia bengala,4
+PERSON,botscay,4
+PERSON,pesth,4
+PERSON,larissa,4
+PERSON,tigranes,4
+PERSON,masabner,4
+PERSON,iblinus,4
+PERSON,tamor,4
+PERSON,chapar,4
+PERSON,echebar,4
+PERSON,amat^,4
+PERSON,babelmandel camaran,4
+PERSON,muley sheck,4
+PERSON,meroe,4
+PERSON,john mandevill,4
+PERSON,john dwelling,4
+PERSON,acosta,4
+PERSON,quivira,4
+PERSON,quinbaya,4
+PERSON,chica,4
+PERSON,hernando gonzalo john,4
+PERSON,pori,4
+PERSON,juan de la torre,4
+PERSON,solinus,4
+PERSON,diodorus,4
+PERSON,summarie,4
+PERSON,lycia,4
+PERSON,ramus,4
+PERSON,lewis de urreta,4
+PERSON,apella,4
+PERSON,cabasomi bassa,4
+PERSON,amato,4
+PERSON,lerius,4
+PERSON,de quiros,4
+PERSON,sands,4
+PERSON,christopher carter,4
+PERSON,barkley,4
+PERSON,hisiam,4
+PERSON,muslimas,4
+PERSON,treasurie,4
+PERSON,hath,4
+PERSON,affrica,4
+PERSON,reuerence,4
+PERSON,salomon,4
+PERSON,kilkenny,4
+PERSON,barry,4
+PERSON,forrest,4
+PERSON,lady,4
+PERSON,geometricall,4
+PERSON,seminarie,4
+PERSON,cadiz,4
+PERSON,clyn,4
+PERSON,cotten,4
+PERSON,ranna,4
+PERSON,sophia,4
+PERSON,marco,4
+PERSON,haython,4
+PERSON,alhacen,4
+PERSON,og,4
+PERSON,moscovite,4
+PERSON,cazan,4
+PERSON,chaem,4
+PERSON,john barkley,4
+PERSON,mustapha,4
+PERSON,raven harpy,3
+PERSON,joseph david daniel,3
+PERSON,deut,3
+PERSON,lorde,3
+PERSON,hardwick william cavendishe sv,3
+PERSON,su,3
+PERSON,james earl,3
+PERSON,sauley james,3
+PERSON,henry earl,3
+PERSON,mordant,3
+PERSON,norwich,3
+PERSON,ornaments,3
+PERSON,castles,3
+PERSON,monarch,3
+PERSON,jewes,3
+PERSON,hitherto,3
+PERSON,gore,3
+PERSON,nabal,3
+PERSON,cap,3
+PERSON,zara,3
+PERSON,saint marke,3
+PERSON,hauen,3
+PERSON,garrison,3
+PERSON,tuscanie,3
+PERSON,gritti,3
+PERSON,therein,3
+PERSON,aiax,3
+PERSON,captaine,3
+PERSON,christian king,3
+PERSON,gaunt,3
+PERSON,scaliger,3
+PERSON,vesta,3
+PERSON,leucothoe,3
+PERSON,easterne,3
+PERSON,liberalitie,3
+PERSON,heauens,3
+PERSON,vntill,3
+PERSON,summe,3
+PERSON,giue,3
+PERSON,margaret,3
+PERSON,crates,3
+PERSON,tyre,3
+PERSON,lib,3
+PERSON,vnderstandeth,3
+PERSON,bona,3
+PERSON,annoto,3
+PERSON,zeale,3
+PERSON,treason,3
+PERSON,abbas,3
+PERSON,duke,3
+PERSON,marcus crassus,3
+PERSON,gardens,3
+PERSON,sesostris,3
+PERSON,gentrie,3
+PERSON,beautie,3
+PERSON,soueraigne,3
+PERSON,saul,3
+PERSON,acknowledge,3
+PERSON,kith,3
+PERSON,alexander severus,3
+PERSON,berwick,3
+PERSON,mary priest,3
+PERSON,herod,3
+PERSON,bane,3
+PERSON,counsellours,3
+PERSON,peters,3
+PERSON,englands,3
+PERSON,respecteth,3
+PERSON,atheisme,3
+PERSON,magistracy,3
+PERSON,treasures,3
+PERSON,defendeth,3
+PERSON,hea,3
+PERSON,abdul mumen,3
+PERSON,raisin fig,3
+PERSON,bernussi,3
+PERSON,hutman,3
+PERSON,hutman govern,3
+PERSON,abundance,3
+PERSON,castellan,3
+PERSON,potossi,3
+PERSON,alle,3
+PERSON,cataya,3
+PERSON,anthony,3
+PERSON,pius,3
+PERSON,don sebastian,3
+PERSON,aristocratie,3
+PERSON,sylla,3
+PERSON,wasteth,3
+PERSON,euerie mans,3
+PERSON,kitchin,3
+PERSON,shires,3
+PERSON,shire,3
+PERSON,nobles,3
+PERSON,meruins,3
+PERSON,jacob,3
+PERSON,oliver,3
+PERSON,baucamont,3
+PERSON,henry the,3
+PERSON,knowledge,3
+PERSON,exceeding,3
+PERSON,death,3
+PERSON,sarazins,3
+PERSON,clement,3
+PERSON,sienna,3
+PERSON,yuogh,3
+PERSON,oswyllivan,3
+PERSON,cahir,3
+PERSON,mac genis,3
+PERSON,loughfoyle,3
+PERSON,arthur,3
+PERSON,lie sluggish,3
+PERSON,finmark norway gothia,3
+PERSON,finmark,3
+PERSON,plaise,3
+PERSON,bodick,3
+PERSON,schonlandia,3
+PERSON,roschild,3
+PERSON,flensburg,3
+PERSON,lubeck,3
+PERSON,elsenar,3
+PERSON,vilna,3
+PERSON,daniske,3
+PERSON,chur,3
+PERSON,linghen limbrough,3
+PERSON,walkenbrough,3
+PERSON,vtrecht,3
+PERSON,zutphan nimmenghen stonwicke bredaw hulst steneberg,3
+PERSON,amsterdam,3
+PERSON,dort,3
+PERSON,enchusen,3
+PERSON,gaslhausen,3
+PERSON,possidonio,3
+PERSON,vsurers,3
+PERSON,greeks,3
+PERSON,subsidie,3
+PERSON,canaan,3
+PERSON,harpe,3
+PERSON,croesus,3
+PERSON,nay,3
+PERSON,woe,3
+PERSON,ralph,3
+PERSON,ephes,3
+PERSON,prou,3
+PERSON,whom,3
+PERSON,etoliens,3
+PERSON,gouernments,3
+PERSON,edith,3
+PERSON,edgar,3
+PERSON,ammon,3
+PERSON,bengeoin aloe,3
+PERSON,abu homar,3
+PERSON,mangi,3
+PERSON,pequin,3
+PERSON,ramusio,3
+PERSON,char,3
+PERSON,peloponnesus,3
+PERSON,mony,3
+PERSON,magazin,3
+PERSON,patron,3
+PERSON,duell,3
+PERSON,cod,3
+PERSON,behold,3
+PERSON,lay,3
+PERSON,englishmen,3
+PERSON,simon sturteuant,3
+PERSON,children,3
+PERSON,bee giuen,3
+PERSON,nicolas,3
+PERSON,mariners,3
+PERSON,ancients,3
+PERSON,scepter,3
+PERSON,physicke,3
+PERSON,genoua,3
+PERSON,cambaia,3
+PERSON,galilee,3
+PERSON,learning,3
+PERSON,don quixote,3
+PERSON,azores,3
+PERSON,rumos,3
+PERSON,achen,3
+PERSON,fluke,3
+PERSON,kasimir,3
+PERSON,padasha,3
+PERSON,selimsha,3
+PERSON,aranna,3
+PERSON,selim padasha,3
+PERSON,palankine,3
+PERSON,lyon,3
+PERSON,amadanar,3
+PERSON,cabul moldun,3
+PERSON,emerald aloe eshem,3
+PERSON,zidda,3
+PERSON,dabull,3
+PERSON,sword,3
+PERSON,coronne,3
+PERSON,mocha,3
+PERSON,itraripia,3
+PERSON,cadige,3
+PERSON,marcos,3
+PERSON,frenoiama,3
+PERSON,oneeko,3
+PERSON,galga,3
+PERSON,antonio,3
+PERSON,juan de fuca thomas,3
+PERSON,brigges,3
+PERSON,anne,3
+PERSON,judas,3
+PERSON,rouen,3
+PERSON,fayall,3
+PERSON,vumba,3
+PERSON,divan,3
+PERSON,vizier,3
+PERSON,huzein bassa,3
+PERSON,spaheis,3
+PERSON,capiaga,3
+PERSON,politicall law,3
+PERSON,lawfull,3
+PERSON,hydra,2
+PERSON,seneca,2
+PERSON,greedy gape,2
+PERSON,joseph david,2
+PERSON,jay tell,2
+PERSON,beauer,2
+PERSON,farmer,2
+PERSON,hanniball,2
+PERSON,danvers,2
+PERSON,granger,2
+PERSON,muskry charles,2
+PERSON,tower,2
+PERSON,laurens de medicis,2
+PERSON,cosimo,2
+PERSON,disciples,2
+PERSON,saviour,2
+PERSON,temporall,2
+PERSON,outward pomp,2
+PERSON,sion,2
+PERSON,eph,2
+PERSON,ravenna,2
+PERSON,governour,2
+PERSON,canturburie,2
+PERSON,duke valentin,2
+PERSON,vrso,2
+PERSON,authours,2
+PERSON,deposito,2
+PERSON,candie,2
+PERSON,majestie,2
+PERSON,carrario,2
+PERSON,masse,2
+PERSON,venetian common-wealth,2
+PERSON,luquois,2
+PERSON,pascalis maripietro,2
+PERSON,maid,2
+PERSON,neuerthelesse hee,2
+PERSON,germaines,2
+PERSON,king francis,2
+PERSON,antonio grimani,2
+PERSON,cardinall dominico,2
+PERSON,republick,2
+PERSON,cuntrey,2
+PERSON,wel content,2
+PERSON,duke guy,2
+PERSON,gonzaga,2
+PERSON,the catholick king,2
+PERSON,wee,2
+PERSON,pyrates,2
+PERSON,bee giuen or,2
+PERSON,induceth,2
+PERSON,consisteth,2
+PERSON,vniteth mens minds,2
+PERSON,stewards,2
+PERSON,lawefull prince,2
+PERSON,pelopidas,2
+PERSON,agesilaus,2
+PERSON,zephyrus,2
+PERSON,strawberry apple,2
+PERSON,phoedrus timoeus,2
+PERSON,clotho,2
+PERSON,thetis,2
+PERSON,varro,2
+PERSON,lucretius,2
+PERSON,sisyphus,2
+PERSON,elara,2
+PERSON,hercules,2
+PERSON,laomedon,2
+PERSON,pytho,2
+PERSON,phaetusa,2
+PERSON,spitefu murder,2
+PERSON,apollo,2
+PERSON,apollo mercury,2
+PERSON,diana elpinus,2
+PERSON,juno,2
+PERSON,mulciber,2
+PERSON,virgil 4,2
+PERSON,minerva vulcan,2
+PERSON,virgin,2
+PERSON,athens,2
+PERSON,priapus,2
+PERSON,lactantius,2
+PERSON,thales,2
+PERSON,forsaken,2
+PERSON,hart,2
+PERSON,strength,2
+PERSON,turwin,2
+PERSON,africke,2
+PERSON,atabalipa,2
+PERSON,duchie,2
+PERSON,parts,2
+PERSON,maketh,2
+PERSON,phil,2
+PERSON,steward,2
+PERSON,fables,2
+PERSON,sweet,2
+PERSON,bias,2
+PERSON,gift,2
+PERSON,deum,2
+PERSON,gourd,2
+PERSON,councellor,2
+PERSON,hee setteth,2
+PERSON,katherine,2
+PERSON,ptolomey king,2
+PERSON,enemie,2
+PERSON,neptunes,2
+PERSON,valerius maximus,2
+PERSON,hurteth,2
+PERSON,misliketh,2
+PERSON,countrey doth,2
+PERSON,iuan vasilowich,2
+PERSON,counsailours,2
+PERSON,russes,2
+PERSON,william smith,2
+PERSON,pride,2
+PERSON,lie kiss,2
+PERSON,ruth make,2
+PERSON,shine moon,2
+PERSON,walter raleigh,2
+PERSON,platana,2
+PERSON,carriman barratta,2
+PERSON,nebuchadnezzar,2
+PERSON,infidell,2
+PERSON,augustus caesar,2
+PERSON,knaue,2
+PERSON,buzzar,2
+PERSON,scilla,2
+PERSON,pearle,2
+PERSON,mahobet,2
+PERSON,ihen thouz,2
+PERSON,spoyle,2
+PERSON,zaed,2
+PERSON,shash,2
+PERSON,christopher columbus,2
+PERSON,friuli,2
+PERSON,burgundie,2
+PERSON,lacedaemon,2
+PERSON,oracle,2
+PERSON,andirene,2
+PERSON,perseus,2
+PERSON,pelagia antiochena,2
+PERSON,renowne,2
+PERSON,bloud,2
+PERSON,starres,2
+PERSON,lucifer,2
+PERSON,shippe,2
+PERSON,abimelech,2
+PERSON,aliens,2
+PERSON,preacher,2
+PERSON,abel,2
+PERSON,england,2
+PERSON,henry 3,2
+PERSON,john chastel,2
+PERSON,philippus augustus,2
+PERSON,york,2
+PERSON,wiltshire,2
+PERSON,devonshire,2
+PERSON,james god,2
+PERSON,achitophel,2
+PERSON,elders,2
+PERSON,wine,2
+PERSON,hos,2
+PERSON,raleana,2
+PERSON,gentile,2
+PERSON,diuine plato,2
+PERSON,saint peter,2
+PERSON,beene hitherto,2
+PERSON,greeeke,2
+PERSON,dionysius halicarnassaeus,2
+PERSON,nobilitie,2
+PERSON,preserueth,2
+PERSON,receiueth,2
+PERSON,riot,2
+PERSON,harel,2
+PERSON,shun eschew,2
+PERSON,thracia nicolas,2
+PERSON,philipp viconte,2
+PERSON,venecia,2
+PERSON,francisco carmanola,2
+PERSON,gencono,2
+PERSON,achab,2
+PERSON,cajo lucio,2
+PERSON,pesenio,2
+PERSON,spinola,2
+PERSON,marquis de pescora,2
+PERSON,pedro conde de feria,2
+PERSON,souldieres,2
+PERSON,don,2
+PERSON,africano aniball,2
+PERSON,devihubaidulla,2
+PERSON,fessan,2
+PERSON,hali,2
+PERSON,hascora,2
+PERSON,maroco abraham,2
+PERSON,tesevon tesevon,2
+PERSON,guadelhabid,2
+PERSON,ilbernus,2
+PERSON,zuair,2
+PERSON,benigeber,2
+PERSON,aseis,2
+PERSON,barbaria,2
+PERSON,threescore mile,2
+PERSON,mesila mesila,2
+PERSON,farcala,2
+PERSON,abuhinan,2
+PERSON,chasair,2
+PERSON,meszab,2
+PERSON,berdeoa berdeoa,2
+PERSON,alguechet,2
+PERSON,meshudi,2
+PERSON,joseph king,2
+PERSON,abuacre,2
+PERSON,izchia izchia,2
+PERSON,gualata,2
+PERSON,sungai,2
+PERSON,maiz,2
+PERSON,gheneoa,2
+PERSON,genni,2
+PERSON,ghinea,2
+PERSON,soni heli,2
+PERSON,izchia,2
+PERSON,soni heli izchia,2
+PERSON,sepulchre,2
+PERSON,ichmin ichmin,2
+PERSON,hugiun,2
+PERSON,toroa maticuo boro monomotapa cafati,2
+PERSON,sena cephala,2
+PERSON,eutiches,2
+PERSON,don emanuel,2
+PERSON,francisco,2
+PERSON,don alvaro,2
+PERSON,captains,2
+PERSON,africk,2
+PERSON,capitains,2
+PERSON,timaeus,2
+PERSON,democratie,2
+PERSON,almightie,2
+PERSON,judas kiss,2
+PERSON,drumfreis,2
+PERSON,sparta,2
+PERSON,aeneas,2
+PERSON,seniours,2
+PERSON,agis,2
+PERSON,romane empire,2
+PERSON,messias,2
+PERSON,affricke,2
+PERSON,macedonie,2
+PERSON,sauiours,2
+PERSON,aristocratia,2
+PERSON,theseus,2
+PERSON,don sebastiano,2
+PERSON,paulo,2
+PERSON,coanza,2
+PERSON,mani,2
+PERSON,chitangas,2
+PERSON,winne,2
+PERSON,cynthia,2
+PERSON,william haukins,2
+PERSON,john haukins,2
+PERSON,john haukins sr,2
+PERSON,john three,2
+PERSON,carthagena,2
+PERSON,john vllua,2
+PERSON,john four,2
+PERSON,sca,2
+PERSON,bourchers,2
+PERSON,martins,2
+PERSON,thomas cavendish,2
+PERSON,decreaseth,2
+PERSON,bill,2
+PERSON,banke,2
+PERSON,equalitie,2
+PERSON,prouerbe,2
+PERSON,gregorie,2
+PERSON,euerie common-wealth,2
+PERSON,euerie subiect,2
+PERSON,plinie,2
+PERSON,licinius,2
+PERSON,cardinall,2
+PERSON,queene katherine,2
+PERSON,noblemen,2
+PERSON,christopher,2
+PERSON,frier buil,2
+PERSON,bartholomew colombus,2
+PERSON,ocama,2
+PERSON,saint lucar de barameda,2
+PERSON,cabo anegado,2
+PERSON,venecuela coquibocoa,2
+PERSON,darien,2
+PERSON,moore,2
+PERSON,redoundeth,2
+PERSON,attendeth,2
+PERSON,brittaine,2
+PERSON,pyrats,2
+PERSON,dukes,2
+PERSON,mart,2
+PERSON,scorpow,2
+PERSON,progenie,2
+PERSON,the citie of valentia,2
+PERSON,hee sheweth,2
+PERSON,corbeus,2
+PERSON,darts,2
+PERSON,henry king,2
+PERSON,proud,2
+PERSON,looketh daily,2
+PERSON,antwerpe,2
+PERSON,cittie william beuckelens,2
+PERSON,franci,2
+PERSON,embden,2
+PERSON,artes,2
+PERSON,adolphus a count,2
+PERSON,charles martell,2
+PERSON,aeneas silvius,2
+PERSON,virginopolis,2
+PERSON,lipsia,2
+PERSON,casimirus king,2
+PERSON,savona,2
+PERSON,library,2
+PERSON,mechanick arts,2
+PERSON,doge,2
+PERSON,spaniards,2
+PERSON,walls,2
+PERSON,bulwarks,2
+PERSON,valentine,2
+PERSON,jacob come,2
+PERSON,jacob from,2
+PERSON,alcheron,2
+PERSON,kin^,2
+PERSON,wa^,2
+PERSON,florion,2
+PERSON,successor,2
+PERSON,wherof,2
+PERSON,murray,2
+PERSON,cruthneus,2
+PERSON,monke,2
+PERSON,mark,2
+PERSON,valy,2
+PERSON,arezzo produce quick,2
+PERSON,peter aretine,2
+PERSON,ferdinando,2
+PERSON,alexander de medicis,2
+PERSON,charles capelli,2
+PERSON,gerald earl,2
+PERSON,mac gennis,2
+PERSON,james mac,2
+PERSON,surley,2
+PERSON,duffren,2
+PERSON,essex,2
+PERSON,galloway,2
+PERSON,hugh,2
+PERSON,aulus gellius,2
+PERSON,rose,2
+PERSON,bohemia,2
+PERSON,brunswick,2
+PERSON,luther,2
+PERSON,bipenne,2
+PERSON,basil,2
+PERSON,dooth,2
+PERSON,tradesman,2
+PERSON,ragusi,2
+PERSON,whereof,2
+PERSON,galles,2
+PERSON,tabret,2
+PERSON,luk,2
+PERSON,pearles,2
+PERSON,abbeyes,2
+PERSON,drones,2
+PERSON,vayn,2
+PERSON,iesuits,2
+PERSON,nature,2
+PERSON,luke,2
+PERSON,thirde,2
+PERSON,king salomon,2
+PERSON,diuel,2
+PERSON,euerie particular,2
+PERSON,al togeather,2
+PERSON,sara,2
+PERSON,pietie,2
+PERSON,outward things,2
+PERSON,gentlewoman,2
+PERSON,iob,2
+PERSON,simonides,2
+PERSON,zeno,2
+PERSON,agathocles,2
+PERSON,cattell,2
+PERSON,choller,2
+PERSON,capitall,2
+PERSON,godwin,2
+PERSON,ethelburg,2
+PERSON,alfrith,2
+PERSON,benedict,2
+PERSON,besoe,2
+PERSON,prayer,2
+PERSON,glorie,2
+PERSON,niniveh,2
+PERSON,calah,2
+PERSON,eeros,2
+PERSON,diod,2
+PERSON,medan,2
+PERSON,dan,2
+PERSON,jos,2
+PERSON,king son,2
+PERSON,alexander alexandro,2
+PERSON,abdalmutalef,2
+PERSON,sirvan,2
+PERSON,hassan bassa,2
+PERSON,bagdat,2
+PERSON,basla,2
+PERSON,maeander,2
+PERSON,mameluke turk,2
+PERSON,armenia colchis,2
+PERSON,abdimelecs,2
+PERSON,marvan asmulin,2
+PERSON,marvan,2
+PERSON,bagadet,2
+PERSON,carbauda,2
+PERSON,panquin,2
+PERSON,perera,2
+PERSON,ragnahil,2
+PERSON,assle,2
+PERSON,ptolomai traiani,2
+PERSON,alkeid azus,2
+PERSON,etina,2
+PERSON,sally alcazar,2
+PERSON,boferis,2
+PERSON,abdela,2
+PERSON,ben abdela,2
+PERSON,ben abdala,2
+PERSON,garciasab,2
+PERSON,james-towne,2
+PERSON,marco de nisa,2
+PERSON,anzerma,2
+PERSON,de quir,2
+PERSON,peter ferdinandez de quir,2
+PERSON,picarro,2
+PERSON,guascars,2
+PERSON,diodorus f f diod,2
+PERSON,maiedan mas,2
+PERSON,lupus,2
+PERSON,k k vict,2
+PERSON,fulcherius,2
+PERSON,robert duke,2
+PERSON,libanus,2
+PERSON,cellin,2
+PERSON,gasparo balbi,2
+PERSON,william parry,2
+PERSON,kin,2
+PERSON,g son,2
+PERSON,linschoten z,2
+PERSON,alexander ab alexandro,2
+PERSON,jeremy,2
+PERSON,saracene,2
+PERSON,sciarfeddin,2
+PERSON,caito,2
+PERSON,ismaelite,2
+PERSON,adega,2
+PERSON,hulert,2
+PERSON,nestorian pelagian,2
+PERSON,timariot timariot,2
+PERSON,azapi,2
+PERSON,achingi,2
+PERSON,boot sword,2
+PERSON,beglerbeg,2
+PERSON,visier bassa,2
+PERSON,mogol,2
+PERSON,la nove,2
+PERSON,cybelle,2
+PERSON,gyraldus,2
+PERSON,patarus,2
+PERSON,cilicia,2
+PERSON,diana pergaea,2
+PERSON,chersonessus,2
+PERSON,berosus lib,2
+PERSON,berosus noah,2
+PERSON,armenia,2
+PERSON,aretia,2
+PERSON,mamuluke turk,2
+PERSON,maruan asmulin,2
+PERSON,maruan,2
+PERSON,benjamin tudelensis,2
+PERSON,bathu,2
+PERSON,carbanda,2
+PERSON,tarik,2
+PERSON,thebeth,2
+PERSON,jaci,2
+PERSON,venetian k k,2
+PERSON,candahar,2
+PERSON,giocorat,2
+PERSON,volga yaic,2
+PERSON,chesel,2
+PERSON,john newbury,2
+PERSON,bagdet,2
+PERSON,danubius,2
+PERSON,tibullus,2
+PERSON,traiani,2
+PERSON,interpreter,2
+PERSON,ammonius,2
+PERSON,origen,2
+PERSON,damascius,2
+PERSON,osymandua,2
+PERSON,hamet ben abdela,2
+PERSON,james town,2
+PERSON,rapahannock f f will,2
+PERSON,cievic,2
+PERSON,cusco g g guaynacapa,2
+PERSON,caximalca,2
+PERSON,chicha,2
+PERSON,john ellis,2
+PERSON,richard hawkins,2
+PERSON,alexandro,2
+PERSON,john ponce,2
+PERSON,boriquen,2
+PERSON,phedorowicz nagoy,2
+PERSON,elesius bomelius bomelius,2
+PERSON,sollavetzcoy,2
+PERSON,cafan,2
+PERSON,juan vassilewich,2
+PERSON,knez andrew,2
+PERSON,hartique magnus,2
+PERSON,elona,2
+PERSON,charewich,2
+PERSON,juan sherimitten,2
+PERSON,knez pheodor curakin,2
+PERSON,juan chiglicone,2
+PERSON,charrewich juan,2
+PERSON,callecut,2
+PERSON,fangam,2
+PERSON,amir,2
+PERSON,balcaa,2
+PERSON,muavi,2
+PERSON,aijsia,2
+PERSON,abubecr,2
+PERSON,mushaf,2
+PERSON,heg,2
+PERSON,abdalla,2
+PERSON,abulabbas,2
+PERSON,chalifa,2
+PERSON,bagras,2
+PERSON,daehar,2
+PERSON,corrah,2
+PERSON,armadlla,2
+PERSON,monardus,2
+PERSON,carapana,2
+PERSON,wacarima,2
+PERSON,oreiones,2
+PERSON,epuremei,2
+PERSON,bee vnderstood,2
+PERSON,achaia,2
+PERSON,herein,2
+PERSON,rest,2
+PERSON,pastours,2
+PERSON,genoa merchants,2
+PERSON,leghorne,2
+PERSON,abra∣ham,2
+PERSON,seem,2
+PERSON,vulgar,2
+PERSON,birth,2
+PERSON,milt,2
+PERSON,wher,2
+PERSON,bereaue,2
+PERSON,pegu,2
+PERSON,siam,2
+PERSON,synod,2
+PERSON,will s,2
+PERSON,founder,2
+PERSON,mo∣ney,2
+PERSON,royall treasures,2
+PERSON,ibrahin,2
+PERSON,bas¦,2
+PERSON,wherein hee liue's,2
+PERSON,num,2
+PERSON,haue,2
+PERSON,rob,2
+PERSON,scholler,2
+PERSON,portugales,2
+PERSON,ling,2
+PERSON,findeth wealth,2
+PERSON,david saith,2
+PERSON,henrie,2
+PERSON,richard duke,2
+PERSON,edwards,2
+PERSON,searcheth euery,2
+PERSON,proceeded,2
+PERSON,darke,2
+PERSON,euening,2
+PERSON,euen,2
+PERSON,retaylers,2
+PERSON,hirelings,2
+PERSON,bringeth,2
+PERSON,robert parsons,2
+PERSON,de legibus,2
+PERSON,lambe,2
+PERSON,euer bin,2
+PERSON,lent,2
+PERSON,vnto the roman,2
+PERSON,grow,2
+PERSON,vs'd,2
+PERSON,mogull,2
+PERSON,fame,2
+PERSON,exanthus,2
+PERSON,enricheth,2
+PERSON,ier,2
+PERSON,davus,2
+PERSON,romane,2
+PERSON,sphynx,2
+PERSON,picene,2
+PERSON,hee knowes hee,2
+PERSON,almanie,2
+PERSON,neighbour,2
+PERSON,abbat,2
+PERSON,briefe,2
+PERSON,colony,2
+PERSON,northerne,2
+PERSON,deserueth,2
+PERSON,in∣dustrie,2
+PERSON,do∣ing,2
+PERSON,happie,2
+PERSON,lady arda,2
+PERSON,vertues dwell,2
+PERSON,bid,2
+PERSON,raileth,2
+PERSON,iacke,2
+PERSON,rod,2
+PERSON,beggars,2
+PERSON,romane state,2
+PERSON,bartholomew caualcanti,2
+PERSON,saith hee,2
+PERSON,ephesus,2
+PERSON,miserie,2
+PERSON,spartane,2
+PERSON,chester,2
+PERSON,millan,2
+PERSON,belgia,2
+PERSON,cornelius,2
+PERSON,passe,2
+PERSON,sardis,2
+PERSON,leuitiques,2
+PERSON,pergamus balamites,2
+PERSON,thyatirean iezabels,2
+PERSON,genius,2
+PERSON,hor,2
+PERSON,haukes,2
+PERSON,omnia de lite,2
+PERSON,virginius,2
+PERSON,isonomie,2
+PERSON,imposts,2
+PERSON,boniface,2
+PERSON,castilla aurea,2
+PERSON,carminow,2
+PERSON,abbay,2
+PERSON,king james,2
+PERSON,husband venutius,2
+PERSON,mamudius,2
+PERSON,thomas candish,2
+PERSON,aladin,2
+PERSON,mecha,2
+PERSON,zeilon,2
+PERSON,timbers,2
+PERSON,naby isa,2
+PERSON,chynasses,2
+PERSON,pell-mell,2
+PERSON,cambaya,2
+PERSON,immirza,2
+PERSON,hector,2
+PERSON,mohammed aga,2
+PERSON,saris,2
+PERSON,bolton,2
+PERSON,sail outward,2
+PERSON,norose,2
+PERSON,mochreb chan,2
+PERSON,abassens,2
+PERSON,ratcliff,2
+PERSON,okam,2
+PERSON,cataio,2
+PERSON,haolono,2
+PERSON,bactrien,2
+PERSON,zagetai tamerlans,2
+PERSON,michou tamerlan,2
+PERSON,mascha,2
+PERSON,christopher frothingam,2
+PERSON,postesora,2
+PERSON,john basilivich,2
+PERSON,mangat,2
+PERSON,nagay,2
+PERSON,ansan,2
+PERSON,chaen,2
+PERSON,tauli,2
+PERSON,chille,2
+PERSON,pachamana,2
+PERSON,nobleman garrison,2
+PERSON,kapaellama,2
+PERSON,rash,2
+PERSON,lanckton,2
+PERSON,john hawkins,2
+PERSON,mercurio,2
+PERSON,layfield,2
+PERSON,mallegai,2
+PERSON,lisbon,2
+PERSON,osorius,2
+PERSON,margerum,2
+PERSON,oacombe,2
+PERSON,saint michael,2
+PERSON,cacafuego,2
+PERSON,logrono,2
+PERSON,edward norris,2
+PERSON,robert southwell,2
+PERSON,christopher blunt,2
+PERSON,amias preston,2
+PERSON,john winkfield,2
+PERSON,hopkins,2
+PERSON,samuel bagnal,2
+PERSON,william howard,2
+PERSON,guilly mericke,2
+PERSON,nicholas parker,2
+PERSON,william brooke,2
+PERSON,william harvey,2
+PERSON,anthony shirley,2
+PERSON,cochynella,2
+PERSON,ziz,2
+PERSON,califa,2
+PERSON,ndry,2
+PERSON,muley sidan,2
+PERSON,cham,2
+PERSON,boamund,2
+PERSON,saladine,2
+PERSON,delavir bassa,2
+PERSON,elias,2
+PERSON,hippodromus,2
+PERSON,connocke,2
+PERSON,almirante,2
+PERSON,alsbury,2
+PERSON,achilles,2
+PERSON,publius lentulus,2
+PERSON,worketh,2
+PERSON,giueth honours,2
+PERSON,giueth friendship,2
+PERSON,patrem,2
+PERSON,natiue,2
+PERSON,sides,2
+PERSON,wringeth this common-wealth,2
+PERSON,bodie,2
+PERSON,mouth,2
+PERSON,al sorts,2
+PERSON,beneficiall,2
+PERSON,draperies,2
+PERSON,heifers,2
+PERSON,vngouerned trade,2
+PERSON,seruiceable shippes,2
+PERSON,trophy triumph,1
+PERSON,ajax,1
+PERSON,epicharmus,1
+PERSON,fig,1
+PERSON,darnell,1
+PERSON,proteus,1
+PERSON,gnatho,1
+PERSON,alphonsus,1
+PERSON,steven king,1
+PERSON,parmenio,1
+PERSON,alexander eusenides,1
+PERSON,alcimenides aratus sigonius,1
+PERSON,grispus,1
+PERSON,augustine,1
+PERSON,woad,1
+PERSON,wooll,1
+PERSON,otter,1
+PERSON,badger,1
+PERSON,habes,1
+PERSON,thomas of aquine,1
+PERSON,thomas becket,1
+PERSON,fourthlie,1
+PERSON,prouerbes,1
+PERSON,abby,1
+PERSON,cary of lepington robert,1
+PERSON,john earl,1
+PERSON,peterborough,1
+PERSON,graye,1
+PERSON,holmes perpoint,1
+PERSON,prie,1
+PERSON,richard earl,1
+PERSON,st alban,1
+PERSON,clanrickard viscount tunbridge,1
+PERSON,somerhill,1
+PERSON,jerome earl,1
+PERSON,jerome weston,1
+PERSON,anthony viscount montague,1
+PERSON,john villers,1
+PERSON,william fines,1
+PERSON,wimbleton,1
+PERSON,ragley,1
+PERSON,killnltagh,1
+PERSON,hookesley paul,1
+PERSON,noel,1
+PERSON,william laud valv,1
+PERSON,hylas,1
+PERSON,ne,1
+PERSON,nye granger,1
+PERSON,john williams,1
+PERSON,robert lord bishop,1
+PERSON,robert wrighte,1
+PERSON,outward courage,1
+PERSON,miles,1
+PERSON,burgh,1
+PERSON,george viscount chaworth,1
+PERSON,robert viscount cholmundley,1
+PERSON,kellis robert cholmundley,1
+PERSON,richard lomley,1
+PERSON,wenman,1
+PERSON,william mounson,1
+PERSON,birmingham baron,1
+PERSON,athenry richard birmingham,1
+PERSON,brag,1
+PERSON,gerald lord,1
+PERSON,kinsale gerald,1
+PERSON,patrick fitzmorris,1
+PERSON,lixnaw patrick fitzmorris,1
+PERSON,zoar,1
+PERSON,stane william fleming,1
+PERSON,tourney,1
+PERSON,saint rhemigius,1
+PERSON,ditem patrem,1
+PERSON,moon,1
+PERSON,peter waldon,1
+PERSON,captaine generall,1
+PERSON,guelphs,1
+PERSON,gibellines,1
+PERSON,seigneurie,1
+PERSON,saltane saladine,1
+PERSON,geneway,1
+PERSON,the king of france,1
+PERSON,hieronymus romanus,1
+PERSON,knight guye,1
+PERSON,houshold seruant,1
+PERSON,ennobling,1
+PERSON,joseph of arimathea,1
+PERSON,idiot,1
+PERSON,plin,1
+PERSON,saint austine,1
+PERSON,saint chrysostome,1
+PERSON,cyneas,1
+PERSON,respublica regum,1
+PERSON,regum,1
+PERSON,gratiae,1
+PERSON,nisi cum,1
+PERSON,wickliffe,1
+PERSON,gerson,1
+PERSON,eleventhly,1
+PERSON,hee feedeth,1
+PERSON,hee wavereth betweene,1
+PERSON,rams,1
+PERSON,redde,1
+PERSON,godlines,1
+PERSON,licet,1
+PERSON,conceditur,1
+PERSON,nostras,1
+PERSON,zimri,1
+PERSON,samson,1
+PERSON,hezekiah,1
+PERSON,mary magdalen,1
+PERSON,loseth,1
+PERSON,heapes,1
+PERSON,superioritie,1
+PERSON,burse,1
+PERSON,churchrobber,1
+PERSON,alexandra,1
+PERSON,hymen crowne,1
+PERSON,kingston,1
+PERSON,adonias,1
+PERSON,quincta,1
+PERSON,valerius,1
+PERSON,hester,1
+PERSON,beza beza,1
+PERSON,consulary,1
+PERSON,christopher bishop,1
+PERSON,charles king,1
+PERSON,colleague,1
+PERSON,obellerio,1
+PERSON,piero tradonico,1
+PERSON,tradonico,1
+PERSON,beene much greater,1
+PERSON,giouanni partitiatio,1
+PERSON,pietro bodoario,1
+PERSON,thatthe,1
+PERSON,ripetta,1
+PERSON,caloman king,1
+PERSON,depart,1
+PERSON,pope alexander,1
+PERSON,saint georges monasterie,1
+PERSON,pellegrino bishop,1
+PERSON,ardizino,1
+PERSON,apulia,1
+PERSON,lauretano,1
+PERSON,zaratins,1
+PERSON,andrea morosino,1
+PERSON,andrea dandulo,1
+PERSON,chyurani,1
+PERSON,pisani,1
+PERSON,contareni,1
+PERSON,victor pisani,1
+PERSON,carolo zeno,1
+PERSON,donato troni,1
+PERSON,euill counsell,1
+PERSON,euerie man,1
+PERSON,lumbardy,1
+PERSON,treuisano,1
+PERSON,fontanelles,1
+PERSON,socinna,1
+PERSON,leonardo martinenga,1
+PERSON,pietro auogadre,1
+PERSON,picinino,1
+PERSON,braida auogadre,1
+PERSON,lodouico lauretano,1
+PERSON,lodouico venieri,1
+PERSON,christophero moro,1
+PERSON,pera,1
+PERSON,tenne yeeres old,1
+PERSON,cruell enemie,1
+PERSON,manie gallies,1
+PERSON,moro,1
+PERSON,aegaan seas,1
+PERSON,muralla,1
+PERSON,zacharia barbaro,1
+PERSON,giouanni hemo,1
+PERSON,candian bellano,1
+PERSON,colonesi,1
+PERSON,sauelli,1
+PERSON,prince augustino barbadico,1
+PERSON,leonardo loredano,1
+PERSON,cardinall picolhuomini,1
+PERSON,vnckle pius secundus,1
+PERSON,prince loredano,1
+PERSON,maximillian,1
+PERSON,frederick,1
+PERSON,rauenna,1
+PERSON,throwne head-long,1
+PERSON,donato,1
+PERSON,albeit hee,1
+PERSON,nicolo pascalic,1
+PERSON,maximillian sforza,1
+PERSON,the king of nauarre,1
+PERSON,king lewis,1
+PERSON,lorenzo de medicis,1
+PERSON,lautrec,1
+PERSON,mercurio buono,1
+PERSON,lodouico marin,1
+PERSON,fiue miles,1
+PERSON,andre gritti,1
+PERSON,andrew rossi,1
+PERSON,piety,1
+PERSON,dandulo,1
+PERSON,canalis,1
+PERSON,iohn forrest,1
+PERSON,baschaes,1
+PERSON,tomazo moceniga,1
+PERSON,visier bascha,1
+PERSON,ver^,1
+PERSON,ieronimo pesare,1
+PERSON,gulph,1
+PERSON,pesare,1
+PERSON,zaratine,1
+PERSON,vrsinos,1
+PERSON,beene euer,1
+PERSON,don lopes,1
+PERSON,andrew doria generall,1
+PERSON,marco grimani,1
+PERSON,lodouico badoario,1
+PERSON,duke lewis,1
+PERSON,francesco,1
+PERSON,francesco maria,1
+PERSON,iohn moro,1
+PERSON,thomaso moceniga,1
+PERSON,maister,1
+PERSON,guasto,1
+PERSON,arriuall,1
+PERSON,al christendome,1
+PERSON,knowne vnto,1
+PERSON,outward shew,1
+PERSON,antonio capello,1
+PERSON,nicholao cauazzo,1
+PERSON,maffeo,1
+PERSON,augustino abondio,1
+PERSON,francisco valerio,1
+PERSON,cassin bascha,1
+PERSON,petro moceniga,1
+PERSON,king ferdinand,1
+PERSON,bernardo nouagera,1
+PERSON,landi,1
+PERSON,vbaldo duke,1
+PERSON,republike,1
+PERSON,marc-antonio de franceschis,1
+PERSON,ieronimo grimani,1
+PERSON,ieronimo zene,1
+PERSON,marc-antonio de mulla ambassadors,1
+PERSON,nuncio,1
+PERSON,vntill hee haue builded,1
+PERSON,diasorinus,1
+PERSON,scander,1
+PERSON,bee very zealously,1
+PERSON,the king of spayne,1
+PERSON,lorenzo bembo,1
+PERSON,cypriot gentlemen,1
+PERSON,augustino barbarico,1
+PERSON,giacomo ragasson,1
+PERSON,cirty,1
+PERSON,colonna,1
+PERSON,honoreo scoto,1
+PERSON,sadrina,1
+PERSON,celsi,1
+PERSON,nicolo suriano,1
+PERSON,durazzo,1
+PERSON,scatar,1
+PERSON,alexia,1
+PERSON,giacomo malatesta,1
+PERSON,catharra,1
+PERSON,ragasson,1
+PERSON,antonio tepulo,1
+PERSON,lodouico m^rtinenga,1
+PERSON,eauen,1
+PERSON,prey,1
+PERSON,ormanetta bishop,1
+PERSON,bishoprick,1
+PERSON,frederico cornare,1
+PERSON,ragazzone bishop,1
+PERSON,nouara,1
+PERSON,ragazzone,1
+PERSON,placido ragazzoni,1
+PERSON,cicogna duke,1
+PERSON,bailiffe of orleans,1
+PERSON,cuise,1
+PERSON,languedoc,1
+PERSON,bee necessarie,1
+PERSON,consisteth therein,1
+PERSON,breaketh the hermonie,1
+PERSON,marshall,1
+PERSON,longuedoc,1
+PERSON,desireth shad,1
+PERSON,bee barren,1
+PERSON,gods lieftenant,1
+PERSON,giueth moouing,1
+PERSON,quickneth,1
+PERSON,imbraceth,1
+PERSON,detesteth,1
+PERSON,varrie,1
+PERSON,killeth,1
+PERSON,cloyster,1
+PERSON,soissons,1
+PERSON,co^cerneth,1
+PERSON,silla,1
+PERSON,lysander,1
+PERSON,henry de lorraine,1
+PERSON,caezar,1
+PERSON,libra,1
+PERSON,cerberus,1
+PERSON,pomona,1
+PERSON,aeacus minos,1
+PERSON,homer ovid,1
+PERSON,licoris aresia,1
+PERSON,cassiopaea licoris,1
+PERSON,minerva jove,1
+PERSON,mer^^rie minerva,1
+PERSON,virgil,1
+PERSON,cowslip,1
+PERSON,strabo ptolomaeus,1
+PERSON,berosus,1
+PERSON,plato aristotle,1
+PERSON,luna,1
+PERSON,academike,1
+PERSON,cassiopaea,1
+PERSON,fubs,1
+PERSON,critonem,1
+PERSON,dye,1
+PERSON,brusor,1
+PERSON,nicholas fuller,1
+PERSON,ex,1
+PERSON,magna charta,1
+PERSON,iohn zapoly counte of sepusa,1
+PERSON,lippa,1
+PERSON,wel knowne,1
+PERSON,vniteth his,1
+PERSON,priamus king,1
+PERSON,turky,1
+PERSON,quod mora tardat,1
+PERSON,heu,1
+PERSON,steneberg,1
+PERSON,sidon,1
+PERSON,vtrech,1
+PERSON,calliots,1
+PERSON,arthur mac,1
+PERSON,tredagh,1
+PERSON,plinius lib,1
+PERSON,dependance,1
+PERSON,kings counsell,1
+PERSON,balaam,1
+PERSON,du^,1
+PERSON,inanem videbo,1
+PERSON,auaritia,1
+PERSON,monark,1
+PERSON,harpalum alexandro,1
+PERSON,giueth abundance,1
+PERSON,giueth euery,1
+PERSON,giueth euer,1
+PERSON,etiam sine,1
+PERSON,assuerus,1
+PERSON,jobi,1
+PERSON,hagg 2,1
+PERSON,the king of sodome,1
+PERSON,looketh,1
+PERSON,petrus bellonius,1
+PERSON,tortuse,1
+PERSON,nehemiah,1
+PERSON,goldsmith,1
+PERSON,officiisvitae humana constat mutuis,1
+PERSON,desiderat cicero,1
+PERSON,vniform,1
+PERSON,omnia,1
+PERSON,parmeno,1
+PERSON,vvhereby hee,1
+PERSON,wincheth,1
+PERSON,gallant,1
+PERSON,arise,1
+PERSON,great,1
+PERSON,martyr romanus,1
+PERSON,habakkuks hab,1
+PERSON,aire,1
+PERSON,insnareth,1
+PERSON,craesus king,1
+PERSON,ieroboam,1
+PERSON,metius sufferius,1
+PERSON,vpon deceit,1
+PERSON,benedetto,1
+PERSON,benedetto pro^,1
+PERSON,blushe,1
+PERSON,quoth,1
+PERSON,tullie,1
+PERSON,securitie,1
+PERSON,euerie flawe,1
+PERSON,il vitio chi conduce,1
+PERSON,defaceth memorie,1
+PERSON,dante,1
+PERSON,philomela,1
+PERSON,buls,1
+PERSON,euill gouernours,1
+PERSON,amb,1
+PERSON,ciuitatem,1
+PERSON,iezabel,1
+PERSON,flatter,1
+PERSON,fauourits,1
+PERSON,netts,1
+PERSON,lidian crasus,1
+PERSON,borderers,1
+PERSON,corineus,1
+PERSON,gog-magog,1
+PERSON,robin hood,1
+PERSON,"amadis of gaule, pontagruel",1
+PERSON,gargantua,1
+PERSON,clearks,1
+PERSON,wherein neverthelesse,1
+PERSON,concordiam quam quaerebat,1
+PERSON,cic,1
+PERSON,common law,1
+PERSON,nowe the dutch knights,1
+PERSON,mysterie,1
+PERSON,lady elizabeth queene,1
+PERSON,mediatour,1
+PERSON,ducket,1
+PERSON,lionell plumtree,1
+PERSON,amos riall,1
+PERSON,spardecke,1
+PERSON,manhelge,1
+PERSON,rimer,1
+PERSON,thankes,1
+PERSON,pina,1
+PERSON,strawberry claret,1
+PERSON,gumma lemnia colliman,1
+PERSON,anthony canabre,1
+PERSON,wiapoco,1
+PERSON,marrawini,1
+PERSON,dessequebe,1
+PERSON,arwaccas,1
+PERSON,comawin,1
+PERSON,dessequebe arwaccas,1
+PERSON,thomas fleming,1
+PERSON,david goliab's,1
+PERSON,palats,1
+PERSON,commodus,1
+PERSON,zelous iudas,1
+PERSON,simon the galilean,1
+PERSON,hebraicall discipline,1
+PERSON,floorishing london,1
+PERSON,cage,1
+PERSON,bristols-hope,1
+PERSON,venus loue,1
+PERSON,howbeit teneriffa,1
+PERSON,prophetick,1
+PERSON,seraglio,1
+PERSON,apostasie,1
+PERSON,mahometanisme,1
+PERSON,kingdomes mozendram,1
+PERSON,sheirvan,1
+PERSON,taurisian hils,1
+PERSON,spawhawn,1
+PERSON,bricks,1
+PERSON,izmael,1
+PERSON,roman,1
+PERSON,anno mundi 3915,1
+PERSON,bridge,1
+PERSON,sultans palace,1
+PERSON,quantitie,1
+PERSON,ionas barge,1
+PERSON,pilgrimage,1
+PERSON,deumo,1
+PERSON,smaragds,1
+PERSON,saeres,1
+PERSON,bannyans,1
+PERSON,emirza sheriff,1
+PERSON,mirza rustan,1
+PERSON,rajea manisengh,1
+PERSON,asam,1
+PERSON,asaph chan,1
+PERSON,nephew,1
+PERSON,rajea bousing,1
+PERSON,rajea randas,1
+PERSON,radjea rodorow,1
+PERSON,radgees ransingh,1
+PERSON,fate,1
+PERSON,assaph,1
+PERSON,tzediat-chan,1
+PERSON,daeck,1
+PERSON,agray,1
+PERSON,agra,1
+PERSON,chan iehan generall,1
+PERSON,grandeur,1
+PERSON,turbant,1
+PERSON,nogdi,1
+PERSON,marc,1
+PERSON,herodes,1
+PERSON,chodaige,1
+PERSON,corasan,1
+PERSON,scythia,1
+PERSON,pasagard,1
+PERSON,tomb,1
+PERSON,leonidas the spartan generall,1
+PERSON,sueton,1
+PERSON,huius bell,1
+PERSON,soana,1
+PERSON,telamon,1
+PERSON,liguria,1
+PERSON,this man-ogli,1
+PERSON,duckats,1
+PERSON,rivall,1
+PERSON,pecunia,1
+PERSON,moneta,1
+PERSON,serpents,1
+PERSON,mooved,1
+PERSON,latine poets,1
+PERSON,strato,1
+PERSON,rhodope,1
+PERSON,a curtesan of aegypt,1
+PERSON,gawdie attyre,1
+PERSON,funerall,1
+PERSON,stigian,1
+PERSON,th'agreeing spirits,1
+PERSON,hee blesseth,1
+PERSON,to'abandon wealth,1
+PERSON,marbles,1
+PERSON,cales,1
+PERSON,priam,1
+PERSON,hercules lybicus,1
+PERSON,lybian,1
+PERSON,wares,1
+PERSON,priams,1
+PERSON,goddesses,1
+PERSON,troy,1
+PERSON,th'eye,1
+PERSON,th'admired stranger,1
+PERSON,gold,1
+PERSON,iewell,1
+PERSON,infant,1
+PERSON,asiaes,1
+PERSON,clowd,1
+PERSON,doth hord were,1
+PERSON,friend,1
+PERSON,produceth,1
+PERSON,tumults,1
+PERSON,gibline faction,1
+PERSON,a^ud guiccardin,1
+PERSON,fregofi,1
+PERSON,hangman,1
+PERSON,sparrowes dung,1
+PERSON,abode,1
+PERSON,joyes design'd,1
+PERSON,libeller,1
+PERSON,lazarus,1
+PERSON,hath beene sayde,1
+PERSON,sauiour iesus,1
+PERSON,shalt attaine,1
+PERSON,faire son,1
+PERSON,bee ladie,1
+PERSON,croissant,1
+PERSON,hee commeth,1
+PERSON,miracle,1
+PERSON,guymart,1
+PERSON,puille,1
+PERSON,lo,1
+PERSON,calliver,1
+PERSON,shibboleth,1
+PERSON,mardochaeus,1
+PERSON,maccabaeus,1
+PERSON,vine,1
+PERSON,tullyes,1
+PERSON,aristotles subtilty,1
+PERSON,hannah,1
+PERSON,leyden,1
+PERSON,john of leyden,1
+PERSON,pantagruel,1
+PERSON,somersetshire,1
+PERSON,easter,1
+PERSON,iestie,1
+PERSON,goliah,1
+PERSON,absolom,1
+PERSON,tolos,1
+PERSON,lam,1
+PERSON,christs desireioh,1
+PERSON,ptolemy hy^,1
+PERSON,george of england,1
+PERSON,s^^ken,1
+PERSON,macedonian alexander,1
+PERSON,catiline,1
+PERSON,catulla,1
+PERSON,marchants shippes,1
+PERSON,shee,1
+PERSON,gentle,1
+PERSON,bee hurtfull,1
+PERSON,husbandmen,1
+PERSON,absalom,1
+PERSON,potipherah prince,1
+PERSON,calendar,1
+PERSON,courtyer,1
+PERSON,miser,1
+PERSON,iac,1
+PERSON,young,1
+PERSON,saviour prophesied,1
+PERSON,batchelors,1
+PERSON,widdowers,1
+PERSON,bee generall,1
+PERSON,caldie wisards,1
+PERSON,non ex medico,1
+PERSON,walter ralegh,1
+PERSON,cotten balsamun,1
+PERSON,nuevo reyno,1
+PERSON,cleargy,1
+PERSON,marchandize,1
+PERSON,rigour,1
+PERSON,domu^,1
+PERSON,carolus sigonius,1
+PERSON,christes,1
+PERSON,aaron,1
+PERSON,anarchie,1
+PERSON,vntoward,1
+PERSON,concerneth earthly,1
+PERSON,dranke,1
+PERSON,aristotle affirmeth,1
+PERSON,grecia,1
+PERSON,pulleth downe,1
+PERSON,giueth heate,1
+PERSON,proceedeth,1
+PERSON,treasurie whatsoeuer,1
+PERSON,giueth vs,1
+PERSON,manie cimon,1
+PERSON,crassus consul,1
+PERSON,bee extreme couetous,1
+PERSON,agrippa,1
+PERSON,repugneth,1
+PERSON,bee healthfull,1
+PERSON,grisons,1
+PERSON,beene heretofore,1
+PERSON,giueth vertue,1
+PERSON,gardes,1
+PERSON,a co^mon mariner,1
+PERSON,t^ee,1
+PERSON,aristocraty,1
+PERSON,necke,1
+PERSON,mandatums,1
+PERSON,mil,1
+PERSON,outward force,1
+PERSON,auoyer,1
+PERSON,dissimilitude,1
+PERSON,"shoomakers, painters, smiths",1
+PERSON,fiue,1
+PERSON,vicelanguisheth,1
+PERSON,augmenteth,1
+PERSON,bringeth foorth,1
+PERSON,al vertue,1
+PERSON,viseroye,1
+PERSON,juda de numidia,1
+PERSON,de alva,1
+PERSON,honeor,1
+PERSON,don alvero de sandy,1
+PERSON,luis bravo de laguna,1
+PERSON,sargente,1
+PERSON,marquis pescara,1
+PERSON,filip viconte duke,1
+PERSON,littleton,1
+PERSON,ieaue,1
+PERSON,quam ars,1
+PERSON,beniamits,1
+PERSON,intertaineth,1
+PERSON,shall snakes,1
+PERSON,thereof hee,1
+PERSON,garfa,1
+PERSON,matgara,1
+PERSON,abulhusein,1
+PERSON,benigomi,1
+PERSON,algezer,1
+PERSON,guarag,1
+PERSON,abraham schachin,1
+PERSON,machil,1
+PERSON,leuta,1
+PERSON,zanaga,1
+PERSON,abdul,1
+PERSON,efza,1
+PERSON,liardo,1
+PERSON,bologna,1
+PERSON,quince howbeit,1
+PERSON,mount lucai,1
+PERSON,mile northward,1
+PERSON,mater,1
+PERSON,giarrafa,1
+PERSON,dahi,1
+PERSON,povertie,1
+PERSON,mamaluk,1
+PERSON,amir cabir,1
+PERSON,sebabathia,1
+PERSON,caschia,1
+PERSON,galeb,1
+PERSON,mutesib,1
+PERSON,francis aluares,1
+PERSON,borno,1
+PERSON,hanega,1
+PERSON,de guer,1
+PERSON,paulo dias,1
+PERSON,capo,1
+PERSON,odoman,1
+PERSON,anefia,1
+PERSON,banefia,1
+PERSON,califas,1
+PERSON,bagdet fez maroco,1
+PERSON,perimal,1
+PERSON,arabia cambaia,1
+PERSON,mustaceno,1
+PERSON,capigliati,1
+PERSON,kirgessi,1
+PERSON,mahumetisme,1
+PERSON,zagatai,1
+PERSON,mogores,1
+PERSON,olouchali vlucciali,1
+PERSON,andrinople,1
+PERSON,moschea,1
+PERSON,guardafu,1
+PERSON,messia monfalatto,1
+PERSON,anthony saint paul,1
+PERSON,pedro de covilham,1
+PERSON,cofala sail,1
+PERSON,francis aluarez,1
+PERSON,don pedro,1
+PERSON,saluador,1
+PERSON,cadamosto,1
+PERSON,fernando po,1
+PERSON,barbary mazagan,1
+PERSON,alcazar,1
+PERSON,iugurtha,1
+PERSON,magicke,1
+PERSON,lepidus,1
+PERSON,marc antonia,1
+PERSON,prouidence,1
+PERSON,philosophers,1
+PERSON,misus,1
+PERSON,irus,1
+PERSON,corus,1
+PERSON,flemings,1
+PERSON,seruius galba,1
+PERSON,alchymie,1
+PERSON,good copper,1
+PERSON,clerkes,1
+PERSON,foule impieties,1
+PERSON,ribera,1
+PERSON,rob lay,1
+PERSON,pretours,1
+PERSON,chronicles,1
+PERSON,lewes lutton,1
+PERSON,foix,1
+PERSON,nich,1
+PERSON,macedonian,1
+PERSON,chronologie,1
+PERSON,crocinas,1
+PERSON,priest,1
+PERSON,saadias,1
+PERSON,nehemias,1
+PERSON,tanaquil,1
+PERSON,fabij,1
+PERSON,caeso fabius,1
+PERSON,minutius,1
+PERSON,volsci,1
+PERSON,bituriges,1
+PERSON,ambigatus,1
+PERSON,gaule,1
+PERSON,flamine,1
+PERSON,samnits,1
+PERSON,statute,1
+PERSON,suffrage,1
+PERSON,licinij,1
+PERSON,gaules,1
+PERSON,bovianum,1
+PERSON,al samnium,1
+PERSON,campaine,1
+PERSON,fulvius,1
+PERSON,certaine knowne,1
+PERSON,chalcis,1
+PERSON,bee seene,1
+PERSON,ho,1
+PERSON,cananites,1
+PERSON,yeeres,1
+PERSON,iethro,1
+PERSON,patriarchs,1
+PERSON,functius,1
+PERSON,bee knowen,1
+PERSON,chaldea,1
+PERSON,ioseph lib,1
+PERSON,periander aulus gell^us lib,1
+PERSON,dyonisius halicar,1
+PERSON,balthasar,1
+PERSON,cyrus herodotus 3,1
+PERSON,amulius,1
+PERSON,numitor,1
+PERSON,tenne obolos,1
+PERSON,esdras,1
+PERSON,romanorum,1
+PERSON,sebastian,1
+PERSON,antonio mani-bamba,1
+PERSON,mani-loanda,1
+PERSON,achelunda,1
+PERSON,quizama,1
+PERSON,loze,1
+PERSON,moci,1
+PERSON,large honour,1
+PERSON,conquest,1
+PERSON,this northerne starre,1
+PERSON,dolphins,1
+PERSON,reed,1
+PERSON,quam gladius,1
+PERSON,dyce,1
+PERSON,sapor king,1
+PERSON,glass,1
+PERSON,〉 summer,1
+PERSON,arithmeticall,1
+PERSON,parens patri^,1
+PERSON,aristocracie,1
+PERSON,democracie,1
+PERSON,bee armed,1
+PERSON,orenges,1
+PERSON,augmenteth commerce,1
+PERSON,maintaineth,1
+PERSON,amounteth vnto many,1
+PERSON,interim,1
+PERSON,coruos,1
+PERSON,censura columbas,1
+PERSON,monopolie,1
+PERSON,leuen,1
+PERSON,tobias gentleman,1
+PERSON,captaine whitebourne,1
+PERSON,sinowes,1
+PERSON,vsuror,1
+PERSON,euerie prince,1
+PERSON,substantiall,1
+PERSON,englands common-wealth,1
+PERSON,philip de valois,1
+PERSON,commutatio mercium,1
+PERSON,permitteth,1
+PERSON,arresting,1
+PERSON,diligens cura,1
+PERSON,alleageth,1
+PERSON,hundreth yeares,1
+PERSON,paul emilyus,1
+PERSON,granted,1
+PERSON,leaden tokens,1
+PERSON,praerogatiue royall,1
+PERSON,barter,1
+PERSON,bullion,1
+PERSON,common,1
+PERSON,repetitions,1
+PERSON,kings maiestie,1
+PERSON,mens brethren,1
+PERSON,luthers bookes,1
+PERSON,cardinall wolsey,1
+PERSON,articles,1
+PERSON,maister fox,1
+PERSON,fox,1
+PERSON,the abbot of westminster,1
+PERSON,rochester,1
+PERSON,sermon,1
+PERSON,henry semer,1
+PERSON,thomas semer,1
+PERSON,giueth victory,1
+PERSON,steuen knight,1
+PERSON,deare,1
+PERSON,gardner,1
+PERSON,francis sforce duke,1
+PERSON,phillip augugustus,1
+PERSON,tyr,1
+PERSON,aly,1
+PERSON,amiraux,1
+PERSON,manie,1
+PERSON,martires,1
+PERSON,huerta,1
+PERSON,thiebes,1
+PERSON,don pedro manriques,1
+PERSON,ioseph pich,1
+PERSON,notarie,1
+PERSON,scriuener,1
+PERSON,hee foorth,1
+PERSON,don pedro de maluenda,1
+PERSON,don tello de buendia,1
+PERSON,sally,1
+PERSON,prince alphonso,1
+PERSON,infanta isabella,1
+PERSON,thirteene yeeres,1
+PERSON,king iohn,1
+PERSON,beeing,1
+PERSON,bouidilla,1
+PERSON,nicholas d',1
+PERSON,don guttiere,1
+PERSON,iohn lopes,1
+PERSON,bacheler,1
+PERSON,balboa,1
+PERSON,andrew lauredan,1
+PERSON,dragut,1
+PERSON,cardinalles,1
+PERSON,king philip,1
+PERSON,captaine anthony wingfield,1
+PERSON,viua el rey,1
+PERSON,don antonio,1
+PERSON,don antonio's,1
+PERSON,as de monti,1
+PERSON,officers,1
+PERSON,fontejus,1
+PERSON,gracilis,1
+PERSON,virgin cittie,1
+PERSON,damas,1
+PERSON,mervin behold,1
+PERSON,jacob salute,1
+PERSON,ho^our,1
+PERSON,brandifer,1
+PERSON,su^ceaseth,1
+PERSON,mervin jacob tyrus,1
+PERSON,jacob tyrus,1
+PERSON,mervin comfort,1
+PERSON,g^llien rotherus,1
+PERSON,charlemagne,1
+PERSON,murgaffier,1
+PERSON,mermont,1
+PERSON,esclamart goham,1
+PERSON,bertran thierrie,1
+PERSON,buraeaux,1
+PERSON,lucerne,1
+PERSON,thyerrie,1
+PERSON,oger,1
+PERSON,jacob qd,1
+PERSON,butor,1
+PERSON,cornelivs tacitvs writer^,1
+PERSON,soueraigntie,1
+PERSON,arch,1
+PERSON,citie of rome,1
+PERSON,eye,1
+PERSON,geta,1
+PERSON,gothes,1
+PERSON,nvmerianvs,1
+PERSON,heretike,1
+PERSON,ciuita vecchia,1
+PERSON,charles the great,1
+PERSON,brescia,1
+PERSON,placencia,1
+PERSON,wenceslaus king,1
+PERSON,heretick,1
+PERSON,frederick burgraue,1
+PERSON,lawterbourg,1
+PERSON,odours,1
+PERSON,sauour,1
+PERSON,thomas mores vtopia,1
+PERSON,ſo alſo,1
+PERSON,preſſe,1
+PERSON,whoſe fond,1
+PERSON,bee whipt,1
+PERSON,turquimains,1
+PERSON,caliph,1
+PERSON,liue quietlie,1
+PERSON,gerard,1
+PERSON,hierusalem,1
+PERSON,orkeney,1
+PERSON,lutorke,1
+PERSON,murrayes,1
+PERSON,martach,1
+PERSON,quhabar,1
+PERSON,kyntier,1
+PERSON,argathelus,1
+PERSON,kenneth king,1
+PERSON,delegats,1
+PERSON,damasus,1
+PERSON,hieron,1
+PERSON,seat,1
+PERSON,charlemaine,1
+PERSON,nicholaus seuerus,1
+PERSON,william ockham,1
+PERSON,verie antichrist,1
+PERSON,eugenius,1
+PERSON,pall,1
+PERSON,annates,1
+PERSON,francis spinola,1
+PERSON,william cardinall,1
+PERSON,abbie,1
+PERSON,abbot,1
+PERSON,curats,1
+PERSON,laurence,1
+PERSON,john finnet,1
+PERSON,woolwich,1
+PERSON,kenwell,1
+PERSON,euerie christian,1
+PERSON,rocco,1
+PERSON,theodore,1
+PERSON,geminiano,1
+PERSON,john baptist,1
+PERSON,dominicke grimani,1
+PERSON,john bragola,1
+PERSON,robert of sorbona,1
+PERSON,geruasius,1
+PERSON,childebert,1
+PERSON,desmond john gerald,1
+PERSON,thomas fitz gerald,1
+PERSON,gerald fitz gerald earl,1
+PERSON,kildare,1
+PERSON,desmond maurice,1
+PERSON,geraldine,1
+PERSON,phillip,1
+PERSON,edward moor,1
+PERSON,francis stafford,1
+PERSON,knockfergus,1
+PERSON,carickfergus,1
+PERSON,neale brian fertough,1
+PERSON,mac brian,1
+PERSON,mac arten,1
+PERSON,sleaght mac,1
+PERSON,kilwarlin,1
+PERSON,mac brian carogh,1
+PERSON,ban,1
+PERSON,james mac surleyboy,1
+PERSON,mac guire,1
+PERSON,henry oge,1
+PERSON,oboyle,1
+PERSON,rorie,1
+PERSON,nick,1
+PERSON,oge,1
+PERSON,limrick pierce lacie,1
+PERSON,thomas oge,1
+PERSON,john delahyde,1
+PERSON,ballinestawe,1
+PERSON,leytrim,1
+PERSON,mac william,1
+PERSON,mac marres,1
+PERSON,edward butler,1
+PERSON,brian mac,1
+PERSON,mac cartan,1
+PERSON,ballishanon,1
+PERSON,john odoyre,1
+PERSON,james gerrald,1
+PERSON,mac mereretagh,1
+PERSON,henry dockwra,1
+PERSON,knockefergus,1
+PERSON,henry deckwra,1
+PERSON,hughmac hugh,1
+PERSON,hugh hugh,1
+PERSON,george cary,1
+PERSON,amadis of gaul,1
+PERSON,roys,1
+PERSON,mithridates,1
+PERSON,antigonus,1
+PERSON,agamemnon,1
+PERSON,styx,1
+PERSON,hans,1
+PERSON,outward habit,1
+PERSON,parma,1
+PERSON,hamburge,1
+PERSON,kurlemurlebuff,1
+PERSON,carter,1
+PERSON,faulbett,1
+PERSON,polakes,1
+PERSON,brutus,1
+PERSON,perry,1
+PERSON,narbona,1
+PERSON,rochel,1
+PERSON,lambeskinne,1
+PERSON,earl vulgar,1
+PERSON,bohmerland,1
+PERSON,aswell marry,1
+PERSON,kersie,1
+PERSON,mantua,1
+PERSON,norsemberg,1
+PERSON,bason,1
+PERSON,mentz,1
+PERSON,dietaes,1
+PERSON,lorraine of burgundy,1
+PERSON,earl of,1
+PERSON,sueuta,1
+PERSON,brunswick cleave,1
+PERSON,calvin,1
+PERSON,murinie,1
+PERSON,mountcontour,1
+PERSON,goodwin,1
+PERSON,frederick duke,1
+PERSON,duke casimere,1
+PERSON,nauberg,1
+PERSON,mersberg,1
+PERSON,thomas john,1
+PERSON,john good,1
+PERSON,sonn,1
+PERSON,dab bearstewer,1
+PERSON,berestewer wheren,1
+PERSON,scheneberg,1
+PERSON,anneberg,1
+PERSON,palatine,1
+PERSON,wirtelbach,1
+PERSON,alexander farnese duke,1
+PERSON,flaunders,1
+PERSON,massa,1
+PERSON,nun,1
+PERSON,leli,1
+PERSON,tent,1
+PERSON,embassadour,1
+PERSON,howbeit possidonio,1
+PERSON,al things,1
+PERSON,manie cruell,1
+PERSON,fabricio,1
+PERSON,trulie,1
+PERSON,denis,1
+PERSON,saieth,1
+PERSON,charondas,1
+PERSON,algier,1
+PERSON,aires,1
+PERSON,spaniels,1
+PERSON,cutteth,1
+PERSON,sanford,1
+PERSON,harding,1
+PERSON,guido,1
+PERSON,guicciardine,1
+PERSON,doctour,1
+PERSON,iohn bodine,1
+PERSON,caesar borgia,1
+PERSON,iohn,1
+PERSON,gonfalonerio,1
+PERSON,peter soderine,1
+PERSON,iulian,1
+PERSON,iohn aubane,1
+PERSON,munster,1
+PERSON,lewenclay,1
+PERSON,herberstein,1
+PERSON,malacha,1
+PERSON,sibyls,1
+PERSON,oratour cicero,1
+PERSON,gentem insidiosam,1
+PERSON,gentem subdolam,1
+PERSON,osiris,1
+PERSON,hee knewe,1
+PERSON,prophet dauid,1
+PERSON,kingdome of lacedemonia,1
+PERSON,perisheth the,1
+PERSON,bullocke,1
+PERSON,reacheth peace,1
+PERSON,nabuchadnezzer,1
+PERSON,ionas,1
+PERSON,bee wealthy,1
+PERSON,bee wealth,1
+PERSON,yee,1
+PERSON,balaams,1
+PERSON,laodicea,1
+PERSON,hierapolis,1
+PERSON,colossos,1
+PERSON,arch-bishopprick,1
+PERSON,quam depravatam,1
+PERSON,titles,1
+PERSON,romeo,1
+PERSON,hearke,1
+PERSON,mee,1
+PERSON,anchorites,1
+PERSON,h^r,1
+PERSON,aurum,1
+PERSON,pirte,1
+PERSON,schools,1
+PERSON,bishop gardener,1
+PERSON,telleth me,1
+PERSON,roboam,1
+PERSON,queen,1
+PERSON,hier,1
+PERSON,craturae,1
+PERSON,frances montagnes,1
+PERSON,lectures,1
+PERSON,cola mentcuan,1
+PERSON,aumesburie,1
+PERSON,sol,1
+PERSON,promise,1
+PERSON,briber,1
+PERSON,cruell incloser,1
+PERSON,hee calleth,1
+PERSON,diues,1
+PERSON,al care,1
+PERSON,vnmaried,1
+PERSON,al desire,1
+PERSON,al outward,1
+PERSON,attica,1
+PERSON,mo^^^,1
+PERSON,al fauour,1
+PERSON,thinke al humane,1
+PERSON,loth,1
+PERSON,al worldlie wealth,1
+PERSON,euerie ordinarie,1
+PERSON,brethren,1
+PERSON,forsaken al,1
+PERSON,the order of bishops,1
+PERSON,henrie the fourth emperour,1
+PERSON,r^bert abbot,1
+PERSON,drawne anie,1
+PERSON,speach,1
+PERSON,al co^mon-wealths,1
+PERSON,doth al,1
+PERSON,florus,1
+PERSON,king theodobert,1
+PERSON,anie king,1
+PERSON,ghospel,1
+PERSON,god^ owne goodnes,1
+PERSON,blessed,1
+PERSON,al obseene,1
+PERSON,comedie,1
+PERSON,tragedie,1
+PERSON,w^^,1
+PERSON,menander,1
+PERSON,ismenias,1
+PERSON,cornelius pulcher,1
+PERSON,sages,1
+PERSON,outward appearance,1
+PERSON,nicias,1
+PERSON,comedy,1
+PERSON,xenophon,1
+PERSON,lord generall,1
+PERSON,descendeth,1
+PERSON,goeth,1
+PERSON,lampas,1
+PERSON,lamprias,1
+PERSON,hee useth:,1
+PERSON,whensoever hee,1
+PERSON,outward reputation,1
+PERSON,cothocis,1
+PERSON,diocles,1
+PERSON,roialtie,1
+PERSON,archias,1
+PERSON,alcippus,1
+PERSON,nete,1
+PERSON,chrysippus,1
+PERSON,sophisticall,1
+PERSON,logicke,1
+PERSON,typhon,1
+PERSON,keepeth continually,1
+PERSON,bacchon,1
+PERSON,giveth counsell,1
+PERSON,wed,1
+PERSON,pisias,1
+PERSON,ismenodora hath,1
+PERSON,euripides,1
+PERSON,julius,1
+PERSON,metellus the agrigentine,1
+PERSON,archelaus,1
+PERSON,mamertins,1
+PERSON,traiterous,1
+PERSON,epiphanes,1
+PERSON,sagontins,1
+PERSON,baggage,1
+PERSON,succours,1
+PERSON,battaile,1
+PERSON,pambiotins,1
+PERSON,arcadians musique,1
+PERSON,burrough,1
+PERSON,rhodiens,1
+PERSON,bee knowne,1
+PERSON,acheins,1
+PERSON,democracia,1
+PERSON,tambrace,1
+PERSON,eosterwin,1
+PERSON,glasghn,1
+PERSON,saint patrick,1
+PERSON,hesord,1
+PERSON,edmond,1
+PERSON,saint margaret,1
+PERSON,marry agatha,1
+PERSON,malcoline king,1
+PERSON,last pope,1
+PERSON,edilbald,1
+PERSON,saint egbert,1
+PERSON,eccles,1
+PERSON,vpon trifles,1
+PERSON,heb,1
+PERSON,ecclesiast,1
+PERSON,triall,1
+PERSON,coneyes,1
+PERSON,eccle,1
+PERSON,ne∣ver,1
+PERSON,sinne,1
+PERSON,wicked,1
+PERSON,works,1
+PERSON,holinesse hypocrisie,1
+PERSON,zeale furie,1
+PERSON,ostrich,1
+PERSON,trueth a prisoner,1
+PERSON,wayes,1
+PERSON,israelites,1
+PERSON,haire,1
+PERSON,tamar,1
+PERSON,bar∣barie,1
+PERSON,moscouite,1
+PERSON,dauids,1
+PERSON,vzzia,1
+PERSON,greeke poets,1
+PERSON,punick warre,1
+PERSON,nabulassar,1
+PERSON,xerxes,1
+PERSON,nauie,1
+PERSON,mercenarie,1
+PERSON,tachos king,1
+PERSON,granarie,1
+PERSON,acrocorinthus,1
+PERSON,adioyne lacedaemon,1
+PERSON,hannibal,1
+PERSON,loane,1
+PERSON,bee gotten,1
+PERSON,sosippus,1
+PERSON,cattatle hee,1
+PERSON,hitherto bin go∣uerned,1
+PERSON,vrne,1
+PERSON,beares,1
+PERSON,wherein consisteth,1
+PERSON,bringeth the^,1
+PERSON,where∣on,1
+PERSON,isabella king,1
+PERSON,queene of castilia,1
+PERSON,drake,1
+PERSON,citie crema,1
+PERSON,metropolis genoa,1
+PERSON,daphnis,1
+PERSON,nymph nerina,1
+PERSON,inventorie,1
+PERSON,worldly,1
+PERSON,lea,1
+PERSON,carian toomb,1
+PERSON,scopas,1
+PERSON,cloaked hypocrism,1
+PERSON,surfets,1
+PERSON,iaffa marchants,1
+PERSON,ours,1
+PERSON,gyues,1
+PERSON,mens,1
+PERSON,counter,1
+PERSON,powr,1
+PERSON,porter,1
+PERSON,meek,1
+PERSON,doom,1
+PERSON,mis-matches,1
+PERSON,heer,1
+PERSON,catch,1
+PERSON,bewtie,1
+PERSON,ruins,1
+PERSON,moouevs,1
+PERSON,leauing,1
+PERSON,spar ta,1
+PERSON,great darien,1
+PERSON,mein,1
+PERSON,muske,1
+PERSON,lop,1
+PERSON,desert,1
+PERSON,iourney ouer,1
+PERSON,northward,1
+PERSON,generali,1
+PERSON,diett,1
+PERSON,couarruvias,1
+PERSON,colloquie,1
+PERSON,euer crosse,1
+PERSON,tulli,1
+PERSON,doeth declare,1
+PERSON,annats,1
+PERSON,trojan,1
+PERSON,ecclesiasticall tragedie,1
+PERSON,papistrie,1
+PERSON,disdaineth,1
+PERSON,eccentrick,1
+PERSON,hadar,1
+PERSON,inolineth,1
+PERSON,whereupon baal,1
+PERSON,iehovah,1
+PERSON,bindeth hee,1
+PERSON,ap∣peareth,1
+PERSON,ammonites,1
+PERSON,monuments,1
+PERSON,confirmeth,1
+PERSON,ring,1
+PERSON,nat,1
+PERSON,coblers,1
+PERSON,vni rod,1
+PERSON,suffer,1
+PERSON,manlius torquatus,1
+PERSON,curius,1
+PERSON,isacke,1
+PERSON,summúm bonum,1
+PERSON,saint bernard,1
+PERSON,himselfe,1
+PERSON,schisme,1
+PERSON,antisthenes,1
+PERSON,doeth agree,1
+PERSON,pointz,1
+PERSON,drew,1
+PERSON,constable,1
+PERSON,vvas knowne,1
+PERSON,dumane,1
+PERSON,gentle ladie,1
+PERSON,braggart,1
+PERSON,deuise,1
+PERSON,signior hortensio,1
+PERSON,florentius loue,1
+PERSON,sibell,1
+PERSON,socrates zentippe,1
+PERSON,sleepe doubtlesse,1
+PERSON,hubert,1
+PERSON,cast,1
+PERSON,knee,1
+PERSON,layd gifts,1
+PERSON,oathes,1
+PERSON,gaue,1
+PERSON,affaires,1
+PERSON,dolphin,1
+PERSON,quadrangle,1
+PERSON,diadem,1
+PERSON,iacke cade,1
+PERSON,sufficeth,1
+PERSON,cuckold,1
+PERSON,shew,1
+PERSON,fooles,1
+PERSON,honourable carriage,1
+PERSON,ingratitude,1
+PERSON,good fellowes,1
+PERSON,blow,1
+PERSON,knaues,1
+PERSON,moe,1
+PERSON,timon,1
+PERSON,dramme,1
+PERSON,eu,1
+PERSON,stoope,1
+PERSON,heavie acres,1
+PERSON,mercer,1
+PERSON,tenant,1
+PERSON,phenix,1
+PERSON,dulc,1
+PERSON,phylosopher,1
+PERSON,resigne,1
+PERSON,braue knights,1
+PERSON,doubtfull,1
+PERSON,might wicklifes,1
+PERSON,cells,1
+PERSON,britanniarum britannicarum,1
+PERSON,abrimi abrini,1
+PERSON,marcia mercica,1
+PERSON,wilfredam,1
+PERSON,yong com∣mon-wealth,1
+PERSON,saluage courtiers,1
+PERSON,ferdinando courtus,1
+PERSON,citie of mexico,1
+PERSON,foe,1
+PERSON,queene isabell,1
+PERSON,barge,1
+PERSON,skies,1
+PERSON,mamontacke,1
+PERSON,mée,1
+PERSON,negros,1
+PERSON,glutton,1
+PERSON,re∣pay,1
+PERSON,re∣couerie,1
+PERSON,frankincense,1
+PERSON,myrrh,1
+PERSON,simile,1
+PERSON,ephe,1
+PERSON,presbyter iohn,1
+PERSON,benedict soranzo,1
+PERSON,cicala,1
+PERSON,bee corfu,1
+PERSON,bulwarke,1
+PERSON,guardes,1
+PERSON,girolamo bardi,1
+PERSON,recorders,1
+PERSON,britaine cunobeline,1
+PERSON,venutius,1
+PERSON,beene,1
+PERSON,balista,1
+PERSON,queene zenobia,1
+PERSON,barbarous people,1
+PERSON,fastidius,1
+PERSON,deputie,1
+PERSON,mount sinai,1
+PERSON,victorie,1
+PERSON,hee beganne,1
+PERSON,lechery,1
+PERSON,geffrey,1
+PERSON,aniou,1
+PERSON,shiriffes,1
+PERSON,rents,1
+PERSON,bishoppe,1
+PERSON,hereford,1
+PERSON,embas∣sie,1
+PERSON,thomalin foulk,1
+PERSON,robert trisilian,1
+PERSON,edmund duke,1
+PERSON,al sinceri∣ty,1
+PERSON,shee euer,1
+PERSON,noble grace,1
+PERSON,humfrey ba,1
+PERSON,richard fox,1
+PERSON,earle richmond,1
+PERSON,pri∣uie councell,1
+PERSON,priuie scale,1
+PERSON,prince hen∣rie,1
+PERSON,bishop fox,1
+PERSON,thomas broughton,1
+PERSON,crowns,1
+PERSON,william warham,1
+PERSON,bootes,1
+PERSON,shipwrack,1
+PERSON,mace,1
+PERSON,guyon,1
+PERSON,munera,1
+PERSON,artegall,1
+PERSON,vnto that damzell,1
+PERSON,good lord,1
+PERSON,thy freedome,1
+PERSON,voluntarie poverty,1
+PERSON,cicero,1
+PERSON,pandar,1
+PERSON,sarazens,1
+PERSON,iohn galeazo,1
+PERSON,barnabas,1
+PERSON,roger shauelocke,1
+PERSON,taylor,1
+PERSON,this edmond dudley,1
+PERSON,communaltie,1
+PERSON,thomas white,1
+PERSON,po∣wer,1
+PERSON,thomas challoner,1
+PERSON,dauid fowllis,1
+PERSON,iohn bowrchier knights,1
+PERSON,william turner,1
+PERSON,nicholas cryspe,1
+PERSON,allome,1
+PERSON,guild,1
+PERSON,twelue hundreth pound vnto,1
+PERSON,jurie,1
+PERSON,iohn senex,1
+PERSON,meet,1
+PERSON,william bowyer,1
+PERSON,henry keble,1
+PERSON,henry reign'd,1
+PERSON,approach∣eth,1
+PERSON,touching navigation,1
+PERSON,havens,1
+PERSON,bee printed,1
+PERSON,soueraigne lord,1
+PERSON,brush,1
+PERSON,mettales,1
+PERSON,metallorganicke,1
+PERSON,mechanick,1
+PERSON,allen,1
+PERSON,sanders,1
+PERSON,epicurian appetite,1
+PERSON,gowt,1
+PERSON,conscience,1
+PERSON,liu,1
+PERSON,grashopper,1
+PERSON,till tyburne,1
+PERSON,ill,1
+PERSON,wisedome,1
+PERSON,cleopatraes treasures,1
+PERSON,a∣,1
+PERSON,countermander,1
+PERSON,westerne monarchie,1
+PERSON,turnbrell,1
+PERSON,thomas moores,1
+PERSON,bawd,1
+PERSON,bee ashamed,1
+PERSON,romes supre∣macie,1
+PERSON,iailes,1
+PERSON,shrleues,1
+PERSON,tongue,1
+PERSON,ioyle,1
+PERSON,hangings,1
+PERSON,calamitie,1
+PERSON,eu'n,1
+PERSON,defender,1
+PERSON,strooke,1
+PERSON,my corm'rant,1
+PERSON,heire,1
+PERSON,sonne,1
+PERSON,prologue,1
+PERSON,haue bin,1
+PERSON,beast,1
+PERSON,feltmongers,1
+PERSON,commoditie,1
+PERSON,norw,1
+PERSON,vnto this,1
+PERSON,captiues,1
+PERSON,captiues kings,1
+PERSON,thomas butler,1
+PERSON,crowne,1
+PERSON,fountaine,1
+PERSON,good hezekiah,1
+PERSON,keepe christ,1
+PERSON,pastors,1
+PERSON,euerie gaine,1
+PERSON,prophet micha,1
+PERSON,zacheus,1
+PERSON,depriueth the,1
+PERSON,giueth freedome,1
+PERSON,pharisie,1
+PERSON,teacheth,1
+PERSON,dalilah,1
+PERSON,luke 12,1
+PERSON,cadmus,1
+PERSON,thebes,1
+PERSON,barbarie,1
+PERSON,waggon,1
+PERSON,marcus cicero,1
+PERSON,equester,1
+PERSON,hiero,1
+PERSON,citheris,1
+PERSON,lyons,1
+PERSON,bacchus,1
+PERSON,nullis hic delebilis annis,1
+PERSON,wil du∣lie,1
+PERSON,bee-glevv,1
+PERSON,bee-common-wealth,1
+PERSON,festus,1
+PERSON,sworne,1
+PERSON,ambushes,1
+PERSON,iohn iassus,1
+PERSON,tancred a norman,1
+PERSON,vvilliam archbishoppe,1
+PERSON,ioachim,1
+PERSON,legates,1
+PERSON,ascanius columna,1
+PERSON,christian charitie,1
+PERSON,vvilliam duke,1
+PERSON,iohn baptista iudex,1
+PERSON,swalloweth,1
+PERSON,frier martin luther,1
+PERSON,seignorie,1
+PERSON,eutopia,1
+PERSON,mitred bishops,1
+PERSON,ciuill warres,1
+PERSON,pow∣er,1
+PERSON,thomas moores eutopia,1
+PERSON,ayrie castles,1
+PERSON,personall,1
+PERSON,brothers,1
+PERSON,norman lawes,1
+PERSON,francis walsingham,1
+PERSON,william lord burleigh treasurer,1
+PERSON,myne,1
+PERSON,oare,1
+PERSON,incendiarie,1
+PERSON,apostolike,1
+PERSON,decrees,1
+PERSON,sacred canons,1
+PERSON,canon,1
+PERSON,maiestie diuine,1
+PERSON,superiour,1
+PERSON,iohn gerson,1
+PERSON,apostolicall,1
+PERSON,al meanes,1
+PERSON,worshipfull,1
+PERSON,al artificers,1
+PERSON,smiths,1
+PERSON,brick-makers,1
+PERSON,sawyers spinsters,1
+PERSON,diuident,1
+PERSON,water raleigh,1
+PERSON,priuiledge,1
+PERSON,cattle,1
+PERSON,bancroft,1
+PERSON,rodericke a red-shank,1
+PERSON,galleyes,1
+PERSON,robin artison,1
+PERSON,cockes,1
+PERSON,vvilliam outlawe,1
+PERSON,anthony browne,1
+PERSON,mountague,1
+PERSON,queene mary,1
+PERSON,earledome,1
+PERSON,tom loodles,1
+PERSON,procureth,1
+PERSON,catholi us,1
+PERSON,archbishop,1
+PERSON,o-brin,1
+PERSON,indeede eudoxus,1
+PERSON,cowe,1
+PERSON,garron,1
+PERSON,ireland,1
+PERSON,royall,1
+PERSON,hydes,1
+PERSON,skins,1
+PERSON,quick-siluer,1
+PERSON,throwne,1
+PERSON,courtier,1
+PERSON,bindeth,1
+PERSON,sepulchres,1
+PERSON,ed,1
+PERSON,preachers,1
+PERSON,winne loue,1
+PERSON,lancaster,1
+PERSON,barry more,1
+PERSON,master lambard,1
+PERSON,empson,1
+PERSON,dudley,1
+PERSON,iohn lord segraue,1
+PERSON,vin,1
+PERSON,knights templers,1
+PERSON,hence,1
+PERSON,daintie,1
+PERSON,gildas cambrius,1
+PERSON,"alured, king",1
+PERSON,marchenclagh,1
+PERSON,e∣uersden a monke,1
+PERSON,abbey,1
+PERSON,sackvill,1
+PERSON,hee begat,1
+PERSON,thomas bolen,1
+PERSON,thomas howard earle,1
+PERSON,surry,1
+PERSON,eliza∣beth,1
+PERSON,denny,1
+PERSON,keepe covenant,1
+PERSON,wealth keepeth,1
+PERSON,allelu-jah,1
+PERSON,angells,1
+PERSON,slacketh,1
+PERSON,asketh,1
+PERSON,sealeth,1
+PERSON,hee seeth,1
+PERSON,spirite,1
+PERSON,liue,1
+PERSON,triumpheth,1
+PERSON,drinking,1
+PERSON,peter easton,1
+PERSON,christian kingdomes,1
+PERSON,agues,1
+PERSON,keyes,1
+PERSON,plagues,1
+PERSON,coloni,1
+PERSON,religio,1
+PERSON,li,1
+PERSON,vnlesse,1
+PERSON,impertinent,1
+PERSON,kingdome,1
+PERSON,befo,1
+PERSON,honie,1
+PERSON,puimme,1
+PERSON,voluntarie,1
+PERSON,tyberius,1
+PERSON,symbolization,1
+PERSON,ciceroniani,1
+PERSON,syd mani,1
+PERSON,ifhe,1
+PERSON,ier hoham,1
+PERSON,ephraim,1
+PERSON,sepulcher,1
+PERSON,blacke,1
+PERSON,damna fleo rerum,1
+PERSON,damna,1
+PERSON,childrens,1
+PERSON,lessneth,1
+PERSON,sanballats,1
+PERSON,depriue,1
+PERSON,humilitie,1
+PERSON,moth,1
+PERSON,loue diuine,1
+PERSON,teene,1
+PERSON,mind,1
+PERSON,foxe,1
+PERSON,whereunto hee,1
+PERSON,rob vs,1
+PERSON,don alonso de cuniga,1
+PERSON,bottomes,1
+PERSON,waxe,1
+PERSON,marry,1
+PERSON,good m,1
+PERSON,bee close-fisted,1
+PERSON,bruxels,1
+PERSON,coasters,1
+PERSON,don beltran's,1
+PERSON,gu,1
+PERSON,cruell keeper,1
+PERSON,fryar,1
+PERSON,teares,1
+PERSON,cardinall woolsey,1
+PERSON,angelus politianus,1
+PERSON,petrus crintus,1
+PERSON,inferiours,1
+PERSON,benedict varchi,1
+PERSON,prediccas,1
+PERSON,happily,1
+PERSON,commonweale,1
+PERSON,zacharie,1
+PERSON,childerike,1
+PERSON,innocent,1
+PERSON,vrban,1
+PERSON,lewes,1
+PERSON,euerie priuat,1
+PERSON,triumuirat,1
+PERSON,hierome sauanarola,1
+PERSON,seruilius priscus,1
+PERSON,falleth vpon,1
+PERSON,seruius,1
+PERSON,sigismundus augustus,1
+PERSON,atheus,1
+PERSON,commonweales,1
+PERSON,aristocratike,1
+PERSON,bee vnto,1
+PERSON,equestrem haberet,1
+PERSON,theatrall,1
+PERSON,bartholus denieth,1
+PERSON,multitude,1
+PERSON,hugh capet,1
+PERSON,charles duke,1
+PERSON,otho,1
+PERSON,lacedemonia,1
+PERSON,taxilas,1
+PERSON,sa∣lomon prouerb,1
+PERSON,colonie,1
+PERSON,phociens,1
+PERSON,lewis 12,1
+PERSON,alua,1
+PERSON,attike,1
+PERSON,iames appian,1
+PERSON,peter gambecourt,1
+PERSON,nobili∣tie,1
+PERSON,thomas moore,1
+PERSON,sigismund,1
+PERSON,chaire,1
+PERSON,stirre vppe,1
+PERSON,harmoline,1
+PERSON,zobelline,1
+PERSON,bee great,1
+PERSON,affoordeth,1
+PERSON,chooseth,1
+PERSON,sculteti,1
+PERSON,numa pompilius,1
+PERSON,lhewellen ap griffith,1
+PERSON,edward the third,1
+PERSON,henry fredericke,1
+PERSON,abij,1
+PERSON,queene elizabeths,1
+PERSON,con∣curre,1
+PERSON,be∣ing,1
+PERSON,bee prized,1
+PERSON,qui∣bus laborem,1
+PERSON,ha∣beo,1
+PERSON,hist,1
+PERSON,clouds,1
+PERSON,vertues paterne,1
+PERSON,ruines,1
+PERSON,plaine,1
+PERSON,bent,1
+PERSON,skill,1
+PERSON,lyfes,1
+PERSON,base miser,1
+PERSON,hungarie,1
+PERSON,cornewall,1
+PERSON,tauris,1
+PERSON,barren,1
+PERSON,prince periander,1
+PERSON,doth faint vs,1
+PERSON,outward deceit,1
+PERSON,iohn spencer,1
+PERSON,sutton,1
+PERSON,lovelinesse,1
+PERSON,noblesse,1
+PERSON,store,1
+PERSON,mongst,1
+PERSON,or∣dinarie,1
+PERSON,permia,1
+PERSON,lisborne,1
+PERSON,draweth,1
+PERSON,sayth,1
+PERSON,enterludes,1
+PERSON,al idolatrie,1
+PERSON,re∣gardeth,1
+PERSON,2 kin,1
+PERSON,gladlie ouer,1
+PERSON,peter bee,1
+PERSON,doeth god,1
+PERSON,note hee,1
+PERSON,cuppe,1
+PERSON,le,1
+PERSON,bernard,1
+PERSON,saint luke,1
+PERSON,sybillas oracles,1
+PERSON,worth,1
+PERSON,miller,1
+PERSON,carpenter,1
+PERSON,pharisee,1
+PERSON,gould,1
+PERSON,tymon,1
+PERSON,anthony coll^net,1
+PERSON,fest,1
+PERSON,woder,1
+PERSON,crucifige,1
+PERSON,quod,1
+PERSON,greene,1
+PERSON,al the monarkes,1
+PERSON,breton,1
+PERSON,flatter mee,1
+PERSON,folly,1
+PERSON,rechlesnes,1
+PERSON,benedicitie,1
+PERSON,quoth hee,1
+PERSON,foolish rechlesnesse,1
+PERSON,flowers,1
+PERSON,louer,1
+PERSON,bee liberall,1
+PERSON,socrates,1
+PERSON,thereof vvas,1
+PERSON,alwayes sayde,1
+PERSON,com,1
+PERSON,iuda,1
+PERSON,loveth money,1
+PERSON,loveth,1
+PERSON,iosuah,1
+PERSON,iosiah,1
+PERSON,esai,1
+PERSON,nabynetar,1
+PERSON,israell,1
+PERSON,king iesus,1
+PERSON,daniel belt,1
+PERSON,bel,1
+PERSON,monachi,1
+PERSON,papae,1
+PERSON,pontifex,1
+PERSON,saith,1
+PERSON,gog,1
+PERSON,soldiers,1
+PERSON,bringeth blindnesse,1
+PERSON,sonne king ion,1
+PERSON,insaniam qui,1
+PERSON,quam quod,1
+PERSON,i∣or,1
+PERSON,symptomes,1
+PERSON,stultitiam patiuntur,1
+PERSON,be∣twixt,1
+PERSON,crescunt divitiae,1
+PERSON,curtae nescio,1
+PERSON,menenius agrippa,1
+PERSON,hierom,1
+PERSON,opes anti∣quae,1
+PERSON,disputare de nobilitate,1
+PERSON,athenian areopagites,1
+PERSON,degeneres neoptolemi,1
+PERSON,dispossesse,1
+PERSON,basely borne,1
+PERSON,bené vixit,1
+PERSON,adelph,1
+PERSON,theodoret,1
+PERSON,cardan,1
+PERSON,riccius,1
+PERSON,mecaenas,1
+PERSON,pauperi qui,1
+PERSON,qui pau∣perem,1
+PERSON,which licurgus,1
+PERSON,morus,1
+PERSON,vtopian common-wealth,1
+PERSON,bologne,1
+PERSON,ferra∣ra,1
+PERSON,a∣gainst,1
+PERSON,finallie,1
+PERSON,w hat,1
+PERSON,hardlie haue,1
+PERSON,bee iust∣lie,1
+PERSON,cittizens haue beene,1
+PERSON,swearers,1
+PERSON,hitherto of,1
+PERSON,f rom,1
+PERSON,rabbi,1
+PERSON,duels,1
+PERSON,euill humours,1
+PERSON,freewill,1
+PERSON,fornicatour,1
+PERSON,ghostly enemy,1
+PERSON,nicholas heath,1
+PERSON,iohn christopherson,1
+PERSON,primitiue,1
+PERSON,cardinall poole,1
+PERSON,dudley earle,1
+PERSON,queene marie,1
+PERSON,lewis malan,1
+PERSON,no∣ble order,1
+PERSON,hamilton,1
+PERSON,verse,1
+PERSON,earles,1
+PERSON,mar,1
+PERSON,glencarne,1
+PERSON,roy,1
+PERSON,the duke of alua,1
+PERSON,vow,1
+PERSON,brian mac-phelin,1
+PERSON,hogs,1
+PERSON,mac-gill,1
+PERSON,dauison,1
+PERSON,iohn oxenham,1
+PERSON,cooke vn∣der,1
+PERSON,bee carried a∣way,1
+PERSON,libell,1
+PERSON,fanne,1
+PERSON,polacke,1
+PERSON,cottens,1
+PERSON,anne howard,1
+PERSON,puert bella,1
+PERSON,countrie com∣mon-wealth,1
+PERSON,said,1
+PERSON,edward wot∣t,1
+PERSON,leprosie,1
+PERSON,mericke,1
+PERSON,blunt,1
+PERSON,britaine,1
+PERSON,prasutagus king,1
+PERSON,gaul,1
+PERSON,iohn cai∣us,1
+PERSON,edwin,1
+PERSON,queen algitha,1
+PERSON,baronie,1
+PERSON,cancelling,1
+PERSON,glossarie,1
+PERSON,penwith,1
+PERSON,predecessour humfrey stafford,1
+PERSON,king edgar,1
+PERSON,athelstane,1
+PERSON,malmesburiensis,1
+PERSON,king stephen,1
+PERSON,redin,1
+PERSON,excelleth,1
+PERSON,noviomagi vandalis,1
+PERSON,trouts,1
+PERSON,cashalton,1
+PERSON,wodcot,1
+PERSON,bee seene manifest,1
+PERSON,sixe preachers,1
+PERSON,robert pulein,1
+PERSON,king richard,1
+PERSON,mathew paris,1
+PERSON,municipia,1
+PERSON,romane citizens,1
+PERSON,censors,1
+PERSON,guil,1
+PERSON,arch traitour,1
+PERSON,robert catesby,1
+PERSON,secula,1
+PERSON,tovie,1
+PERSON,staller,1
+PERSON,arts,1
+PERSON,earle gislebert,1
+PERSON,successours,1
+PERSON,newleame,1
+PERSON,blisworth,1
+PERSON,norton dany,1
+PERSON,adulph the kings chancellour,1
+PERSON,robert cecil,1
+PERSON,wallaton,1
+PERSON,francis willoughby,1
+PERSON,roger mortimer,1
+PERSON,welsh,1
+PERSON,egelricke bishop,1
+PERSON,peterborrow,1
+PERSON,beene abbot,1
+PERSON,john of gaunt,1
+PERSON,antony bec,1
+PERSON,perith,1
+PERSON,william the conqueror,1
+PERSON,james hamilton,1
+PERSON,limirick,1
+PERSON,shee bethought,1
+PERSON,william utlaw,1
+PERSON,cornwall,1
+PERSON,alder,1
+PERSON,vnto the spring,1
+PERSON,dan lyners inne,1
+PERSON,a conger eele,1
+PERSON,spiller,1
+PERSON,catholike switzers,1
+PERSON,lesse,1
+PERSON,phoebes,1
+PERSON,repaireth,1
+PERSON,aboue saltash,1
+PERSON,be∣hind,1
+PERSON,lanceston,1
+PERSON,salcomb,1
+PERSON,bodin,1
+PERSON,gentlewomen,1
+PERSON,angelica,1
+PERSON,ariosto,1
+PERSON,prater,1
+PERSON,sancho,1
+PERSON,sancho pansa,1
+PERSON,salamanca,1
+PERSON,samaritane,1
+PERSON,syris,1
+PERSON,huricanos,1
+PERSON,david solomon,1
+PERSON,calcutta,1
+PERSON,nicolo,1
+PERSON,andrea corsali,1
+PERSON,pimenta,1
+PERSON,pegu brama zeilan,1
+PERSON,garcias,1
+PERSON,alambie,1
+PERSON,pineda,1
+PERSON,jonas 1 h^eron,1
+PERSON,zeilan achen,1
+PERSON,limburg lutzenburg,1
+PERSON,zutphen,1
+PERSON,vtrick,1
+PERSON,wolphius,1
+PERSON,readins,1
+PERSON,protestant yea catholic king,1
+PERSON,traduce gama,1
+PERSON,sail homeward,1
+PERSON,timoia,1
+PERSON,naodabeguea,1
+PERSON,amboino banda,1
+PERSON,abassia,1
+PERSON,emanuel antonius abreus,1
+PERSON,botijas,1
+PERSON,pigeon turkey,1
+PERSON,casiques,1
+PERSON,coruo,1
+PERSON,hunsdon,1
+PERSON,arenales,1
+PERSON,hose,1
+PERSON,hagar,1
+PERSON,gusarate,1
+PERSON,rumos rumos,1
+PERSON,cowpan pardaw tayell,1
+PERSON,spencer robert,1
+PERSON,richard piott,1
+PERSON,william bonham,1
+PERSON,edward barkeham,1
+PERSON,coles ralph hammer,1
+PERSON,george vtlye gregory,1
+PERSON,allen henry archer jeffry,1
+PERSON,john cason richard,1
+PERSON,john fletcher,1
+PERSON,robert pennyngton humphrey,1
+PERSON,richard herne ralph allen,1
+PERSON,john brooke,1
+PERSON,anthony gibson robert,1
+PERSON,morryce luellen richard,1
+PERSON,francis barker william turner,1
+PERSON,john greenwood richard den richard,1
+PERSON,george smith,1
+PERSON,dunkyn edward walter,1
+PERSON,andrew chamblayn,1
+PERSON,robert startford anthony stratford william myllet,1
+PERSON,simon laurence thomas,1
+PERSON,stephen hodgson richard wright,1
+PERSON,william starker,1
+PERSON,john ellacots,1
+PERSON,robert bayly,1
+PERSON,roger cotton,1
+PERSON,thomas smyth,1
+PERSON,javan consort,1
+PERSON,thomas tudd,1
+PERSON,gabriel towerson,1
+PERSON,englishman,1
+PERSON,crosse-barre-shot,1
+PERSON,warehouse,1
+PERSON,dutch fray,1
+PERSON,marquess earl,1
+PERSON,vzbek,1
+PERSON,chan azam duke,1
+PERSON,chan azam,1
+PERSON,ragas,1
+PERSON,chanchanna,1
+PERSON,kelich,1
+PERSON,hassany,1
+PERSON,abdelasan,1
+PERSON,hoia nassan,1
+PERSON,ollibanum,1
+PERSON,indicos,1
+PERSON,diu,1
+PERSON,keymalladaia,1
+PERSON,grochie,1
+PERSON,grochy,1
+PERSON,bachin,1
+PERSON,caya,1
+PERSON,curracurras,1
+PERSON,amadavar,1
+PERSON,dodsworth,1
+PERSON,mitford,1
+PERSON,damon,1
+PERSON,castelletta,1
+PERSON,gogo,1
+PERSON,nicholas vfflet,1
+PERSON,elkinton,1
+PERSON,outward grace,1
+PERSON,mio mio,1
+PERSON,mocrib chan,1
+PERSON,jewel ballest,1
+PERSON,havaz gemall,1
+PERSON,sizeda,1
+PERSON,corronne,1
+PERSON,matron hang,1
+PERSON,pepwell,1
+PERSON,middleton,1
+PERSON,hosiander,1
+PERSON,henry middleton,1
+PERSON,bangham,1
+PERSON,tanris,1
+PERSON,shabas,1
+PERSON,hergonen,1
+PERSON,davis,1
+PERSON,banda,1
+PERSON,dodoneus,1
+PERSON,aleppo mocha,1
+PERSON,gallata,1
+PERSON,charatza sophia,1
+PERSON,mouth thereabouts,1
+PERSON,bashawe,1
+PERSON,a bashawe of aleppo,1
+PERSON,jehovah,1
+PERSON,john chrysostom,1
+PERSON,gasparo malipiero,1
+PERSON,jewel artificial sew therein,1
+PERSON,maffio,1
+PERSON,andrea dandolo,1
+PERSON,chinsan,1
+PERSON,tarsa,1
+PERSON,haiton,1
+PERSON,haloon,1
+PERSON,gazara gazara,1
+PERSON,casan,1
+PERSON,agarens,1
+PERSON,cacabe,1
+PERSON,cotolusa,1
+PERSON,mortimer,1
+PERSON,knolls,1
+PERSON,volga cazan,1
+PERSON,vachen vachen,1
+PERSON,quansy,1
+PERSON,conchalys,1
+PERSON,taeis,1
+PERSON,xinguea,1
+PERSON,ruggerius,1
+PERSON,amacao,1
+PERSON,gaspar viegas,1
+PERSON,chiutaisu,1
+PERSON,chiutaiso,1
+PERSON,colai,1
+PERSON,zin,1
+PERSON,chia,1
+PERSON,yun,1
+PERSON,pucinsu,1
+PERSON,furio,1
+PERSON,cifu cihien,1
+PERSON,cifu,1
+PERSON,pucimfu,1
+PERSON,cia,1
+PERSON,samoieds,1
+PERSON,duina,1
+PERSON,pheodor euanowich,1
+PERSON,coracei vlani,1
+PERSON,begi,1
+PERSON,methegline,1
+PERSON,caiak vlans,1
+PERSON,doller,1
+PERSON,cercesians petigorens,1
+PERSON,murzon,1
+PERSON,etymon,1
+PERSON,reppa,1
+PERSON,syslu,1
+PERSON,reppagogi,1
+PERSON,boris,1
+PERSON,mutezuma,1
+PERSON,mawr,1
+PERSON,owen gwynedd,1
+PERSON,bartholomew,1
+PERSON,genua,1
+PERSON,lombardie,1
+PERSON,capricorn,1
+PERSON,auricanos,1
+PERSON,porco,1
+PERSON,cacilla,1
+PERSON,tacana,1
+PERSON,guayras,1
+PERSON,castro,1
+PERSON,limpi,1
+PERSON,guancavilca,1
+PERSON,navincopa,1
+PERSON,acoria,1
+PERSON,don francisco,1
+PERSON,pero fernandes,1
+PERSON,anill,1
+PERSON,tapeaca,1
+PERSON,tapeaca tlascalla,1
+PERSON,isaiah,1
+PERSON,guanacapa,1
+PERSON,fernando cortes,1
+PERSON,chucos,1
+PERSON,motecuma,1
+PERSON,pizarre,1
+PERSON,collasuyo and^suyo,1
+PERSON,hanansaya,1
+PERSON,vrinsaya,1
+PERSON,quipocamayos,1
+PERSON,saint julian,1
+PERSON,marquis englishman,1
+PERSON,rico,1
+PERSON,john pa^s exile,1
+PERSON,maix,1
+PERSON,blackbird curlewe,1
+PERSON,soale,1
+PERSON,cassoorwa,1
+PERSON,^i^s,1
+PERSON,buff,1
+PERSON,strawberry claret-wine,1
+PERSON,lemnia colliman,1
+PERSON,collman,1
+PERSON,walter cary,1
+PERSON,carriman,1
+PERSON,cary,1
+PERSON,sene,1
+PERSON,kellette,1
+PERSON,balen lo m'esburbat depe,1
+PERSON,candish,1
+PERSON,macanas,1
+PERSON,imperiall,1
+PERSON,arawca,1
+PERSON,saint mary,1
+PERSON,juan fernandes,1
+PERSON,alonso perezbueno,1
+PERSON,porto,1
+PERSON,don alonso,1
+PERSON,raffe,1
+PERSON,guayaquill,1
+PERSON,quintera,1
+PERSON,gonzales john pizarri,1
+PERSON,martin de alcantara,1
+PERSON,eve,1
+PERSON,chachapuya muyupampa,1
+PERSON,ill be craggy,1
+PERSON,charmac,1
+PERSON,marca marquilla,1
+PERSON,cozco,1
+PERSON,perez,1
+PERSON,sparke,1
+PERSON,diu^rs gallon,1
+PERSON,magra,1
+PERSON,andrea,1
+PERSON,pagna,1
+PERSON,atabalipas,1
+PERSON,cochilimaca,1
+PERSON,cosopanga,1
+PERSON,sebastian of bernalcasar,1
+PERSON,hispaniola saint,1
+PERSON,john cuba,1
+PERSON,mochachos,1
+PERSON,verde guinea,1
+PERSON,christendom,1
+PERSON,canaan abraham,1
+PERSON,exquiline,1
+PERSON,ouiedo,1
+PERSON,brasill,1
+PERSON,vtias,1
+PERSON,bermudan,1
+PERSON,guinnie,1
+PERSON,biscayne,1
+PERSON,henry seimer,1
+PERSON,fredrick genebelli,1
+PERSON,ely,1
+PERSON,beza,1
+PERSON,gabriel ramos beiarano,1
+PERSON,diego peres,1
+PERSON,rey,1
+PERSON,deu^reux,1
+PERSON,sidney,1
+PERSON,wingfield,1
+PERSON,lisban,1
+PERSON,richard wingfield,1
+PERSON,anthony winfield,1
+PERSON,cascais,1
+PERSON,calais,1
+PERSON,calis,1
+PERSON,charles howard,1
+PERSON,lasbon,1
+PERSON,coniers clifford,1
+PERSON,thomas gerard,1
+PERSON,martial,1
+PERSON,francis vere,1
+PERSON,earl be,1
+PERSON,thomas howard,1
+PERSON,howard,1
+PERSON,richard levison,1
+PERSON,edward hobby knight,1
+PERSON,don antonio de corolla,1
+PERSON,don pedro cord^^,1
+PERSON,xeres,1
+PERSON,faraon,1
+PERSON,guilly,1
+PERSON,walter ral^igh,1
+PERSON,hollander,1
+PERSON,john norris,1
+PERSON,lee,1
+PERSON,subu,1
+PERSON,sofroi,1
+PERSON,mezdaga,1
+PERSON,ham lisnan,1
+PERSON,lisnan,1
+PERSON,sacerrima,1
+PERSON,dabah,1
+PERSON,gunaigell,1
+PERSON,pedro de navarra,1
+PERSON,rachich be,1
+PERSON,tebuhasan,1
+PERSON,bicri,1
+PERSON,zeneta,1
+PERSON,tegorarim,1
+PERSON,caphsa,1
+PERSON,mansor,1
+PERSON,hitherto describe,1
+PERSON,carovan,1
+PERSON,bassa seleman,1
+PERSON,mandinga et,1
+PERSON,hiopia congo angela butua,1
+PERSON,bilbesh,1
+PERSON,fetissos,1
+PERSON,salsaparillia,1
+PERSON,outward appearance old,1
+PERSON,morinni,1
+PERSON,netherlander,1
+PERSON,pearl diamond,1
+PERSON,berbela,1
+PERSON,malemba,1
+PERSON,incorimbas,1
+PERSON,alvaro,1
+PERSON,flotta,1
+PERSON,don philip,1
+PERSON,aluarez,1
+PERSON,imbra christos,1
+PERSON,nahu,1
+PERSON,roger prince,1
+PERSON,rog,1
+PERSON,ascalon,1
+PERSON,marchisius,1
+PERSON,baldach,1
+PERSON,antioch,1
+PERSON,eadmerus,1
+PERSON,indulgence,1
+PERSON,gallias,1
+PERSON,fro^ gregory,1
+PERSON,drogerman,1
+PERSON,cadie,1
+PERSON,eden,1
+PERSON,vizier bassa,1
+PERSON,osma^s brethren,1
+PERSON,timariot,1
+PERSON,casliaraga,1
+PERSON,livia,1
+PERSON,sinai,1
+PERSON,jewel plume,1
+PERSON,cephir micza,1
+PERSON,alphonso,1
+PERSON,darma canistthol aabidon,1
+PERSON,darma,1
+PERSON,joseph canisthol,1
+PERSON,alchasom magli,1
+PERSON,persia,1
+PERSON,nazareth,1
+PERSON,arabi^^,1
+PERSON,hull,1
+PERSON,abutua,1
+PERSON,manamotapa,1
+PERSON,duana,1
+PERSON,jewel own,1
+PERSON,tilburie,1
+PERSON,zant,1
+PERSON,sanderson,1
+PERSON,johnson,1
+PERSON,paul pinder,1
+PERSON,beglerbie,1
+PERSON,balsara,1
+PERSON,cris,1
+PERSON,achen java,1
+PERSON,jerkin white,1
+PERSON,pallamkin,1
+PERSON,commeres,1
+PERSON,rosquilhos,1
+PERSON,benianes,1
+PERSON,mane powder,1
+PERSON,sherie,1
+PERSON,donna,1
+PERSON,luis de britto,1
+PERSON,huzein bashaw,1
+PERSON,huzein acquaint,1
+PERSON,triumphall,1
+PERSON,miletarie,1
+PERSON,castrense,1
+PERSON,hee possesseth,1
+PERSON,cassio,1
+PERSON,deus,1
+PERSON,keepe vnto,1
+PERSON,isarell,1
+PERSON,flattereth some,1
+PERSON,wil follow,1
+PERSON,qui de manu tua,1
+PERSON,ben seene,1
+PERSON,seeng,1
+PERSON,isaac abraham,1
+PERSON,ioseph iacob,1
+PERSON,queene temperance,1
+PERSON,stenny,1
+PERSON,constantius,1
+PERSON,roome,1
+PERSON,brutanie,1
+PERSON,al others,1
+PERSON,naked,1
+PERSON,common wealth,1
+PERSON,story,1
+PERSON,pamphlets,1
+PERSON,poesie,1
+PERSON,smiles,1
+PERSON,escape,1
+PERSON,overton,1
+PERSON,the duke of,1
+PERSON,bee neuer,1
+PERSON,ancester,1
+PERSON,cnut,1
+PERSON,norman,1
+PERSON,rumneys,1
+PERSON,grasse,1
+PERSON,gilds,1
+PERSON,showe,1
+PERSON,grandsire chilterns,1
+PERSON,beechen,1
+PERSON,tame,1
+PERSON,inuiteth crystill,1
+PERSON,eightth,1
+PERSON,mask,1
+PERSON,weald,1
+PERSON,oxney,1
+PERSON,rumney,1
+PERSON,whi^^,1
+PERSON,zurichgow,1
+PERSON,argow,1
+PERSON,aelius gracilis,1
+PERSON,leucium,1
+PERSON,al vnto,1
+PERSON,ceremoniall,1
+PERSON,tully,1
+PERSON,theee,1
+PERSON,brason,1
+PERSON,bee fewe,1
+PERSON,monopolies,1
+PERSON,inward beggar,1
+PERSON,bribe,1
+PERSON,faine,1
+PERSON,gentiles,1
+PERSON,levite,1
+PERSON,aarons cosen-germaine,1
+PERSON,levi,1
+PERSON,eliseus,1
+PERSON,owles,1
+PERSON,barne,1
+PERSON,dough,1
+PERSON,hazard thy soule,1
+PERSON,pluto,1
+PERSON,alex,1
+PERSON,certaine,1
+PERSON,gazalup,1
+PERSON,fareth,1
+PERSON,bondman,1
+PERSON,spunges,1
+PERSON,alexander of,1
+PERSON,deitie,1
+PERSON,captaine newport,1
+PERSON,al kind,1
+PERSON,euer vnquiet,1
+PERSON,deborah,1
+PERSON,byshoppes,1
+PERSON,diacrij,1
+PERSON,christian common-wealth,1
+PERSON,knightly brethren,1
+PERSON,thessalian souldier,1
+PERSON,meere courage,1
+PERSON,oeconomie,1
+PERSON,alexander seuerus,1
+PERSON,naturall,1
+PERSON,common-wealth,1
+PERSON,amelesseagoras,1
+PERSON,romes common-wealth,1
+PERSON,counrrey,1
+PERSON,manie nations,1
+PERSON,edictes,1
+PERSON,knitte,1
+PERSON,marca de aeona,1
+PERSON,cowmon-wealth,1
+PERSON,bee able,1
+PERSON,hermonie,1
+PERSON,bee the daughter of mars,1
+PERSON,ciuill discipline,1
+PERSON,byshop,1
+PERSON,pastour,1
+PERSON,aristotles common-wealth,1
+PERSON,beastes,1
+PERSON,encountreth euery,1
+PERSON,therefore licurgus,1
+PERSON,prodigal,1
+PERSON,fathers tomb,1
+PERSON,drachmaes,1
+PERSON,cornelius lentulus,1
+PERSON,sura,1
+PERSON,bee cleare,1
+PERSON,leprcum,1
+PERSON,predecessours,1
+PERSON,misleadeth,1
+PERSON,fidelitie,1
+PERSON,barber,1
+PERSON,damocles,1
+PERSON,sestertiaes,1
+PERSON,argen^um,1
+PERSON,videt quam longe,1
+PERSON,se hab•it,1
+PERSON,commō,1
+PERSON,matth,1
+PERSON,counsellor,1
+PERSON,sell iustice,1
+PERSON,subiectes,1
+PERSON,seller,1
+PERSON,boast of wealth,1
+PERSON,ingratefull,1
+ORG,church,333
+ORG,bee,184
+ORG,senate,154
+ORG,state,117
+ORG,kings,86
+ORG,apollo,66
+ORG,christendom,64
+ORG,mercury,58
+ORG,realme,51
+ORG,religion,45
+ORG,court,44
+ORG,countrey,42
+ORG,constantinople,40
+ORG,phoebus,39
+ORG,trade,39
+ORG,turkes,38
+ORG,caesar,36
+ORG,citizens,36
+ORG,romanes,33
+ORG,iustice,33
+ORG,nations,31
+ORG,spaine,31
+ORG,iewes,30
+ORG,mermont,30
+ORG,magistrate,29
+ORG,constantina,29
+ORG,iudges,27
+ORG,florence,26
+ORG,riches,26
+ORG,picarro,26
+ORG,salomon,24
+ORG,cicero,21
+ORG,magistrates,21
+ORG,commonwealth,20
+ORG,demogorgon,20
+ORG,solon,20
+ORG,negro,20
+ORG,kingdome,20
+ORG,kingdomes,19
+ORG,nobles,19
+ORG,countries,19
+ORG,nanquin,19
+ORG,churches,17
+ORG,estate,17
+ORG,prouince,17
+ORG,indies,17
+ORG,plato,17
+ORG,euery,17
+ORG,clarissa,17
+ORG,shee,16
+ORG,acosta,16
+ORG,atabaliba,16
+ORG,turke,15
+ORG,casan,15
+ORG,tribunes,14
+ORG,cathay,14
+ORG,thomas,13
+ORG,bacchus,13
+ORG,bishop,13
+ORG,duke,13
+ORG,army,13
+ORG,fez,13
+ORG,pedro de navarra,13
+ORG,honour,13
+ORG,lords,12
+ORG,spirit,12
+ORG,gallies,12
+ORG,emperour,12
+ORG,maiesty,12
+ORG,fathers,12
+ORG,nobilitie,12
+ORG,aromaia,12
+ORG,puna,12
+ORG,olympus,11
+ORG,time,11
+ORG,arts,11
+ORG,gospell,11
+ORG,tombuto,11
+ORG,tyrone,11
+ORG,mac,11
+ORG,euphrates,11
+ORG,aristotle,10
+ORG,florentines,10
+ORG,romaines,10
+ORG,grace,10
+ORG,senates,10
+ORG,flanders,10
+ORG,knight,10
+ORG,goodman,10
+ORG,gouernment,10
+ORG,bamba,10
+ORG,florion,10
+ORG,arno,10
+ORG,potozi,10
+ORG,vologda,10
+ORG,cadiz,10
+ORG,neptune,9
+ORG,bees,9
+ORG,saints,9
+ORG,ceres,9
+ORG,brill,9
+ORG,gualata,9
+ORG,canker of englands common-wealth,9
+ORG,brohars,9
+ORG,moor,9
+ORG,tacitus,8
+ORG,ancestors,8
+ORG,neuerthelesse,8
+ORG,christendome,8
+ORG,histories,8
+ORG,amyntas,8
+ORG,tityus,8
+ORG,cytheraea,8
+ORG,commerce,8
+ORG,governours,8
+ORG,treatise,8
+ORG,fraunce,8
+ORG,nobility,8
+ORG,cortes,8
+ORG,exchange,8
+ORG,connaght,8
+ORG,iob,8
+ORG,adena,8
+ORG,avarice,8
+ORG,cevola,8
+ORG,tumbez,8
+ORG,lambert,8
+ORG,colmogro,8
+ORG,the house of loreto,8
+ORG,inca,8
+ORG,vizier,8
+ORG,tiberius,7
+ORG,nilus,7
+ORG,william,7
+ORG,faith,7
+ORG,house,7
+ORG,nation,7
+ORG,parliament,7
+ORG,doth,7
+ORG,the king of spaine,7
+ORG,gentleman,7
+ORG,the west indies,7
+ORG,fig,7
+ORG,capua,7
+ORG,letters,7
+ORG,moone,7
+ORG,monasteries,7
+ORG,benedictine,7
+ORG,wealth,7
+ORG,un,6
+ORG,emperours,6
+ORG,iudge,6
+ORG,sonne,6
+ORG,dukes,6
+ORG,palace,6
+ORG,countrie,6
+ORG,republike,6
+ORG,avernus,6
+ORG,venus,6
+ORG,cyclops,6
+ORG,macrobius,6
+ORG,caesars,6
+ORG,nec,6
+ORG,asse,6
+ORG,mountegle,6
+ORG,ezzeranghi,6
+ORG,amiri,6
+ORG,pilgrim,6
+ORG,nith,6
+ORG,tay,6
+ORG,arrane,6
+ORG,^oft,6
+ORG,jew arabian moor,6
+ORG,fergus,6
+ORG,phillipides,6
+ORG,poena,6
+ORG,lapland,6
+ORG,limbus,6
+ORG,brocker,6
+ORG,caviat,6
+ORG,holland saxone,6
+ORG,coin plak acheson,6
+ORG,snadoun,6
+ORG,soundbroughhead,6
+ORG,commonweale,6
+ORG,paulo,6
+ORG,ships,6
+ORG,gratiana,6
+ORG,navy,6
+ORG,catholique,6
+ORG,ptolomey,6
+ORG,maldiva,6
+ORG,mercurius britannicus,6
+ORG,epuremei,6
+ORG,prov,6
+ORG,censors,6
+ORG,herranand,6
+ORG,peeres,5
+ORG,maister,5
+ORG,scipio,5
+ORG,carnall,5
+ORG,trinity,5
+ORG,tyrant,5
+ORG,knowne,5
+ORG,knights,5
+ORG,treasury,5
+ORG,constantine,5
+ORG,cardinals,5
+ORG,commission,5
+ORG,iesuites,5
+ORG,admirall,5
+ORG,chiron,5
+ORG,gorgon,5
+ORG,diuell,5
+ORG,diuine,5
+ORG,sunne,5
+ORG,hannibal,5
+ORG,germanie,5
+ORG,content,5
+ORG,medler,5
+ORG,samson,5
+ORG,crosse,5
+ORG,honours,5
+ORG,tribe,5
+ORG,latines,5
+ORG,commo^,5
+ORG,alsoe,5
+ORG,tesegdelt,5
+ORG,gago,5
+ORG,diuinitie,5
+ORG,titus,5
+ORG,commons,5
+ORG,custome,5
+ORG,mariners,5
+ORG,lemster,5
+ORG,palatine,5
+ORG,democritus,5
+ORG,plague,5
+ORG,neighbours,5
+ORG,the common-wealth,5
+ORG,mistresse,5
+ORG,authority,5
+ORG,vellocatus,5
+ORG,cruelty,5
+ORG,vvisdome,5
+ORG,thieues,5
+ORG,councellors,5
+ORG,banda,5
+ORG,cain,4
+ORG,fleming,4
+ORG,whereupon,4
+ORG,pola,4
+ORG,crowne,4
+ORG,councell,4
+ORG,imperialls,4
+ORG,the court of rome,4
+ORG,erebus,4
+ORG,eusebius,4
+ORG,battus,4
+ORG,autolicus,4
+ORG,sun,4
+ORG,fox,4
+ORG,creatures,4
+ORG,wisedome,4
+ORG,pouertie,4
+ORG,diogenes,4
+ORG,commodities,4
+ORG,politicall,4
+ORG,merchants,4
+ORG,the church of god,4
+ORG,iewell,4
+ORG,plate,4
+ORG,angell,4
+ORG,the university of leyden,4
+ORG,ravaillac,4
+ORG,marius,4
+ORG,regions,4
+ORG,iulius caesar,4
+ORG,land,4
+ORG,monarchies,4
+ORG,cesar,4
+ORG,maroco,4
+ORG,giraffa,4
+ORG,shore,4
+ORG,artaxerxes,4
+ORG,hebrewes,4
+ORG,oligarchia,4
+ORG,villages,4
+ORG,vvho,4
+ORG,amana,4
+ORG,ocaywita,4
+ORG,caiama,4
+ORG,winicapora,4
+ORG,vislieres,4
+ORG,marguarita,4
+ORG,rodrigo de caranca,4
+ORG,canker,4
+ORG,portugall,4
+ORG,mart towne,4
+ORG,montesteur,4
+ORG,brandis,4
+ORG,inn,4
+ORG,dantzke,4
+ORG,altar,4
+ORG,raphael volaterranus,4
+ORG,nairos,4
+ORG,nairo-kinswoman,4
+ORG,solon solon solon,4
+ORG,strabo,4
+ORG,mutar,4
+ORG,lamonites and catabanus,4
+ORG,taissu,4
+ORG,fernandes,4
+ORG,tungran,4
+ORG,trucon,4
+ORG,parcaram,4
+ORG,diu,4
+ORG,^^^ lewis de vrreta,4
+ORG,amanes l^^^^^^,4
+ORG,mazva,4
+ORG,weroance,4
+ORG,tiguez,4
+ORG,leah,4
+ORG,orapacon,4
+ORG,hernando luche,4
+ORG,strabo pliny,4
+ORG,phornutus,4
+ORG,marco de nisa,4
+ORG,magellan,4
+ORG,abubecr,4
+ORG,marriners,4
+ORG,danes,4
+ORG,monastery,4
+ORG,hees,4
+ORG,the mandible of the common-wealth,4
+ORG,decrees,4
+ORG,armes,4
+ORG,rulers,4
+ORG,care,4
+ORG,pangranes,4
+ORG,quavicay,4
+ORG,bonzi,4
+ORG,millions,4
+ORG,corporations,4
+ORG,gouerned trades,4
+ORG,iniury,4
+ORG,inconuenience,4
+ORG,gouernment in trade,4
+ORG,passiue,4
+ORG,cato,3
+ORG,crown,3
+ORG,terence,3
+ORG,gape,3
+ORG,pyrrhus,3
+ORG,carlisle viscount doncaster,3
+ORG,nicholas,3
+ORG,edward,3
+ORG,cloath,3
+ORG,order,3
+ORG,loue,3
+ORG,houses,3
+ORG,spouse,3
+ORG,apostles,3
+ORG,idoll,3
+ORG,devill,3
+ORG,giouanni,3
+ORG,principalitie,3
+ORG,the state of the common-wealth,3
+ORG,otho,3
+ORG,the venetian marchants,3
+ORG,tyrants,3
+ORG,the venetian senate,3
+ORG,the king of england,3
+ORG,nobillity,3
+ORG,mufti,3
+ORG,constable,3
+ORG,vpo^,3
+ORG,monarchie,3
+ORG,fabius,3
+ORG,deucalion,3
+ORG,cupid,3
+ORG,admetus,3
+ORG,barons,3
+ORG,bishops,3
+ORG,chamber,3
+ORG,romain,3
+ORG,iudiciall,3
+ORG,angels,3
+ORG,christianitie,3
+ORG,sauoy,3
+ORG,fed,3
+ORG,philosophie,3
+ORG,^e,3
+ORG,nauigations,3
+ORG,realmes,3
+ORG,the church of england,3
+ORG,colliman,3
+ORG,iangheer,3
+ORG,exchequer,3
+ORG,lombards,3
+ORG,herodotus,3
+ORG,world,3
+ORG,sonnes,3
+ORG,muse,3
+ORG,theodosius,3
+ORG,bartas,3
+ORG,royston,3
+ORG,pasquil,3
+ORG,epictetus,3
+ORG,christ,3
+ORG,philosophicall,3
+ORG,commanders,3
+ORG,sons,3
+ORG,hollanders,3
+ORG,israell,3
+ORG,cato of vtica,3
+ORG,oligarchie,3
+ORG,polybius,3
+ORG,paulus aemilius,3
+ORG,alferis,3
+ORG,iews,3
+ORG,barbarossa the turk,3
+ORG,southward,3
+ORG,elgiumuha,3
+ORG,bzo,3
+ORG,heli,3
+ORG,mechanicall,3
+ORG,ford,3
+ORG,canons,3
+ORG,melius,3
+ORG,capitoll,3
+ORG,sem,3
+ORG,iosua,3
+ORG,nabuchodonosor,3
+ORG,themistocles,3
+ORG,towns,3
+ORG,times,3
+ORG,tobacco,3
+ORG,pride,3
+ORG,cosmo de medicis,3
+ORG,pigmalion,3
+ORG,millaine,3
+ORG,degrees,3
+ORG,citties of europe,3
+ORG,oath,3
+ORG,rhodes,3
+ORG,poperie,3
+ORG,donnel,3
+ORG,bacon,3
+ORG,mauritz,3
+ORG,delphs,3
+ORG,the meridian denmark,3
+ORG,finmark,3
+ORG,scondia,3
+ORG,helsenburg lanscron,3
+ORG,helsenburg,3
+ORG,righa,3
+ORG,aleburg nicopia,3
+ORG,gottorp,3
+ORG,meldorp,3
+ORG,bosnan,3
+ORG,barta and genesua,3
+ORG,wexel 2,3
+ORG,borussia,3
+ORG,netherlander,3
+ORG,wittenberg,3
+ORG,the senate of the general state reside,3
+ORG,leyden,3
+ORG,harlam,3
+ORG,cypres,3
+ORG,verres,3
+ORG,repentance,3
+ORG,magnifie,3
+ORG,needie,3
+ORG,howbeit,3
+ORG,pericles,3
+ORG,draco,3
+ORG,wee,3
+ORG,creature,3
+ORG,divan,3
+ORG,trigautius,3
+ORG,tigris,3
+ORG,tribute,3
+ORG,friend,3
+ORG,riuer,3
+ORG,booke,3
+ORG,apparell,3
+ORG,trades,3
+ORG,iames,3
+ORG,gentry,3
+ORG,ne,3
+ORG,nauigation,3
+ORG,presse,3
+ORG,whosoeuer,3
+ORG,barbers,3
+ORG,sleepe,3
+ORG,seigniory,3
+ORG,"countrey, &",3
+ORG,countrys,3
+ORG,families,3
+ORG,dominion,3
+ORG,lycurgus,3
+ORG,fame,3
+ORG,colledges,3
+ORG,dartmouth,3
+ORG,eshim,3
+ORG,carat,3
+ORG,year^,3
+ORG,judaisme,3
+ORG,cihien,3
+ORG,tlascalla,3
+ORG,angra,3
+ORG,villa franca,3
+ORG,ulysses,2
+ORG,dionysius,2
+ORG,scylla,2
+ORG,kingdom court,2
+ORG,unsettle,2
+ORG,arcadius,2
+ORG,aratus,2
+ORG,fishes,2
+ORG,philip,2
+ORG,waterford,2
+ORG,emmeley,2
+ORG,clanmorris thomas bowrke,2
+ORG,pierce,2
+ORG,ikerine,2
+ORG,butler,2
+ORG,liberty,2
+ORG,caliphe,2
+ORG,pilgrims,2
+ORG,eagle,2
+ORG,israels,2
+ORG,divell,2
+ORG,mercie,2
+ORG,sloth hereafter,2
+ORG,pepin,2
+ORG,nicephorus,2
+ORG,ciuil,2
+ORG,pera,2
+ORG,aquileia,2
+ORG,costes,2
+ORG,hospitall,2
+ORG,speech,2
+ORG,bucentauro,2
+ORG,cornari,2
+ORG,the ducal palace,2
+ORG,cornares,2
+ORG,gate,2
+ORG,apulia and calabria,2
+ORG,vrsini,2
+ORG,imperiall,2
+ORG,fidelity,2
+ORG,sumptuousnesse,2
+ORG,dalmatia,2
+ORG,the venetian baily,2
+ORG,dragoman,2
+ORG,archipelago,2
+ORG,ieronimo zuccate,2
+ORG,state of the common-wealth,2
+ORG,secretaries,2
+ORG,mesquite,2
+ORG,ambassadour,2
+ORG,the king of portugall,2
+ORG,selim,2
+ORG,the citty and dutchy,2
+ORG,languedoc,2
+ORG,leagues,2
+ORG,predecessours,2
+ORG,pembroke,2
+ORG,amintas,2
+ORG,pembrokiana,2
+ORG,eurus,2
+ORG,memnon,2
+ORG,gape gulf of avernus,2
+ORG,thirsis,2
+ORG,elpinus,2
+ORG,neptune ceres,2
+ORG,pan,2
+ORG,demiurgon,2
+ORG,clotho lachesis,2
+ORG,peleus and thetis,2
+ORG,rhadamanthus,2
+ORG,geryon,2
+ORG,the sun apollo,2
+ORG,cibele,2
+ORG,hyperion,2
+ORG,phaeton,2
+ORG,olympus phoebus,2
+ORG,battus jove,2
+ORG,cytheraeaes mean,2
+ORG,juno,2
+ORG,idols,2
+ORG,tornay,2
+ORG,vbi,2
+ORG,crocodile,2
+ORG,scarlet,2
+ORG,the church,2
+ORG,diademe,2
+ORG,countie selides,2
+ORG,vadislaus,2
+ORG,rogues,2
+ORG,sepulchers,2
+ORG,the prince of philosophers,2
+ORG,childe,2
+ORG,comedies,2
+ORG,forasmuch,2
+ORG,sardius,2
+ORG,topas,2
+ORG,chrysophras,2
+ORG,pina platana,2
+ORG,hamaccas,2
+ORG,carib,2
+ORG,mischiefes,2
+ORG,elephant,2
+ORG,elephants,2
+ORG,veij,2
+ORG,ioue,2
+ORG,theophanes,2
+ORG,chappell,2
+ORG,numa,2
+ORG,damsell,2
+ORG,laban,2
+ORG,abrahams,2
+ORG,iohn,2
+ORG,guignard,2
+ORG,faux,2
+ORG,clerics,2
+ORG,peter-pence,2
+ORG,auignon,2
+ORG,sussex essex,2
+ORG,bellona mars,2
+ORG,uprightness,2
+ORG,lazarus,2
+ORG,mace,2
+ORG,absalon,2
+ORG,ocean,2
+ORG,"iob, dauid",2
+ORG,criticall,2
+ORG,gods church,2
+ORG,globe,2
+ORG,pharaohs court,2
+ORG,sheep,2
+ORG,concord,2
+ORG,timocraty,2
+ORG,counsell,2
+ORG,me^,2
+ORG,the estate of the common,2
+ORG,co^mitted,2
+ORG,heads,2
+ORG,po^^e,2
+ORG,maximino,2
+ORG,constantinopla,2
+ORG,mosaquio de salabia,2
+ORG,mosaquio,2
+ORG,sargapiso,2
+ORG,iraell,2
+ORG,tirantinos,2
+ORG,souldieres marques de pescaro,2
+ORG,breda,2
+ORG,hemrun,2
+ORG,teijeut,2
+ORG,hegeira,2
+ORG,tenez,2
+ORG,leo,2
+ORG,necaus,2
+ORG,sucaicada,2
+ORG,nabil,2
+ORG,bathe,2
+ORG,bensart,2
+ORG,gumi,2
+ORG,ghir,2
+ORG,the mahometan albeit,2
+ORG,ibnu rachich,2
+ORG,gaoga,2
+ORG,quiloa,2
+ORG,laurence,2
+ORG,giacchi,2
+ORG,dukedome,2
+ORG,noble,2
+ORG,caperculion,2
+ORG,delphian bay,2
+ORG,alexander,2
+ORG,divyne,2
+ORG,isis,2
+ORG,thetis,2
+ORG,jove,2
+ORG,flesh,2
+ORG,gothes and vandales,2
+ORG,daniels,2
+ORG,consular,2
+ORG,thrasymenus,2
+ORG,pretour,2
+ORG,delegates,2
+ORG,hierusalem,2
+ORG,iudea,2
+ORG,pharao,2
+ORG,mani-corimba,2
+ORG,panza,2
+ORG,madrill,2
+ORG,quintus,2
+ORG,nymph,2
+ORG,vpon,2
+ORG,martin,2
+ORG,pismire,2
+ORG,staple,2
+ORG,patriots,2
+ORG,deere,2
+ORG,register,2
+ORG,bankers,2
+ORG,maketh,2
+ORG,idea,2
+ORG,the west-indies,2
+ORG,pamphlet,2
+ORG,wealth felicitie,2
+ORG,the canker of englands common-wealth,2
+ORG,cardinall,2
+ORG,commandements,2
+ORG,signiory,2
+ORG,castile,2
+ORG,hemisphere,2
+ORG,colombus,2
+ORG,the cittie of saint domingo,2
+ORG,hispagnuola,2
+ORG,equinoctiall,2
+ORG,cape de velas,2
+ORG,araja,2
+ORG,the gulphe of cariari,2
+ORG,citty of saint domingo,2
+ORG,imitation of ptolomie,2
+ORG,accou^ts,2
+ORG,sheriffe,2
+ORG,the questor of the countie,2
+ORG,"barons, earles",2
+ORG,wisby,2
+ORG,polanders,2
+ORG,the senate of the kingdome,2
+ORG,weesills,2
+ORG,the cities in spaine,2
+ORG,this geographicall worke,2
+ORG,army of citizens,2
+ORG,woods,2
+ORG,caurus,2
+ORG,the country of helvetia,2
+ORG,germaine,2
+ORG,turgow,2
+ORG,colledge of geneva,2
+ORG,herrng,2
+ORG,the commonwealth of holland,2
+ORG,the citty and country,2
+ORG,lakes,2
+ORG,the commonwealth of valence,2
+ORG,embdena,2
+ORG,cittie of this countrie,2
+ORG,cittizens,2
+ORG,the countrie a countie,2
+ORG,altenna,2
+ORG,mechanicke arts,2
+ORG,vniversity,2
+ORG,pipin,2
+ORG,metropolitan cittie,2
+ORG,the river pleissena,2
+ORG,citties of misnia,2
+ORG,the library of bessarion cardinall of nicen,2
+ORG,the pisanian armies,2
+ORG,armory,2
+ORG,citties of italie,2
+ORG,actiolinus romaninus,2
+ORG,university of padua,2
+ORG,the emperour charles,2
+ORG,clarissa of africa,2
+ORG,morbon,2
+ORG,turgon,2
+ORG,pimon,2
+ORG,meurine,2
+ORG,citizens of rome,2
+ORG,vnion,2
+ORG,cōmon,2
+ORG,eſtate,2
+ORG,phoenicia,2
+ORG,the roman church,2
+ORG,paul,2
+ORG,saint mark church,2
+ORG,pinnacle,2
+ORG,the duke court,2
+ORG,fluentini,2
+ORG,valy of arno,2
+ORG,cosmo,2
+ORG,meniato,2
+ORG,medici,2
+ORG,fitz,2
+ORG,odonnel,2
+ORG,cobham,2
+ORG,odonnell,2
+ORG,suetonius,2
+ORG,meluin,2
+ORG,coach,2
+ORG,diet,2
+ORG,aquisgranum,2
+ORG,losanna,2
+ORG,occupier,2
+ORG,plantation,2
+ORG,marcus cato,2
+ORG,begger,2
+ORG,herod,2
+ORG,stones,2
+ORG,nuns,2
+ORG,the christian religion,2
+ORG,prouerbe,2
+ORG,societie,2
+ORG,wil,2
+ORG,aristides,2
+ORG,wil needs,2
+ORG,chariot,2
+ORG,boeotians,2
+ORG,straton,2
+ORG,ismenodora,2
+ORG,rhegium,2
+ORG,the temple of apollo,2
+ORG,institution,2
+ORG,royal ^^e,2
+ORG,fennie place little,2
+ORG,chertsey,2
+ORG,jesus,2
+ORG,iudgement,2
+ORG,dominions,2
+ORG,babylon,2
+ORG,onias onion,2
+ORG,zizis,2
+ORG,h h gen,2
+ORG,troglodytae,2
+ORG,hngaida,2
+ORG,marsias,2
+ORG,curdi,2
+ORG,hungaria,2
+ORG,the council of war,2
+ORG,the king privy council,2
+ORG,gio^orat,2
+ORG,bintam samatra,2
+ORG,pliny,2
+ORG,hamet,2
+ORG,po^ozi yield,2
+ORG,vttamussack,2
+ORG,marco de nisae,2
+ORG,s s cap,2
+ORG,stadius,2
+ORG,botero,2
+ORG,wall paulus de pa'atio,2
+ORG,onias onion h h ios,2
+ORG,muhammed,2
+ORG,abdalmutalif,2
+ORG,mauchia,2
+ORG,garb,2
+ORG,sergius and abdalla,2
+ORG,hugaida,2
+ORG,apostata-jew,2
+ORG,cicala bassanes,2
+ORG,califas,2
+ORG,the pope bull,2
+ORG,meander and marsius,2
+ORG,boccace,2
+ORG,albricus,2
+ORG,arnobius,2
+ORG,olybama,2
+ORG,noah tidea,2
+ORG,the caliphas of bagdet,2
+ORG,hotchtay,2
+ORG,cardandan,2
+ORG,s s anth,2
+ORG,abduxa,2
+ORG,usbech,2
+ORG,porrab pachan,2
+ORG,hereunto resort,2
+ORG,novogrode,2
+ORG,monfart,2
+ORG,xixi,2
+ORG,xaca maristenes,2
+ORG,egyptus,2
+ORG,the turk selym,2
+ORG,zabratus in assiria,2
+ORG,architas,2
+ORG,simandius,2
+ORG,cayro peter,2
+ORG,werowance,2
+ORG,the canagadi camoni auavares malicones,2
+ORG,plautus,2
+ORG,hill,2
+ORG,stadius d,2
+ORG,pedrarius,2
+ORG,pinchao,2
+ORG,herera,2
+ORG,royal council,2
+ORG,guainacapa,2
+ORG,bristol,2
+ORG,ouiedo,2
+ORG,ouied,2
+ORG,kneaz misthisloskoie,2
+ORG,casta,2
+ORG,campo waro the campo waro,2
+ORG,giaran,2
+ORG,taijfa,2
+ORG,auf,2
+ORG,teimaa chalid,2
+ORG,irac,2
+ORG,muavi,2
+ORG,sock reserve,2
+ORG,omar the chalif,2
+ORG,catibas,2
+ORG,muslima,2
+ORG,cassacam,2
+ORG,curaa,2
+ORG,orecotona,2
+ORG,secular,2
+ORG,debtour,2
+ORG,towr,2
+ORG,health,2
+ORG,checker,2
+ORG,catholiques,2
+ORG,baptisme,2
+ORG,kirk,2
+ORG,numbers,2
+ORG,be∣ing,2
+ORG,suns,2
+ORG,mounti∣banke,2
+ORG,rebelliō & treasō,2
+ORG,brought,2
+ORG,friends,2
+ORG,turkie,2
+ORG,christ iesus,2
+ORG,militarie,2
+ORG,empresse,2
+ORG,the church & common-wealth,2
+ORG,forrests,2
+ORG,immunities of church,2
+ORG,titles,2
+ORG,yorke,2
+ORG,thou faeries,2
+ORG,bathes at cairbadon,2
+ORG,graue,2
+ORG,the citie of london,2
+ORG,justice,2
+ORG,vvhich,2
+ORG,hospitals,2
+ORG,inquests,2
+ORG,ward,2
+ORG,treason,2
+ORG,faustus,2
+ORG,printing,2
+ORG,confutation,2
+ORG,lawyer,2
+ORG,vtopia,2
+ORG,hackney,2
+ORG,whoreshee,2
+ORG,thrones,2
+ORG,academy,2
+ORG,dogge,2
+ORG,garment,2
+ORG,husbandman,2
+ORG,frogges,2
+ORG,presents,2
+ORG,the church of nazareth,2
+ORG,the church of loreto,2
+ORG,loreto,2
+ORG,great britaine,2
+ORG,the english nation,2
+ORG,commissions,2
+ORG,fift,2
+ORG,the holy church of rome,2
+ORG,the sea apostolique,2
+ORG,divines,2
+ORG,the church of ireland,2
+ORG,traytors,2
+ORG,the east indies,2
+ORG,virginia,2
+ORG,archdeacon,2
+ORG,prebendaries,2
+ORG,this trade and plantation,2
+ORG,than holy confessours,2
+ORG,gates,2
+ORG,the world,2
+ORG,augustus,2
+ORG,shebna,2
+ORG,apostata,2
+ORG,sentence,2
+ORG,customes and taxations,2
+ORG,popular commoners,2
+ORG,pouertie &,2
+ORG,na∣turall,2
+ORG,curiae,2
+ORG,the senate of rome,2
+ORG,celeres,2
+ORG,tyrrheni,2
+ORG,iouius,2
+ORG,tenza,2
+ORG,artes &,2
+ORG,the church & com∣mon-wealth,2
+ORG,the mammon of luk,2
+ORG,brasenwall,2
+ORG,wil euer,2
+ORG,courte,2
+ORG,vvisedome,2
+ORG,fancie,2
+ORG,fidelitie to fame,2
+ORG,baals priests,2
+ORG,rulers & lawes,2
+ORG,the kingdome of christ,2
+ORG,iustification,2
+ORG,communion of saints,2
+ORG,stipendiars,2
+ORG,the duke of norfolke,2
+ORG,cargreen,2
+ORG,behemoth,2
+ORG,the catholic church,2
+ORG,cabis,2
+ORG,nicobar,2
+ORG,the king court,2
+ORG,brick,2
+ORG,crotche,2
+ORG,bab,2
+ORG,saniacq,2
+ORG,beglerb^ys,2
+ORG,tabolola,2
+ORG,amadavas,2
+ORG,etimon,2
+ORG,blackwall,2
+ORG,l^sse,2
+ORG,calix,2
+ORG,parthia,2
+ORG,sochtai,2
+ORG,thanais,2
+ORG,moscovite,2
+ORG,marterns,2
+ORG,miniver,2
+ORG,plesco,2
+ORG,sea colmogro,2
+ORG,duke house,2
+ORG,cifu,2
+ORG,petigorens,2
+ORG,amador,2
+ORG,chicas,2
+ORG,chuquilla,2
+ORG,hampton,2
+ORG,margarita,2
+ORG,acoa,2
+ORG,alcedon,2
+ORG,potato pine plantin tobacco,2
+ORG,mammyes,2
+ORG,knotsford,2
+ORG,raisin fig,2
+ORG,callz,2
+ORG,cassamarca,2
+ORG,huancapampa,2
+ORG,puente de suaco,2
+ORG,southwark,2
+ORG,lodowick,2
+ORG,amirmia,2
+ORG,sidan,2
+ORG,hangia,2
+ORG,hiaroquin,2
+ORG,the emir de zaida,2
+ORG,dinel,2
+ORG,strength of the citty of babilon,2
+ORG,vnity,2
+ORG,anthenocritus,2
+ORG,wel,2
+ORG,cato's,2
+ORG,forreine commodities,2
+ORG,money,2
+ORG,neighbour,2
+ORG,king and nation,2
+ORG,vsury,2
+ORG,order and gouernment,2
+ORG,equitie,2
+ORG,publique vtility,2
+ORG,the common losse,2
+ORG,the publike liberty of commerce,2
+ORG,the preemption of tinne,2
+ORG,the publike libertie,2
+ORG,the trades of merchants,2
+ORG,mightie trade,2
+ORG,corporation,2
+ORG,encrease of trade,2
+ORG,the companies of merchants,2
+ORG,drapery,2
+ORG,latter,2
+ORG,impaired,2
+ORG,forreine,2
+ORG,improued,2
+ORG,the excesse of the kingdome,2
+ORG,the east india company,2
+ORG,haruest,2
+ORG,men and ships,2
+ORG,the forme of trade,2
+ORG,perpetuanoes,2
+ORG,the decay of trade,2
+ORG,trade of the,2
+ORG,this trade & these merchants,2
+ORG,marriges,1
+ORG,neptunum,1
+ORG,commodus,1
+ORG,romano,1
+ORG,vit^^,1
+ORG,abrevia^,1
+ORG,dyers of cloth,1
+ORG,dormouse,1
+ORG,the master of this,1
+ORG,countrey farme,1
+ORG,measuring,1
+ORG,barley,1
+ORG,thessalonicoensis,1
+ORG,protestantes,1
+ORG,cockle,1
+ORG,crosiers,1
+ORG,catholikes,1
+ORG,stanford,1
+ORG,bonvill,1
+ORG,winchelsey,1
+ORG,maidston thomas finche,1
+ORG,perpoint of,1
+ORG,shelford,1
+ORG,thanet,1
+ORG,nicholas tuftone heon,1
+ORG,nuc,1
+ORG,edward cecil,1
+ORG,conway,1
+ORG,av,1
+ORG,wentworth woodhouse,1
+ORG,overfley,1
+ORG,lux,1
+ORG,durham thomas mortone ho,1
+ORG,winchester walter curle,1
+ORG,george mannering,1
+ORG,lincoln,1
+ORG,coventry,1
+ORG,matthew,1
+ORG,trv,1
+ORG,baltinglas thomas,1
+ORG,lewis,1
+ORG,inrould,1
+ORG,strangford,1
+ORG,richard,1
+ORG,zo'r,1
+ORG,zoare,1
+ORG,knights of shires,1
+ORG,the knights bannerets,1
+ORG,bannners,1
+ORG,knights bannerets,1
+ORG,standard-bearer of millaines common-wealth,1
+ORG,factions,1
+ORG,the state of millaine,1
+ORG,seauenteene prouinces,1
+ORG,the romish church,1
+ORG,band,1
+ORG,the church of royall,1
+ORG,della galza,1
+ORG,historie of italie,1
+ORG,the noble families,1
+ORG,bin,1
+ORG,assassinate,1
+ORG,the conquest of the holy-land,1
+ORG,the holy citty,1
+ORG,the court of the common,1
+ORG,qui porte d'argent au lyon de gueules,1
+ORG,pisa,1
+ORG,florence: d'argent,1
+ORG,fleur de lys,1
+ORG,philip le bell,1
+ORG,liedge,1
+ORG,chamberlaine,1
+ORG,sorceries,1
+ORG,witchcraft,1
+ORG,the common-wealth: whosoeuer,1
+ORG,confiscation,1
+ORG,the state of the emperors,1
+ORG,christian religion,1
+ORG,chimaera,1
+ORG,"usurpers, invaders,",1
+ORG,"rebells, traitors",1
+ORG,stewards,1
+ORG,stewardship,1
+ORG,martyrs,1
+ORG,bench,1
+ORG,the spouse of christ,1
+ORG,counceller,1
+ORG,courtier,1
+ORG,artisan,1
+ORG,impropriator,1
+ORG,diotrephes,1
+ORG,the temple at jerusalem,1
+ORG,saintlib,1
+ORG,texts of scriptures,1
+ORG,"kingdome,",1
+ORG,"nobles and commons, goods",1
+ORG,religion and lawes,1
+ORG,vultures of antichrist,1
+ORG,the oratours and philosophers,1
+ORG,asaphs,1
+ORG,fac,1
+ORG,princes,1
+ORG,apple,1
+ORG,blessednesse,1
+ORG,vnto the temple of the lord she hi'd,1
+ORG,alter,1
+ORG,erasmus,1
+ORG,clisophus,1
+ORG,cor,1
+ORG,hadcomplaint,1
+ORG,the dukes against fortunato bishop of,1
+ORG,kingdome of the lombards,1
+ORG,deerer,1
+ORG,narentines,1
+ORG,ducall,1
+ORG,vrseoli,1
+ORG,the venetian magistrate,1
+ORG,marco iuliano* michaeli,1
+ORG,saint marks chuch,1
+ORG,treuiso,1
+ORG,candace,1
+ORG,balls,1
+ORG,soueraigne magistrate,1
+ORG,the gulphe of fana,1
+ORG,authors,1
+ORG,the procurators of saint marke,1
+ORG,magistrates prouiders,1
+ORG,the church of the friers minors,1
+ORG,saint lucies church,1
+ORG,chioggia,1
+ORG,sacrament,1
+ORG,the venetian ensignes,1
+ORG,genoa gallies,1
+ORG,thryestines,1
+ORG,giacomo spiritello,1
+ORG,the prince and senators,1
+ORG,venetian fathers,1
+ORG,doth daily,1
+ORG,ambassadours,1
+ORG,conquerour,1
+ORG,paris de lodron,1
+ORG,valiant as noble,1
+ORG,pietro lodron,1
+ORG,aduocate,1
+ORG,andambassadours,1
+ORG,vrso iustiniano,1
+ORG,marcello,1
+ORG,saint iobs church,1
+ORG,the inhabitants of vdina,1
+ORG,souranza,1
+ORG,quietnesse,1
+ORG,the church of rome,1
+ORG,the cathedrall church,1
+ORG,queenes,1
+ORG,iulius secundus,1
+ORG,portonanoue,1
+ORG,the charters of the common-wealth,1
+ORG,munition,1
+ORG,citties,1
+ORG,"padua, treuiso",1
+ORG,sauona,1
+ORG,aluianas,1
+ORG,the venetian ambassadors,1
+ORG,montfalcon,1
+ORG,the army,1
+ORG,peace,1
+ORG,iulio of saint seuerin,1
+ORG,the knights of saint iohn of ierusalem,1
+ORG,nicolao tepulo,1
+ORG,corresponde^cy,1
+ORG,senat^s,1
+ORG,the popes nuncio,1
+ORG,lords and princes ambassadours,1
+ORG,nic^lao tepulo,1
+ORG,chiusa,1
+ORG,commissioners,1
+ORG,uenice,1
+ORG,the emperors army,1
+ORG,republick,1
+ORG,fleets,1
+ORG,the dalmatian gallies,1
+ORG,the turkish fleet,1
+ORG,the baily canalis,1
+ORG,alessandro vrsino,1
+ORG,generals,1
+ORG,bailies,1
+ORG,constantino,1
+ORG,the councell of the preguais,1
+ORG,the venetian generall,1
+ORG,castelnouo,1
+ORG,emperors,1
+ORG,emperors court,1
+ORG,nauall army,1
+ORG,capell,1
+ORG,republique,1
+ORG,the gulphe of lepanto,1
+ORG,vincenzo,1
+ORG,procurators of saint marke,1
+ORG,maxim,1
+ORG,the councell of tenn,1
+ORG,councells,1
+ORG,vessells,1
+ORG,vuormes,1
+ORG,daniele bouricci,1
+ORG,trent,1
+ORG,strossi,1
+ORG,saint antonies church,1
+ORG,vrbin,1
+ORG,the churches of spaine,1
+ORG,selua,1
+ORG,frech kings,1
+ORG,imperials,1
+ORG,sforza palauicin marquis cortemajor,1
+ORG,the chamber of kings,1
+ORG,catholikethe,1
+ORG,empepor,1
+ORG,casnata,1
+ORG,the venetian gouernment,1
+ORG,muscouit,1
+ORG,stradiors,1
+ORG,bayly,1
+ORG,the realme of cyprus,1
+ORG,wascolonnas,1
+ORG,the venetian seuate,1
+ORG,consistory,1
+ORG,the cardinall pacheco,1
+ORG,granuell,1
+ORG,euangelists,1
+ORG,the riuer boyan,1
+ORG,albaneses,1
+ORG,ragasson,1
+ORG,ragassons,1
+ORG,the popes legat,1
+ORG,famagosta,1
+ORG,the catholike kings agents,1
+ORG,confederate,1
+ORG,christian princes,1
+ORG,padua,1
+ORG,bergamo,1
+ORG,the church of santa maria de cruciferi,1
+ORG,hierome groslot,1
+ORG,montpeslier,1
+ORG,monsieur de caylus,1
+ORG,the king and queene,1
+ORG,monsieur de crussol gouernour of prouence,1
+ORG,roche,1
+ORG,champagne,1
+ORG,the citie of lyons,1
+ORG,druses,1
+ORG,marcels,1
+ORG,dions,1
+ORG,amuille,1
+ORG,timoleons,1
+ORG,clargie,1
+ORG,germainie,1
+ORG,readie,1
+ORG,canibals,1
+ORG,childeric,1
+ORG,the councell of parris,1
+ORG,the marquisate of saluces,1
+ORG,the romish courts,1
+ORG,iulius caezar,1
+ORG,rubicon,1
+ORG,virgil,1
+ORG,isidorus,1
+ORG,ovid,1
+ORG,neptune and iphimedea neptune,1
+ORG,proserpina,1
+ORG,ceres beside ceres,1
+ORG,aeacus,1
+ORG,minerva curius,1
+ORG,ericthonius,1
+ORG,borage hmlock,1
+ORG,caterpillar,1
+ORG,fennell,1
+ORG,academike,1
+ORG,damoetas,1
+ORG,harrow hill,1
+ORG,artychauck,1
+ORG,actaeon,1
+ORG,borage,1
+ORG,daphne,1
+ORG,seignories,1
+ORG,the iurisdiction of the church in england,1
+ORG,iurisdiction of the common,1
+ORG,ecclesiastical iurisdiction,1
+ORG,iurisdictions,1
+ORG,king of hungarie,1
+ORG,patriarkes,1
+ORG,the portugals and spanyard,1
+ORG,the emperor of turks,1
+ORG,nauies,1
+ORG,ermines,1
+ORG,gratia ab officio,1
+ORG,innes,1
+ORG,clothiers,1
+ORG,cosmography,1
+ORG,bishops see,1
+ORG,sumptuousnesse of feasts,1
+ORG,glan cancones,1
+ORG,appius caecus,1
+ORG,stoutnesse,1
+ORG,preheminence,1
+ORG,fruit of riches,1
+ORG,criminall,1
+ORG,the star-chamber,1
+ORG,inheritance,1
+ORG,tragedie,1
+ORG,appellari,1
+ORG,morbus,1
+ORG,libidinis siquidem,1
+ORG,euer hereafter,1
+ORG,fuisse,1
+ORG,mensura,1
+ORG,donatus ad terent,1
+ORG,owner,1
+ORG,cu,1
+ORG,causeth comfort,1
+ORG,die t^ista nescire,1
+ORG,coccus baphicus,1
+ORG,magots,1
+ORG,mordecai,1
+ORG,impropriators,1
+ORG,numaes,1
+ORG,remaine,1
+ORG,cutiovitae qumanae,1
+ORG,hipocrates,1
+ORG,credit,1
+ORG,"intelligencers, informers",1
+ORG,nero,1
+ORG,vincet,1
+ORG,iudas,1
+ORG,blesse,1
+ORG,common*wealth,1
+ORG,babilon,1
+ORG,iob complayneth,1
+ORG,thou hast health,1
+ORG,grou^ds,1
+ORG,caligulaes,1
+ORG,diomedes,1
+ORG,acceptance,1
+ORG,seignior peratio,1
+ORG,bernardine,1
+ORG,farneze,1
+ORG,boldnesse,1
+ORG,baldeslar,1
+ORG,"alcibiades, caesar",1
+ORG,dyonisius,1
+ORG,scycily,1
+ORG,rodento,1
+ORG,selydes,1
+ORG,semiramis,1
+ORG,the emperour vitellius spynter,1
+ORG,rustico,1
+ORG,cithaeron,1
+ORG,tyrant (king,1
+ORG,cyneas pyrrhus,1
+ORG,harlot,1
+ORG,needle,1
+ORG,gedeons,1
+ORG,all cities cankerwormes,1
+ORG,the statute lawes,1
+ORG,labor,1
+ORG,opineo and ratio rerum: or,1
+ORG,pharoe,1
+ORG,beniamites,1
+ORG,emblemes,1
+ORG,euils,1
+ORG,latins,1
+ORG,"guy of warwick, bevis of",1
+ORG,wisards,1
+ORG,commo^-wealth,1
+ORG,citizen,1
+ORG,comicotragical,1
+ORG,seaforce,1
+ORG,the almightie creator,1
+ORG,uirgine,1
+ORG,acon,1
+ORG,treatise of syria,1
+ORG,curland,1
+ORG,iuan vasilowich,1
+ORG,cosmographers,1
+ORG,knowen requisite,1
+ORG,the spaniards and portingales,1
+ORG,countreys,1
+ORG,al,1
+ORG,agents,1
+ORG,realmes and dominions,1
+ORG,tartars,1
+ORG,segniories,1
+ORG,citie of london,1
+ORG,realme of england,1
+ORG,russe cassaks,1
+ORG,"hollanders, brabanders",1
+ORG,the gospel of iesus,1
+ORG,polity,1
+ORG,the kingdome of england babylon,1
+ORG,the white sparres,1
+ORG,marashewaccas,1
+ORG,sinammara 18 oorassowini,1
+ORG,vracco paragotos charib,1
+ORG,selinama 24 selinama,1
+ORG,arwaccas,1
+ORG,micowine,1
+ORG,sicknesse,1
+ORG,microcosme,1
+ORG,schoolers,1
+ORG,gaulonite,1
+ORG,the staple of wealth,1
+ORG,graces,1
+ORG,dictatour,1
+ORG,ieweller,1
+ORG,ptince,1
+ORG,compendium,1
+ORG,packes of indian mantles,1
+ORG,manteca de puerco,1
+ORG,good,1
+ORG,newfound-land,1
+ORG,anzigues,1
+ORG,brasse,1
+ORG,stone,1
+ORG,shaw-meer-ally-hamzey,1
+ORG,jewels,1
+ORG,"lion, bores",1
+ORG,baut,1
+ORG,mozendram,1
+ORG,riuers,1
+ORG,shaw tamas,1
+ORG,potshaughs,1
+ORG,natiuity,1
+ORG,frigat,1
+ORG,onions,1
+ORG,ionas,1
+ORG,saylers,1
+ORG,the citie of callicute,1
+ORG,"carbuncles, rubies, diamonds",1
+ORG,svmatra,1
+ORG,taprobane,1
+ORG,king salomons nauy,1
+ORG,seepters,1
+ORG,babels,1
+ORG,king of candahor,1
+ORG,radgee iugonath,1
+ORG,mocrib-chan parasite,1
+ORG,umbraves,1
+ORG,cupids currantoes,1
+ORG,ozman,1
+ORG,the mogulls forces,1
+ORG,mogulls,1
+ORG,the gentiles country,1
+ORG,daeck,1
+ORG,mogul,1
+ORG,suburbs,1
+ORG,curroon,1
+ORG,mirzaladin melecks,1
+ORG,prince perwee's army at brampore,1
+ORG,bellagate,1
+ORG,sultan perwees,1
+ORG,coloribus,1
+ORG,aediga,1
+ORG,oxus,1
+ORG,tomyris the queene,1
+ORG,thermophilae,1
+ORG,themistocles the admirall,1
+ORG,ionasses,1
+ORG,"ryce, caravances",1
+ORG,"pepper, sugar",1
+ORG,americus vespusius,1
+ORG,noblemens,1
+ORG,florus,1
+ORG,pompey and caesar,1
+ORG,quae omnium,1
+ORG,la marca trevigiana,1
+ORG,the 4 dukedomes,1
+ORG,"turino, spoleti, benevento",1
+ORG,duckats,1
+ORG,orbitello,1
+ORG,thucydides,1
+ORG,archias,1
+ORG,ibrahim,1
+ORG,cowe (pecus,1
+ORG,latti,1
+ORG,ordnance,1
+ORG,bee slouens,1
+ORG,artlesse phisitions,1
+ORG,tragicall,1
+ORG,comical,1
+ORG,ancestours,1
+ORG,guinthelinus,1
+ORG,brittaines,1
+ORG,trophonius,1
+ORG,ger^ldas megapelitanus,1
+ORG,syracu^a,1
+ORG,pyramis,1
+ORG,brothel-house,1
+ORG,hee's irus,1
+ORG,couetous,1
+ORG,dangers,1
+ORG,"wealth, gentry, office, place",1
+ORG,treas'ry,1
+ORG,pow'r,1
+ORG,"prosperity, plenty, health, wealth",1
+ORG,brothers,1
+ORG,dardanus,1
+ORG,troy,1
+ORG,troy riches,1
+ORG,addes,1
+ORG,epistle,1
+ORG,"wives, children,",1
+ORG,private famelies,1
+ORG,cantabit,1
+ORG,cora^ latrone,1
+ORG,devils,1
+ORG,rustickes,1
+ORG,achan,1
+ORG,sonne iesus christ,1
+ORG,profitabler counsaile,1
+ORG,self^,1
+ORG,sauiours,1
+ORG,christianly,1
+ORG,christs,1
+ORG,tus,1
+ORG,philip of macedon,1
+ORG,idolatries,1
+ORG,iosias,1
+ORG,cockatrice,1
+ORG,alexinder,1
+ORG,curtius,1
+ORG,the moor of barbary,1
+ORG,the christian army,1
+ORG,tik^,1
+ORG,pin^,1
+ORG,romane emperours,1
+ORG,marcus antonius,1
+ORG,royall fleetes,1
+ORG,nauigators,1
+ORG,plant,1
+ORG,supply,1
+ORG,tainted,1
+ORG,greedie minds,1
+ORG,pillage,1
+ORG,the crowne of england,1
+ORG,wil easily,1
+ORG,britanes,1
+ORG,king salomons,1
+ORG,nazianzen,1
+ORG,fathers in church,1
+ORG,the kings sonne,1
+ORG,ismael,1
+ORG,misers,1
+ORG,the kingdome of heaven,1
+ORG,olive,1
+ORG,citizens of heaven,1
+ORG,yong virgins,1
+ORG,orators,1
+ORG,basis,1
+ORG,medico,1
+ORG,conquerabia,1
+ORG,juan de castellanos,1
+ORG,diego de ordas,1
+ORG,ditis,1
+ORG,esdras speaketh,1
+ORG,philo the iew,1
+ORG,malac,1
+ORG,niniveh,1
+ORG,alecto,1
+ORG,hel hath,1
+ORG,scripture,1
+ORG,prudence,1
+ORG,petronius,1
+ORG,torquatus,1
+ORG,frier,1
+ORG,interludes and comedies,1
+ORG,cretes,1
+ORG,fortitude,1
+ORG,bee of smalleth account,1
+ORG,plutarke,1
+ORG,the stoicail academie,1
+ORG,iniustice,1
+ORG,cimon the athenian,1
+ORG,center,1
+ORG,licinius,1
+ORG,rapbael volateranus,1
+ORG,youth,1
+ORG,popular,1
+ORG,the cantons of switzerland,1
+ORG,cassiodorus,1
+ORG,labourers,1
+ORG,royal power,1
+ORG,monarch,1
+ORG,ephories,1
+ORG,auncients,1
+ORG,berne,1
+ORG,"lawyers, physitions,",1
+ORG,"bakers, butchers",1
+ORG,the carthaginian embassadour,1
+ORG,the sicilian embassadour,1
+ORG,powers,1
+ORG,six^,1
+ORG,the romane empire,1
+ORG,couetousnes increaseth,1
+ORG,julius caesar,1
+ORG,valeor animate,1
+ORG,alvero,1
+ORG,vegetio,1
+ORG,napoles,1
+ORG,all christian commanders,1
+ORG,livi,1
+ORG,the vnited provinces,1
+ORG,malefactors,1
+ORG,aristotle writeth,1
+ORG,segellmess,1
+ORG,segelmess,1
+ORG,theleb,1
+ORG,hilel,1
+ORG,hibnu rachu,1
+ORG,mahometan prelate,1
+ORG,the king army,1
+ORG,fig of honey,1
+ORG,guarga,1
+ORG,fig howbeit,1
+ORG,casba,1
+ORG,nabell,1
+ORG,hammamet,1
+ORG,chazendare,1
+ORG,eseifia,1
+ORG,charanisa,1
+ORG,chetebeessere,1
+ORG,the african (@,1
+ORG,kine,1
+ORG,asiot,1
+ORG,temesna,1
+ORG,the king guard,1
+ORG,cordova,1
+ORG,medina talnabi,1
+ORG,nestorius,1
+ORG,meleghette,1
+ORG,elchiasa,1
+ORG,bulac,1
+ORG,nitria,1
+ORG,ephesine,1
+ORG,leo the,1
+ORG,gregory,1
+ORG,el tor,1
+ORG,maqueda,1
+ORG,povasaon,1
+ORG,gerbi,1
+ORG,del resgate,1
+ORG,imperial,1
+ORG,logike,1
+ORG,magvs,1
+ORG,dictatovr,1
+ORG,lacedemonian,1
+ORG,carthaginian,1
+ORG,iulius cesar,1
+ORG,crassvs a citizen of rome,1
+ORG,ivlivs cesar,1
+ORG,sauages,1
+ORG,iosaphaet,1
+ORG,festus,1
+ORG,matho,1
+ORG,libertye,1
+ORG,expresseth,1
+ORG,empires,1
+ORG,kingdomes of europe,1
+ORG,pompei,1
+ORG,the ancient romanes,1
+ORG,citizens and children,1
+ORG,tablet,1
+ORG,lyes,1
+ORG,themistius,1
+ORG,philip of macedonie,1
+ORG,the cittie of ierusalem,1
+ORG,beroaldus,1
+ORG,olympiad,1
+ORG,endius,1
+ORG,the persian monarchie,1
+ORG,theodoretus,1
+ORG,machabies,1
+ORG,iarchi,1
+ORG,the princes court,1
+ORG,annius,1
+ORG,sanhedrim,1
+ORG,the patriarch iacob,1
+ORG,iohns,1
+ORG,euangelist,1
+ORG,cere,1
+ORG,cense,1
+ORG,cincinatus,1
+ORG,the commons,1
+ORG,tribunes militarie with consuls,1
+ORG,first censors,1
+ORG,tuskanes,1
+ORG,aretines,1
+ORG,zacynthus,1
+ORG,ardea,1
+ORG,flaccus,1
+ORG,imprimis,1
+ORG,demetrias,1
+ORG,praxo,1
+ORG,delphi,1
+ORG,argos,1
+ORG,hebers,1
+ORG,demetrius phalerius,1
+ORG,conuocauit,1
+ORG,principes eorum,1
+ORG,leuites,1
+ORG,the hebrewes morall and iudiciall,1
+ORG,centurions and captaines,1
+ORG,dynasteia,1
+ORG,rampsinitus,1
+ORG,antiqitie,1
+ORG,the antiqvitie of lydia,1
+ORG,media,1
+ORG,otanes for democratia,1
+ORG,hormisda,1
+ORG,callipolis,1
+ORG,egnat,1
+ORG,arxtotius greciae,1
+ORG,numitor syluius,1
+ORG,numitor,1
+ORG,cicilia,1
+ORG,corporate townes,1
+ORG,bamba songo batta,1
+ORG,angazi chinghengo motollo chabonda,1
+ORG,bamba bamba,1
+ORG,lumache,1
+ORG,incutto,1
+ORG,sandale,1
+ORG,saunders,1
+ORG,celestiall,1
+ORG,sinne ^^^ong force,1
+ORG,arellius,1
+ORG,inuoking hermes,1
+ORG,iayler,1
+ORG,long life,1
+ORG,beholds,1
+ORG,clouds,1
+ORG,longinus,1
+ORG,gossips,1
+ORG,ordinaries,1
+ORG,the authority of sovereign princes,1
+ORG,the north star,1
+ORG,the tropic of cancer,1
+ORG,grasshopper,1
+ORG,trafficke and commerce,1
+ORG,kingdomes and commonweales,1
+ORG,testators,1
+ORG,priuatum commodam,1
+ORG,"magistrates, merchants, artificers",1
+ORG,bills,1
+ORG,treatise of exchanges,1
+ORG,bills of entries,1
+ORG,bankrupt,1
+ORG,the banker of florence,1
+ORG,the dutch prouerbe,1
+ORG,the kingdomes of great brittaine,1
+ORG,the customes of merchants,1
+ORG,fisher,1
+ORG,whale,1
+ORG,necessarie,1
+ORG,sextus decretalium,1
+ORG,concile,1
+ORG,colledge,1
+ORG,the bodie politike,1
+ORG,mensa,1
+ORG,houses of vendition,1
+ORG,bankes,1
+ORG,kingdomes and territories,1
+ORG,par,1
+ORG,the lawes of the realme,1
+ORG,the chamber of accounts,1
+ORG,nil,1
+ORG,consiscate the bankers goods,1
+ORG,philip d^ ualois,1
+ORG,enuy,1
+ORG,sup^,1
+ORG,authorities to di^ers,1
+ORG,^o,1
+ORG,pag,1
+ORG,tokens,1
+ORG,hammers,1
+ORG,the maine trade of the kingdome,1
+ORG,staple commodities,1
+ORG,stockes,1
+ORG,the defectiue parts of trade,1
+ORG,the societies of merchants,1
+ORG,gouernment errours,1
+ORG,clothes,1
+ORG,kingdome three,1
+ORG,bullion,1
+ORG,transportation,1
+ORG,this pleurisie of the common-wealth,1
+ORG,uestures,1
+ORG,images,1
+ORG,absolutions and pardons,1
+ORG,ridiculum,1
+ORG,red gloues,1
+ORG,gloues,1
+ORG,the catholick church,1
+ORG,uniuersitie,1
+ORG,admirall of the same,1
+ORG,myl^nesse caesar,1
+ORG,kingmight,1
+ORG,clery,1
+ORG,nihil,1
+ORG,moribus,1
+ORG,carchedon,1
+ORG,arganthon,1
+ORG,knowne their owne force,1
+ORG,sextus marius,1
+ORG,the knights of saint iames,1
+ORG,the order of saint iames,1
+ORG,winne paradice,1
+ORG,touar,1
+ORG,roche gaze,1
+ORG,inquisitions,1
+ORG,clergie,1
+ORG,aluar ianes of lugo,1
+ORG,bishoprikes,1
+ORG,the order of saint ierosme,1
+ORG,the bishoprike of coria,1
+ORG,iaen,1
+ORG,caslona,1
+ORG,andujar,1
+ORG,the king of castile,1
+ORG,spaine and portugall,1
+ORG,the kings councell,1
+ORG,the admirall columbus,1
+ORG,ouando,1
+ORG,hispagniola,1
+ORG,the prouinces of higney,1
+ORG,commanderie,1
+ORG,oran,1
+ORG,the king or cachique,1
+ORG,cachiques,1
+ORG,antique,1
+ORG,cachique,1
+ORG,comagro,1
+ORG,corizo,1
+ORG,cachico,1
+ORG,the cachico tumanama,1
+ORG,aluiano,1
+ORG,italie and spaine,1
+ORG,chancellour of castile,1
+ORG,framer,1
+ORG,argow,1
+ORG,the cities of helvetia,1
+ORG,the municipall court,1
+ORG,ptolomie,1
+ORG,gen^a,1
+ORG,^hr^g^^,1
+ORG,nicaea,1
+ORG,medes,1
+ORG,macedons,1
+ORG,spaine the citty tlascalan,1
+ORG,prick,1
+ORG,bau^mont,1
+ORG,montesteur 2,1
+ORG,arius,1
+ORG,mer^ine,1
+ORG,marsilius,1
+ORG,sodonas,1
+ORG,baucamont,1
+ORG,^^ttell,1
+ORG,baucamont^as,1
+ORG,mernine,1
+ORG,medo^,1
+ORG,bordeaux,1
+ORG,drohes,1
+ORG,mohomet,1
+ORG,minor,1
+ORG,cornelivs,1
+ORG,ivlivs caesar,1
+ORG,octavian,1
+ORG,the good of the common-wealth,1
+ORG,vitellivs,1
+ORG,bee emperor,1
+ORG,gal^a,1
+ORG,evsebivs,1
+ORG,the roman emperors,1
+ORG,statues and pictures,1
+ORG,herodianvs,1
+ORG,commodvs,1
+ORG,plato's common-wealth,1
+ORG,decius,1
+ORG,gensericvs,1
+ORG,knowne nations,1
+ORG,kingdomes and dominions,1
+ORG,narses,1
+ORG,alanes,1
+ORG,colchi,1
+ORG,army on land,1
+ORG,kingdome of fraunce,1
+ORG,the moores of africa,1
+ORG,hungars,1
+ORG,carion,1
+ORG,tribune of peace,1
+ORG,immunities,1
+ORG,the christian church,1
+ORG,the kingdoms of castile,1
+ORG,nauarre,1
+ORG,marquesse of morauia,1
+ORG,electorall,1
+ORG,george basta the emperors lieutenant,1
+ORG,sigismvnd,1
+ORG,embassador,1
+ORG,basta,1
+ORG,buda,1
+ORG,comorrha,1
+ORG,majesties,1
+ORG,communalties,1
+ORG,wildernesse,1
+ORG,ornament,1
+ORG,skinners art bring,1
+ORG,canker of of englands,1
+ORG,the axis of the common-wealth,1
+ORG,platoe,1
+ORG,the white crosse,1
+ORG,magister equitum,1
+ORG,cc,1
+ORG,ptolemais,1
+ORG,the souldan of egipt,1
+ORG,templars,1
+ORG,cornath,1
+ORG,nesse,1
+ORG,lutorke,1
+ORG,almain,1
+ORG,aynie bogewall,1
+ORG,levenox,1
+ORG,carrike,1
+ORG,cunningham,1
+ORG,brigance,1
+ORG,golloway,1
+ORG,fezitharis,1
+ORG,donatus,1
+ORG,miltiades bishop,1
+ORG,maternus,1
+ORG,rheticus,1
+ORG,optat,1
+ORG,pontificall,1
+ORG,pope paschal,1
+ORG,italie,1
+ORG,christian nation,1
+ORG,auent,1
+ORG,theologicall,1
+ORG,minoribus,1
+ORG,the cardinal aloisio of padoua,1
+ORG,iames cardinall of,1
+ORG,theodoricus,1
+ORG,candia,1
+ORG,trottiera,1
+ORG,pallas apollo mercury,1
+ORG,lewis do institute,1
+ORG,plexourense,1
+ORG,turonense,1
+ORG,lancaster for england,1
+ORG,lowthe,1
+ORG,whites,1
+ORG,duffery,1
+ORG,kilultogh,1
+ORG,hugh mac,1
+ORG,ocane,1
+ORG,turlough mac henry,1
+ORG,oquin,1
+ORG,tyrconnel,1
+ORG,conologhs,1
+ORG,loughwey,1
+ORG,dewallough,1
+ORG,davy,1
+ORG,fitz morrice,1
+ORG,oswillivan moor,1
+ORG,dermod mac owen,1
+ORG,mac arty moor,1
+ORG,calony,1
+ORG,milech,1
+ORG,clare,1
+ORG,neale mac brian,1
+ORG,ballinemoyree,1
+ORG,turlogh mac henry,1
+ORG,the fearney obanlon,1
+ORG,ulster phelim mac,1
+ORG,obyrnes,1
+ORG,reough,1
+ORG,carbery,1
+ORG,tiperary,1
+ORG,phelim mac feogh,1
+ORG,fartrey,1
+ORG,neale,1
+ORG,oge odonnell,1
+ORG,fanaght,1
+ORG,fannaght,1
+ORG,papist,1
+ORG,theophrastus,1
+ORG,frenchman,1
+ORG,moscony,1
+ORG,cawdell,1
+ORG,assaisa,1
+ORG,basell,1
+ORG,heidelberg,1
+ORG,lubeck the inn of,1
+ORG,brunswick,1
+ORG,sweitz,1
+ORG,bohemia,1
+ORG,dohemerland,1
+ORG,normandy and bretaigne,1
+ORG,du pastell,1
+ORG,vitree,1
+ORG,crantzes,1
+ORG,bee or little cap,1
+ORG,bavaria of brunswick of suevia,1
+ORG,holla,1
+ORG,florence of savoy,1
+ORG,mantua,1
+ORG,italy boterus,1
+ORG,thatch house,1
+ORG,boterus,1
+ORG,the polonian trust,1
+ORG,spieimagen,1
+ORG,hearsay,1
+ORG,auffgehebt,1
+ORG,wittenburg,1
+ORG,podesta,1
+ORG,flaunders,1
+ORG,pluto,1
+ORG,lelius lucius,1
+ORG,laocoon,1
+ORG,regall,1
+ORG,vvho reckoned,1
+ORG,"the camilli, fabii, scipiones,",1
+ORG,catones,1
+ORG,ptolomy king of,1
+ORG,cato portius,1
+ORG,the greedie desire,1
+ORG,lidia,1
+ORG,oracle,1
+ORG,aglaus sofides,1
+ORG,arcadia,1
+ORG,functions,1
+ORG,traffiques,1
+ORG,councellours,1
+ORG,politique lawes,1
+ORG,comp^sse,1
+ORG,the israelitish nation,1
+ORG,priuiledge,1
+ORG,bannes,1
+ORG,vniuersities,1
+ORG,welshmen,1
+ORG,alexander the sixth,1
+ORG,bishop of rome,1
+ORG,duke of valence,1
+ORG,laurence medices,1
+ORG,raimundo cordona embassadour,1
+ORG,iohn cardinall medices,1
+ORG,epidaurus,1
+ORG,the holy crosse,1
+ORG,ivlinvm,1
+ORG,sextus rufus,1
+ORG,reipublicae romanae,1
+ORG,hirtius,1
+ORG,vlgetius,1
+ORG,ephraim,1
+ORG,borexo,1
+ORG,livers,1
+ORG,the kingdome of hell,1
+ORG,prisoner,1
+ORG,epulo,1
+ORG,sacrifice,1
+ORG,tuae,1
+ORG,cities of asia,1
+ORG,sects of monks,1
+ORG,habit,1
+ORG,hymnes,1
+ORG,bishoppricks,1
+ORG,confession,1
+ORG,idoll of ambition,1
+ORG,benefac,1
+ORG,crisippus,1
+ORG,cabbages,1
+ORG,thing,1
+ORG,chiualrie,1
+ORG,soone,1
+ORG,verosa,1
+ORG,iehu,1
+ORG,ioram,1
+ORG,temporal,1
+ORG,christe,1
+ORG,vvhereby,1
+ORG,principalls or regents,1
+ORG,iesuit,1
+ORG,realme of fraunce,1
+ORG,the societie of iesus,1
+ORG,troubles,1
+ORG,morsell a priorie,1
+ORG,the preaching of the gospell,1
+ORG,oppressour,1
+ORG,euent,1
+ORG,"family, church",1
+ORG,the gospel of christ,1
+ORG,gedeon,1
+ORG,barac,1
+ORG,reapers,1
+ORG,the parragons and minions,1
+ORG,fayth,1
+ORG,alcibiades,1
+ORG,commonly,1
+ORG,commandments,1
+ORG,philip the first king of france,1
+ORG,cabillon,1
+ORG,pilgrimes,1
+ORG,al communities,1
+ORG,al inward,1
+ORG,the cloisters of monasteries,1
+ORG,wayte vpon,1
+ORG,arist,1
+ORG,the state of matrimonie,1
+ORG,practise,1
+ORG,patriarcks,1
+ORG,co^trarie,1
+ORG,sycophants,1
+ORG,honor,1
+ORG,mine,1
+ORG,dromoclidas,1
+ORG,tribunall,1
+ORG,cajus gracchus,1
+ORG,court of the lydian queene omphale,1
+ORG,lydian,1
+ORG,demetrius phalereus,1
+ORG,bulimos,1
+ORG,divelish,1
+ORG,malepart,1
+ORG,nicocles,1
+ORG,euagoras,1
+ORG,jupiter trophonius,1
+ORG,al occurrences,1
+ORG,cleanthes,1
+ORG,dilemma,1
+ORG,policie,1
+ORG,phormio,1
+ORG,the elians menedemus,1
+ORG,eudoxus,1
+ORG,bacchon,1
+ORG,sabinus,1
+ORG,rhetrae,1
+ORG,phenippus,1
+ORG,hipponicus,1
+ORG,musicke,1
+ORG,mathematicall,1
+ORG,stoicks,1
+ORG,miltiades,1
+ORG,hypotinusa,1
+ORG,the affaires of a common-wealth,1
+ORG,variety,1
+ORG,actions,1
+ORG,history,1
+ORG,worke,1
+ORG,the conduct of arate,1
+ORG,the descent of antigonus,1
+ORG,vvorld,1
+ORG,dormiache triconee,1
+ORG,arrogancie,1
+ORG,musique,1
+ORG,megistrates,1
+ORG,cleomenes,1
+ORG,elienses,1
+ORG,burrough,1
+ORG,banishment,1
+ORG,tymoxines,1
+ORG,cities of morea,1
+ORG,ilanders,1
+ORG,euery mans authority,1
+ORG,commands,1
+ORG,publius scipio,1
+ORG,dreames and diuinations,1
+ORG,the questor of rome,1
+ORG,furlongs,1
+ORG,the city of syringe,1
+ORG,"cattle, bodies",1
+ORG,cianeins,1
+ORG,susanna,1
+ORG,aldfrid,1
+ORG,egfrid,1
+ORG,cauturbury,1
+ORG,canturbury,1
+ORG,peter,1
+ORG,blackmoore,1
+ORG,nohler,1
+ORG,eistat,1
+ORG,aluredus,1
+ORG,canutus,1
+ORG,deiri,1
+ORG,northumber,1
+ORG,ravens,1
+ORG,the office of a king,1
+ORG,saul,1
+ORG,outward excellencies,1
+ORG,spi∣rit,1
+ORG,the new creature,1
+ORG,"hell, men",1
+ORG,burrowes,1
+ORG,enemies,1
+ORG,works,1
+ORG,fasting for fasts,1
+ORG,charitie for charitie,1
+ORG,the church symonies,1
+ORG,i^m,1
+ORG,conscience a hermit,1
+ORG,pleasures,1
+ORG,hopes,1
+ORG,promises,1
+ORG,sta^e,1
+ORG,the globe of the earth,1
+ORG,temple of the sacred trinitie,1
+ORG,haire,1
+ORG,bamard,1
+ORG,laertius,1
+ORG,mogoll,1
+ORG,iapan,1
+ORG,leuell,1
+ORG,ceremony,1
+ORG,the storie of the iudges,1
+ORG,the land of canaan,1
+ORG,storie,1
+ORG,geographicall,1
+ORG,eliezer abrahams,1
+ORG,heards,1
+ORG,sanctuarie,1
+ORG,thermopylae,1
+ORG,nauie,1
+ORG,mercinaries,1
+ORG,foc,1
+ORG,conquest,1
+ORG,the cities of athens,1
+ORG,the citizens of syracuse,1
+ORG,oration against verres,1
+ORG,store-house,1
+ORG,terrifie,1
+ORG,africke and spaine,1
+ORG,the citizens of rome,1
+ORG,tempest,1
+ORG,traitors,1
+ORG,engl,1
+ORG,the countrie of elis,1
+ORG,lacedaemon,1
+ORG,vvill,1
+ORG,spiders,1
+ORG,servius,1
+ORG,americus of the maine con∣tinent,1
+ORG,burrows,1
+ORG,the turkie company,1
+ORG,east india companie,1
+ORG,the cities of trade,1
+ORG,sarasena,1
+ORG,"noli, cities of small import",1
+ORG,u,1
+ORG,"silks, cottons galls",1
+ORG,grograms,1
+ORG,levantine,1
+ORG,alike,1
+ORG,coastes,1
+ORG,fisher-trade,1
+ORG,"mundi compendium, & in",1
+ORG,hist,1
+ORG,climb,1
+ORG,works of wonder,1
+ORG,sostrates,1
+ORG,thine,1
+ORG,idol,1
+ORG,flocks,1
+ORG,sky,1
+ORG,nereus,1
+ORG,elds,1
+ORG,fruit,1
+ORG,shield,1
+ORG,consort of honour,1
+ORG,the conqueror of hell,1
+ORG,tropheis of wealth,1
+ORG,mason,1
+ORG,the iudgements of the lord,1
+ORG,prop,1
+ORG,life,1
+ORG,prowd,1
+ORG,learned men,1
+ORG,throne instals,1
+ORG,honor and health and wealth,1
+ORG,babe's claim,1
+ORG,"honour, health",1
+ORG,matcht,1
+ORG,frame,1
+ORG,pattern,1
+ORG,needlings,1
+ORG,vnlike,1
+ORG,ech,1
+ORG,inspight,1
+ORG,the lawes of ly,1
+ORG,the poet surnameth muskey,1
+ORG,emerauds,1
+ORG,pearle,1
+ORG,rubies,1
+ORG,"heads of the persecution, & executioners",1
+ORG,arrests,1
+ORG,the christian common wealth,1
+ORG,castel,1
+ORG,garrison,1
+ORG,sauoy and spaine,1
+ORG,catholicke princes,1
+ORG,sacraments,1
+ORG,reme∣die,1
+ORG,smalcalde,1
+ORG,collocutors,1
+ORG,nuncij,1
+ORG,the catholique pu∣ritie,1
+ORG,chalice,1
+ORG,constitutions,1
+ORG,bishoprickes,1
+ORG,the french church,1
+ORG,dundie,1
+ORG,evangell,1
+ORG,realmes and kingdomes,1
+ORG,lawes and constitutions,1
+ORG,the primitiue kirk,1
+ORG,kirkes,1
+ORG,"the world, &c",1
+ORG,iakobs,1
+ORG,deut,1
+ORG,sheriffes,1
+ORG,publike and divine,1
+ORG,temple,1
+ORG,the tyrant polycrates,1
+ORG,industrious porters,1
+ORG,noth,1
+ORG,"the world, & art not",1
+ORG,borders,1
+ORG,albertus,1
+ORG,pope alexanders table,1
+ORG,salom,1
+ORG,crowne of thornes,1
+ORG,wise,1
+ORG,sloth,1
+ORG,the nurserie of eue∣ry evill,1
+ORG,monsters,1
+ORG,originals,1
+ORG,canker or tetter-,1
+ORG,religions,1
+ORG,calues,1
+ORG,land▪,1
+ORG,extraor∣dinary,1
+ORG,the church & common,1
+ORG,equites romanos,1
+ORG,teach,1
+ORG,wrack of sea,1
+ORG,"lorenzo, launcelet",1
+ORG,anthonio,1
+ORG,neuer,1
+ORG,spies,1
+ORG,"cities, villages",1
+ORG,greatnesse,1
+ORG,choice,1
+ORG,quarrell,1
+ORG,nobles of the realme haue,1
+ORG,affected eminence,1
+ORG,curtsies,1
+ORG,wards,1
+ORG,misery,1
+ORG,rascall,1
+ORG,loue and wealth,1
+ORG,sawce,1
+ORG,aphricokes,1
+ORG,cut,1
+ORG,bellamia,1
+ORG,ap∣pearance,1
+ORG,with∣in us,1
+ORG,heb,1
+ORG,hesperid's fruit,1
+ORG,samothes,1
+ORG,sought,1
+ORG,danaus,1
+ORG,wicham,1
+ORG,marke,1
+ORG,chauntry,1
+ORG,nephthuni nephthuim,1
+ORG,"the archipelagan iles, cicilia",1
+ORG,suffice,1
+ORG,lydia,1
+ORG,this lady pocahontas,1
+ORG,company,1
+ORG,the amber greece,1
+ORG,collumbus,1
+ORG,pirat,1
+ORG,mée,1
+ORG,for∣raine countries,1
+ORG,gorzolari,1
+ORG,the emperours antoninus,1
+ORG,veneti∣on,1
+ORG,empires & states,1
+ORG,the emperours of rome,1
+ORG,empire,1
+ORG,there∣in,1
+ORG,visiers,1
+ORG,the venetian bailo,1
+ORG,as∣sault,1
+ORG,castle-nuouo,1
+ORG,velona,1
+ORG,nobles and potent,1
+ORG,aristocraticall,1
+ORG,coynes,1
+ORG,caractacus,1
+ORG,the augustall priests,1
+ORG,ambition in court,1
+ORG,consular deputie,1
+ORG,cathari,1
+ORG,souldiers,1
+ORG,didius iulianus,1
+ORG,the emperiall diadem,1
+ORG,weale,1
+ORG,valentinian & valens,1
+ORG,british bishop,1
+ORG,curtaines,1
+ORG,the saxons his nation,1
+ORG,hengist,1
+ORG,vniuersity of england,1
+ORG,the vniuersities of england,1
+ORG,magicall arts,1
+ORG,king ethelred,1
+ORG,garrisons of souldiers,1
+ORG,"forts, bulwarkes and",1
+ORG,the english church & comon,1
+ORG,feuer,1
+ORG,himselfe,1
+ORG,the lord chiefe iustices,1
+ORG,the romanes corne,1
+ORG,the officers of iustice,1
+ORG,britaine,1
+ORG,norman∣dy,1
+ORG,chiefe iustitiar,1
+ORG,the chiefe iustice,1
+ORG,alth lookt,1
+ORG,the commons of other,1
+ORG,breeches,1
+ORG,pillars,1
+ORG,pauls church,1
+ORG,king iames,1
+ORG,yorke▪,1
+ORG,melbecco,1
+ORG,belgae,1
+ORG,vnder alcides,1
+ORG,vnto the prince of picteland,1
+ORG,lovers,1
+ORG,contemplative,1
+ORG,temporall dominions,1
+ORG,gyges,1
+ORG,the pope,1
+ORG,qualifie great parentage,1
+ORG,proporti∣on,1
+ORG,"camels, munition",1
+ORG,italian cities & territories,1
+ORG,parke,1
+ORG,mai∣or,1
+ORG,citie of couentry,1
+ORG,cruell & quicke,1
+ORG,the lord sheffield,1
+ORG,elias cryspe,1
+ORG,citizens of london,1
+ORG,gouernor,1
+ORG,the trade encrease,1
+ORG,the lord maior,1
+ORG,obsequie,1
+ORG,rithme,1
+ORG,grocers worthy company,1
+ORG,deaths arrowes,1
+ORG,banqueting,1
+ORG,highnesse subiects,1
+ORG,the roman catholike religion,1
+ORG,kings majesties,1
+ORG,subsidia,1
+ORG,civitas &,1
+ORG,habet qui,1
+ORG,conduits,1
+ORG,gunnes,1
+ORG,& plead∣eth,1
+ORG,treatise of metallica,1
+ORG,plegnicke,1
+ORG,instruments,1
+ORG,rhombus,1
+ORG,queens,1
+ORG,leycesters,1
+ORG,lordships,1
+ORG,con∣fesse,1
+ORG,"feares, & letters",1
+ORG,carracus,1
+ORG,cares,1
+ORG,ant,1
+ORG,rascalls,1
+ORG,iayle,1
+ORG,pride &,1
+ORG,"beauty, health, strength, courage, magnanimity",1
+ORG,nat'rall,1
+ORG,the mynes of america,1
+ORG,cumberland,1
+ORG,"inuentor, & maintainer",1
+ORG,neptunes sonne,1
+ORG,sarum,1
+ORG,nauigati∣on,1
+ORG,ine owne,1
+ORG,great,1
+ORG,turrets,1
+ORG,prodigall,1
+ORG,waterman,1
+ORG,city shou'd bee,1
+ORG,panders,1
+ORG,the anagram of water-man,1
+ORG,trew,1
+ORG,land and tenements,1
+ORG,thiefe,1
+ORG,an academy of fo e,1
+ORG,serieants,1
+ORG,baylifes,1
+ORG,"city, country, court",1
+ORG,campe,1
+ORG,bumpe,1
+ORG,libra s ballance,1
+ORG,king swanus sonnes,1
+ORG,"world, & in pous",1
+ORG,the banckrupt pollitick's,1
+ORG,hoth,1
+ORG,th,1
+ORG,neate,1
+ORG,commending,1
+ORG,drunkennesse,1
+ORG,iust iobs,1
+ORG,christ: &,1
+ORG,"graziers, butchers",1
+ORG,skinners,1
+ORG,portiagale,1
+ORG,kersies,1
+ORG,first halfe a,1
+ORG,bohems queen,1
+ORG,heauen the portion of the slaine,1
+ORG,strength,1
+ORG,romes,1
+ORG,the ministry of the gospell,1
+ORG,proselytes,1
+ORG,po∣licie,1
+ORG,"the lord, & yeeld",1
+ORG,crownes,1
+ORG,lapidary,1
+ORG,repell,1
+ORG,manichees,1
+ORG,monarchy,1
+ORG,daughter of agenor,1
+ORG,horsses,1
+ORG,equites and indices,1
+ORG,equestriall,1
+ORG,phormis,1
+ORG,apollo at delphos,1
+ORG,olympia,1
+ORG,champions,1
+ORG,coelius herodotus &,1
+ORG,euenius,1
+ORG,couetousnes,1
+ORG,asses,1
+ORG,martials,1
+ORG,casibus,1
+ORG,carpenters,1
+ORG,frogs,1
+ORG,"lords, & princes",1
+ORG,embassage,1
+ORG,society,1
+ORG,galiley,1
+ORG,prouince of italy,1
+ORG,superum,1
+ORG,iubiley,1
+ORG,daie,1
+ORG,architect,1
+ORG,hierome roboreo patrone,1
+ORG,amo^g the peeres of rome,1
+ORG,hospitalitie,1
+ORG,house of loreto,1
+ORG,companies,1
+ORG,passengers,1
+ORG,the german nation,1
+ORG,them,1
+ORG,hebrews,1
+ORG,the church of christ,1
+ORG,"ecclesiastical,",1
+ORG,eare,1
+ORG,the chri∣stian corporation,1
+ORG,the reformed religion,1
+ORG,onuph,1
+ORG,gerrard de malines,1
+ORG,the canker of englands,1
+ORG,"prouinciall, &",1
+ORG,party & party,1
+ORG,prouincial exchange,1
+ORG,neptunes royall exchange,1
+ORG,pragmata,1
+ORG,"per∣son, & others",1
+ORG,drones,1
+ORG,vicar of christ,1
+ORG,"the patriarches, archbishops, bishops",1
+ORG,prelates,1
+ORG,the bishops of rome,1
+ORG,the citizens and subiects,1
+ORG,"honourable patriarches, archbishops",1
+ORG,seruants,1
+ORG,the church of rome: trusting,1
+ORG,euangelicall,1
+ORG,the colony and plantation,1
+ORG,pur∣pose & prepare,1
+ORG,coopers,1
+ORG,"fowlers, fishermen, mettell-",1
+ORG,twelue,1
+ORG,voyage,1
+ORG,orchards,1
+ORG,ioynt,1
+ORG,maiesties councell,1
+ORG,cause,1
+ORG,shortnesse,1
+ORG,slauages,1
+ORG,testimonies of,1
+ORG,vnder,1
+ORG,patrons,1
+ORG,hooker,1
+ORG,sarauia,1
+ORG,"sinne, & by mans fall",1
+ORG,maister & servant,1
+ORG,toyle & labour,1
+ORG,turgesius,1
+ORG,king iohns,1
+ORG,worke incident∣ly,1
+ORG,e∣steeme,1
+ORG,giants,1
+ORG,"bishops, abbots, priors",1
+ORG,deanes,1
+ORG,archdeacons,1
+ORG,alterati∣on,1
+ORG,tennant,1
+ORG,souldiours,1
+ORG,merchandize & chafferie,1
+ORG,"& sel∣ling, &",1
+ORG,discoueries,1
+ORG,the sugar canes be∣ing,1
+ORG,"allom, wood",1
+ORG,duchesse,1
+ORG,great princes,1
+ORG,"decius and valerianus, emperours",1
+ORG,this church a deane,1
+ORG,vicount butiphant,1
+ORG,priory,1
+ORG,nakednesse,1
+ORG,princes &,1
+ORG,dutchesse of norfolke,1
+ORG,fretted,1
+ORG,glories,1
+ORG,the historicall welch poet,1
+ORG,"the cheineys, heydons",1
+ORG,"shel∣ton,",1
+ORG,clere,1
+ORG,duke of norfolke,1
+ORG,houshold,1
+ORG,the celestiall canaan,1
+ORG,communion,1
+ORG,esteeme,1
+ORG,diamond,1
+ORG,bargetto,1
+ORG,maried,1
+ORG,the capitals of ionia,1
+ORG,arch-pirate,1
+ORG,"salt, nets, leads, hookes, lines",1
+ORG,albino,1
+ORG,ague,1
+ORG,diadem,1
+ORG,ports,1
+ORG,fate,1
+ORG,conceive,1
+ORG,us'd,1
+ORG,vvith,1
+ORG,dy'd,1
+ORG,mercy,1
+ORG,toad,1
+ORG,new offices,1
+ORG,halfe,1
+ORG,tongue,1
+ORG,digestion,1
+ORG,elected,1
+ORG,feast,1
+ORG,sse,1
+ORG,codrus,1
+ORG,pozeme,1
+ORG,decij in liuie,1
+ORG,elements,1
+ORG,eucalegon,1
+ORG,conquerours,1
+ORG,iason,1
+ORG,dragons,1
+ORG,ensigne,1
+ORG,demetrius,1
+ORG,dar∣nell,1
+ORG,ieroboham,1
+ORG,th'exchequer,1
+ORG,feresta,1
+ORG,quisquis,1
+ORG,diebus,1
+ORG,brewars,1
+ORG,alehouse,1
+ORG,light,1
+ORG,"potion, promotion, knowledge, pleasure, wealth",1
+ORG,chams,1
+ORG,worldlings,1
+ORG,lusts,1
+ORG,truth of religion,1
+ORG,vnitie,1
+ORG,the cause and end,1
+ORG,"patience, hunger",1
+ORG,payne,1
+ORG,race,1
+ORG,breeding,1
+ORG,obiects,1
+ORG,flatteries,1
+ORG,assembly,1
+ORG,louers,1
+ORG,the councell of the common-wealth,1
+ORG,vassals,1
+ORG,crane,1
+ORG,the gouernment of the common-wealth,1
+ORG,dames,1
+ORG,the statute-lawes,1
+ORG,worship,1
+ORG,crib,1
+ORG,treacle,1
+ORG,noble mans house,1
+ORG,the com∣mon hang-man,1
+ORG,feasts and sports,1
+ORG,feares,1
+ORG,vnckle,1
+ORG,nunne,1
+ORG,cosso,1
+ORG,bedlame,1
+ORG,the supreme pastour and iudge,1
+ORG,reipublicae,1
+ORG,legatus,1
+ORG,courtly,1
+ORG,the infanta maria:,1
+ORG,estate of the venetian common-wealth,1
+ORG,the state of rome,1
+ORG,aristocracie,1
+ORG,lords and patrons,1
+ORG,my florentine state,1
+ORG,noble fa∣milies,1
+ORG,hermolaus barbarus,1
+ORG,ieast,1
+ORG,autumne,1
+ORG,sabies,1
+ORG,contemplation,1
+ORG,the house of pipin,1
+ORG,aniou,1
+ORG,beneuent,1
+ORG,monarches and commonweals,1
+ORG,cantons of the swissers,1
+ORG,the cantons of the swissars,1
+ORG,paulus aemylius,1
+ORG,senatus,1
+ORG,reipublicae dictatorem liuius lib,1
+ORG,capets,1
+ORG,briberie & corruption,1
+ORG,champion,1
+ORG,procurours of the common,1
+ORG,rhaguse,1
+ORG,wealth &,1
+ORG,theatre,1
+ORG,cruell death,1
+ORG,harmodius,1
+ORG,the athenian commonweale,1
+ORG,loraine,1
+ORG,callisthenes,1
+ORG,simplicius,1
+ORG,the lacedemonian commonweale,1
+ORG,questors,1
+ORG,gracchies,1
+ORG,lysimachides,1
+ORG,bee enuied,1
+ORG,netherlanders,1
+ORG,in∣dia,1
+ORG,bathes and temples,1
+ORG,"patricians, & senators",1
+ORG,al the,1
+ORG,arbitrators,1
+ORG,clokes or cassockes,1
+ORG,craco∣uia,1
+ORG,knights of the coun∣try,1
+ORG,the nobility of italy ad∣dict,1
+ORG,citizens and burgesses,1
+ORG,edward of carnaruan,1
+ORG,prince of wales,1
+ORG,edward the second,1
+ORG,nobilitas,1
+ORG,gentlemen or nobility,1
+ORG,"knights, esquires",1
+ORG,senate of parlament,1
+ORG,yeomanrie,1
+ORG,iuries and inquests,1
+ORG,sciences and philosophie,1
+ORG,anacharsis,1
+ORG,mysi,1
+ORG,the agaui milke mares,1
+ORG,the kingdomes of europe,1
+ORG,calling of christianitie,1
+ORG,grandfathers,1
+ORG,the persian merchants,1
+ORG,baulmes,1
+ORG,heauens beauties clouds,1
+ORG,wonders,1
+ORG,flammes of fire,1
+ORG,substance,1
+ORG,hells fire,1
+ORG,gods wrath,1
+ORG,eyes,1
+ORG,the sonnes of men,1
+ORG,spoyles,1
+ORG,hells fyre,1
+ORG,apenine,1
+ORG,fassiha,1
+ORG,fes,1
+ORG,sea & at,1
+ORG,"& house, & land, & bewty",1
+ORG,sa∣uiour,1
+ORG,tarentum,1
+ORG,aemilius,1
+ORG,"copper, iron",1
+ORG,landlords,1
+ORG,vniversities,1
+ORG,cornewall,1
+ORG,state of eng∣land,1
+ORG,carpathie,1
+ORG,saffron,1
+ORG,territory,1
+ORG,bishopricke and prebendaries of italy,1
+ORG,knights of rome,1
+ORG,haven townes,1
+ORG,halls,1
+ORG,realmes of europe,1
+ORG,warres,1
+ORG,cloths,1
+ORG,some office of lieutenantship,1
+ORG,mosco,1
+ORG,lawes and government,1
+ORG,coffers,1
+ORG,tyrannies,1
+ORG,cornicolo,1
+ORG,art and industry,1
+ORG,art,1
+ORG,noua hispania & perù,1
+ORG,the pepper of cocin,1
+ORG,marchandize,1
+ORG,the artificers & artes,1
+ORG,magnifi∣cency,1
+ORG,speaketh,1
+ORG,al princes,1
+ORG,"bearebaytings, bulbaytings",1
+ORG,cockefightings,1
+ORG,manie,1
+ORG,beautie & blesse,1
+ORG,giue health,1
+ORG,gulfe,1
+ORG,crownes &,1
+ORG,christes,1
+ORG,childrē,1
+ORG,lord,1
+ORG,seruant,1
+ORG,"the world, wife, life",1
+ORG,lu k &,1
+ORG,euesdroppers of state,1
+ORG,herod the king,1
+ORG,the queene of ilands,1
+ORG,elues,1
+ORG,elizium,1
+ORG,inland,1
+ORG,isidore,1
+ORG,"lawes, & destroy",1
+ORG,cm̄on,1
+ORG,"congregation, & common-wealth",1
+ORG,"cicer , & lefte",1
+ORG,"the earle of leicester, &",1
+ORG,the iland of inuen,1
+ORG,wisdome & care,1
+ORG,"alexander, hanniball, hector, a∣chilles",1
+ORG,supper,1
+ORG,vvitches and sorcerers,1
+ORG,religion and learning,1
+ORG,athence,1
+ORG,mine & thine,1
+ORG,thou art carelesse & remisse,1
+ORG,"lords and subiects, maisters &",1
+ORG,dial and clocks,1
+ORG,the cōmon people & ar∣tificers,1
+ORG,"the mo∣ther, & engendered",1
+ORG,phisitions,1
+ORG,the virgin the king eternall,1
+ORG,"temple, citie and land: wealth & pride",1
+ORG,the court of rich craesus,1
+ORG,"athanasius, chrisostome,",1
+ORG,"wealth, & monasteries",1
+ORG,diuells,1
+ORG,the land gyges,1
+ORG,ho∣linesse,1
+ORG,idem,1
+ORG,distinguit,1
+ORG,gratia,1
+ORG,ezech,1
+ORG,etsi,1
+ORG,bruerinus,1
+ORG,miser abstinct & timet vti her,1
+ORG,"dogs, & hun∣ting nagges",1
+ORG,dogs,1
+ORG,emanibus,1
+ORG,cō∣mon,1
+ORG,schollars,1
+ORG,learning,1
+ORG,istas & bullas & puellaria spectacula comparari,1
+ORG,law∣yer,1
+ORG,"suitzers, & the vnited provinces",1
+ORG,soli,1
+ORG,aut licentiati adsciscuntur &c chinenses,1
+ORG,loisij,1
+ORG,xenoph,1
+ORG,benè qui,1
+ORG,lipsius,1
+ORG,methredate,1
+ORG,benè,1
+ORG,merci∣lesse,1
+ORG,ape,1
+ORG,ge,1
+ORG,benefacit,1
+ORG,commentaries,1
+ORG,cremera,1
+ORG,tribuns,1
+ORG,crtaine,1
+ORG,priest,1
+ORG,tuscanes,1
+ORG,"king, & hurt",1
+ORG,mute∣nie,1
+ORG,"cittizens, & the vse",1
+ORG,"paine, & so",1
+ORG,lawgiuer,1
+ORG,the new testament,1
+ORG,ephes,1
+ORG,vain∣glo,1
+ORG,callings,1
+ORG,rebellion,1
+ORG,murtherer,1
+ORG,homicide,1
+ORG,mansslaughter,1
+ORG,the prince of orange,1
+ORG,muskettiers,1
+ORG,lower-house,1
+ORG,the roman religion,1
+ORG,vpper-house,1
+ORG,a vestal nunne,1
+ORG,honour &,1
+ORG,learned,1
+ORG,normanes,1
+ORG,embassie,1
+ORG,the emperour charles the fifth,1
+ORG,controller,1
+ORG,the kings house,1
+ORG,guzman,1
+ORG,the english taffique,1
+ORG,the dukes of burgundy,1
+ORG,the earle of leicester,1
+ORG,sempil,1
+ORG,mint,1
+ORG,the king her sonne,1
+ORG,dessignes,1
+ORG,bay∣on,1
+ORG,hymens,1
+ORG,fu∣gitiues,1
+ORG,mac-gillespike,1
+ORG,diuines,1
+ORG,mariner,1
+ORG,saylors,1
+ORG,ducats,1
+ORG,knowne the dukes,1
+ORG,the protestants religion,1
+ORG,nether∣lands,1
+ORG,communalty,1
+ORG,the signes & seales,1
+ORG,celestine,1
+ORG,papacy,1
+ORG,eurpoe,1
+ORG,coasts of america,1
+ORG,finches,1
+ORG,temporall,1
+ORG,loialty,1
+ORG,vessels,1
+ORG,the kingdome of england,1
+ORG,vizard,1
+ORG,the athenian pisistratus,1
+ORG,danuers,1
+ORG,dunkerke,1
+ORG,de iure,1
+ORG,clement▪,1
+ORG,iulius,1
+ORG,romane citizens as allies,1
+ORG,ultvs,1
+ORG,armis,1
+ORG,greedie avarice,1
+ORG,the gaulois provinces,1
+ORG,ambrones,1
+ORG,brets,1
+ORG,normandie to england,1
+ORG,normandie,1
+ORG,"citizens, free-borne",1
+ORG,nobilitie bee,1
+ORG,office,1
+ORG,fenten-gollan,1
+ORG,clerks,1
+ORG,the histories of eng∣land,1
+ORG,justice of england,1
+ORG,wina,1
+ORG,ke∣nelwalch,1
+ORG,warnford,1
+ORG,adam de portu,1
+ORG,ptolomee,1
+ORG,noiomagvs,1
+ORG,christs-church,1
+ORG,humanitie,1
+ORG,dorsettiae,1
+ORG,qui,1
+ORG,honoris caussa pie posuit,1
+ORG,muneribus,1
+ORG,aediles,1
+ORG,quaestors,1
+ORG,corporations and companies,1
+ORG,church of,1
+ORG,revenewes,1
+ORG,hertings,1
+ORG,"literature, religion",1
+ORG,the barons of wake and estotevile:,1
+ORG,asheby mares,1
+ORG,the greis marquesse dorset,1
+ORG,malmesbury,1
+ORG,the lords of wales,1
+ORG,scots,1
+ORG,bathes,1
+ORG,mowbraies,1
+ORG,threske,1
+ORG,gaunt,1
+ORG,cokarmouth,1
+ORG,the earles of northumberland,1
+ORG,the church of simond∣burne,1
+ORG,dido at carthage,1
+ORG,dundee,1
+ORG,inlanders,1
+ORG,old,1
+ORG,kinsale,1
+ORG,"vicount butiphant, & for",1
+ORG,the imperiall crowne of england,1
+ORG,kil-mallo,1
+ORG,barons of england,1
+ORG,the state of the kingdome,1
+ORG,tinmouth,1
+ORG,finga-cester,1
+ORG,tithings,1
+ORG,decimes,1
+ORG,the imbargo with spaine,1
+ORG,"ocean, & is",1
+ORG,pilcherd,1
+ORG,nothern potentates,1
+ORG,chauncery,1
+ORG,arcanum,1
+ORG,cornubia rome,1
+ORG,the bishop of cornwals see,1
+ORG,the countie assizes,1
+ORG,commodi∣ties,1
+ORG,portugall and spaine,1
+ORG,naturall,1
+ORG,the originall of nations,1
+ORG,bachelor,1
+ORG,the arch-bishop,1
+ORG,page,1
+ORG,catayes,1
+ORG,basilius,1
+ORG,samson carrasco,1
+ORG,mazal,1
+ORG,amazon,1
+ORG,cablan,1
+ORG,pegu,1
+ORG,alambre,1
+ORG,zeilan,1
+ORG,pineda,1
+ORG,socatra calicut,1
+ORG,church house,1
+ORG,gallia,1
+ORG,flanders artois hanalt,1
+ORG,manor-house,1
+ORG,cambray,1
+ORG,tournay,1
+ORG,antony,1
+ORG,the red sea red sea,1
+ORG,hollander,1
+ORG,cordovan,1
+ORG,rio,1
+ORG,coruo,1
+ORG,maries,1
+ORG,caxas,1
+ORG,zeilon,1
+ORG,hugh crompton richard,1
+ORG,the king command and,1
+ORG,bantams,1
+ORG,damack,1
+ORG,the dutch house,1
+ORG,vzbeck,1
+ORG,road,1
+ORG,chau,1
+ORG,fleet,1
+ORG,machian,1
+ORG,ski^fe,1
+ORG,ranichand,1
+ORG,oudee,1
+ORG,bazar,1
+ORG,gengomar,1
+ORG,swally,1
+ORG,durbar,1
+ORG,the east-india,1
+ORG,rupies,1
+ORG,normahell,1
+ORG,pepwell,1
+ORG,callicute,1
+ORG,aligant,1
+ORG,the turk army,1
+ORG,the persian flee,1
+ORG,brampoore,1
+ORG,court normahal,1
+ORG,grinins,1
+ORG,prigany,1
+ORG,helena,1
+ORG,barga^ne,1
+ORG,italy france italy,1
+ORG,christendom the turk,1
+ORG,the persian moor,1
+ORG,calico drug,1
+ORG,aleppo alexandria constantinople,1
+ORG,charatza,1
+ORG,morsel piper o,1
+ORG,ulysses in ithaca,1
+ORG,lampa doria,1
+ORG,ayton,1
+ORG,persia cotolusa,1
+ORG,tartar,1
+ORG,permia,1
+ORG,cazan fifteen league,1
+ORG,poupe,1
+ORG,chifu,1
+ORG,taell,1
+ORG,calempluys,1
+ORG,prometor,1
+ORG,faxiba,1
+ORG,the china interpreter,1
+ORG,sciantum,1
+ORG,chinchiamfu,1
+ORG,chiutaiso,1
+ORG,colao,1
+ORG,furio,1
+ORG,naganzosu,1
+ORG,cia,1
+ORG,vasilowich,1
+ORG,simeon,1
+ORG,borisodanova,1
+ORG,samoiedia,1
+ORG,godonova,1
+ORG,nogaiens,1
+ORG,mosches,1
+ORG,cercasian,1
+ORG,hord,1
+ORG,galga,1
+ORG,reeb,1
+ORG,meredith,1
+ORG,genau owyn guynedd,1
+ORG,oquiache,1
+ORG,henrique guarces,1
+ORG,vares,1
+ORG,charca,1
+ORG,ferrand cortes,1
+ORG,guasca,1
+ORG,arauco,1
+ORG,piscocones,1
+ORG,chinchasuyo,1
+ORG,collasuyo,1
+ORG,pearl jewel drug,1
+ORG,ananas,1
+ORG,wattipa,1
+ORG,caupo,1
+ORG,the peake in staffordshire and darbyshire,1
+ORG,pockiero,1
+ORG,m^dler,1
+ORG,terra-lemnia,1
+ORG,porphyry,1
+ORG,the barbarian clear,1
+ORG,atourassap,1
+ORG,parley,1
+ORG,de puerco,1
+ORG,alonso de soto,1
+ORG,coquinbo,1
+ORG,cassiamalca,1
+ORG,fernand,1
+ORG,vincents,1
+ORG,muyupampa,1
+ORG,the snowy hill,1
+ORG,raymipampa,1
+ORG,cascuyunca,1
+ORG,alu^rado,1
+ORG,manco inca,1
+ORG,carruco,1
+ORG,queu^nes,1
+ORG,marianes,1
+ORG,maliacones,1
+ORG,mesquiquez,1
+ORG,toupin,1
+ORG,marakas,1
+ORG,wer^,1
+ORG,ocanna,1
+ORG,angra angra,1
+ORG,bresyl,1
+ORG,tercera,1
+ORG,villa de,1
+ORG,vitamussack,1
+ORG,arbot-wise,1
+ORG,popper,1
+ORG,alcazar de villa,1
+ORG,roderigo de fuentes,1
+ORG,donen,1
+ORG,savoy,1
+ORG,cooper,1
+ORG,smith netmaker rope,1
+ORG,the catholic army,1
+ORG,catholic army,1
+ORG,puente de snaco,1
+ORG,cadiz to cadiz,1
+ORG,cornelius tacitus,1
+ORG,merricke,1
+ORG,hannibal scipio caesar,1
+ORG,villa villa (@),1
+ORG,the holland squadron contrary,1
+ORG,brasill,1
+ORG,africanus,1
+ORG,vmen giunaibe,1
+ORG,goletta,1
+ORG,egypt barbaria,1
+ORG,vmmelhefen,1
+ORG,ummelhefen,1
+ORG,milkes,1
+ORG,hucba,1
+ORG,hutmen califa,1
+ORG,rome,1
+ORG,agadez,1
+ORG,bilbesh,1
+ORG,catara,1
+ORG,alchan,1
+ORG,cabro de matto,1
+ORG,bendas,1
+ORG,the king house,1
+ORG,zendadi,1
+ORG,margarete,1
+ORG,gaspar,1
+ORG,lopez don piedro,1
+ORG,gasparo,1
+ORG,broome,1
+ORG,iconium,1
+ORG,noradine,1
+ORG,coricen,1
+ORG,saladine,1
+ORG,marchisius,1
+ORG,calipha,1
+ORG,onuphrius,1
+ORG,persiaes justice,1
+ORG,isaias machir,1
+ORG,babylon senaar,1
+ORG,russia vngaria,1
+ORG,psianki buria longobardia,1
+ORG,emanuel meveses,1
+ORG,defterdar,1
+ORG,alexandretta,1
+ORG,mention newbury,1
+ORG,goa,1
+ORG,the naichus of tangaor,1
+ORG,bambus,1
+ORG,co^^ly,1
+ORG,cabaia,1
+ORG,pots,1
+ORG,cadiselker,1
+ORG,obsidionall,1
+ORG,nauall,1
+ORG,ciuicall,1
+ORG,caluary,1
+ORG,viuificabis,1
+ORG,cato censorius,1
+ORG,whi^,1
+ORG,centurion,1
+ORG,the empresse truth,1
+ORG,ruler of brutany,1
+ORG,lud,1
+ORG,calfe,1
+ORG,buffoon,1
+ORG,windsor-castle,1
+ORG,forrainers,1
+ORG,subsidie,1
+ORG,tames,1
+ORG,bank,1
+ORG,vaebridge,1
+ORG,colbrooke,1
+ORG,the court of great oceanus,1
+ORG,arthurs,1
+ORG,amyens,1
+ORG,herrings,1
+ORG,commonwealth of valence,1
+ORG,auarice,1
+ORG,"apostles, martyrs, confessors*",1
+ORG,sufficiency,1
+ORG,the command of the seas,1
+ORG,the vena porta of wealth,1
+ORG,this honourable house,1
+ORG,an office,1
+ORG,parturiunt,1
+ORG,wherfore lawes,1
+ORG,the mountaines of lion,1
+ORG,theere,1
+ORG,chieftaines of church,1
+ORG,"citie, court, country, church",1
+ORG,covetous,1
+ORG,"corruption, extortion, oppression",1
+ORG,tithe,1
+ORG,curate,1
+ORG,avgvstvs,1
+ORG,citizens and allies,1
+ORG,obedience,1
+ORG,outgrowne wildernesse,1
+ORG,lions,1
+ORG,augustus caesar,1
+ORG,the confines of arabia,1
+ORG,the romain church,1
+ORG,spartanes,1
+ORG,thitico,1
+ORG,choragi,1
+ORG,pastimes,1
+ORG,the iudges,1
+ORG,nine princes,1
+ORG,this iudiciall astrology,1
+ORG,honour or office,1
+ORG,the magistrate of inter regnum,1
+ORG,writinges,1
+ORG,the king of ierusalem,1
+ORG,the goddesse ceres,1
+ORG,common-wealth,1
+ORG,the oldest men,1
+ORG,warriours,1
+ORG,maisters and commanders,1
+ORG,legation,1
+ORG,gouernment of athens,1
+ORG,beggers of the cittie:,1
+ORG,wel knowing,1
+ORG,reuenge,1
+ORG,the romaine senate,1
+ORG,merchandizes,1
+ORG,thefte,1
+ORG,sexes,1
+ORG,al sicknesse,1
+ORG,bee a beast,1
+ORG,the kinges of lacedemonia,1
+ORG,octauius augustus,1
+ORG,oratour,1
+ORG,the romaines greatnesse,1
+ORG,handy,1
+ORG,switzers,1
+ORG,wil command,1
+ORG,comparison,1
+ORG,image,1
+ORG,councellour,1
+ORG,corrupter of nero,1
+ORG,flatterers,1
+ORG,magnificence,1
+ORG,catterpillers of a common-wealth,1
+ORG,his maiesties gracious letters patents,1
+ORG,ofaurum & argen•um,1
+ORG,the supreme magistrate,1
+ORG,erasm,1
+ORG,groomes,1
+MONEY,six penny,15
+MONEY,eight penny,9
+MONEY,a penny,7
+MONEY,three penny,4
+MONEY,thirty penny,4
+MONEY,three half penny,4
+MONEY,one penny,3
+MONEY,one half penny,2
+MONEY,three dollar,2
+MONEY,between sixteen penny,2
+MONEY,twenty penny,2
+MONEY,four penny,2
+MONEY,three hundred eleven thousand three hundred,2
+MONEY,three hundred thousand pounds,1
+MONEY,some fifteen penny,1
+MONEY,some two dollar,1
+MONEY,3 mark,1
+MONEY,three hundred dollar,1
+MONEY,nine dollar,1
+MONEY,two dollar,1
+MONEY,six dollar,1
+MONEY,five hundred dollar,1
+MONEY,yearly seven thousand thousand,1
+MONEY,500 dollar,1
+MONEY,5000 dollar,1
+MONEY,1800000 dollar,1
+MONEY,ten penny,1
+MONEY,as common as penny,1
+MONEY,twenty five dollar,1
+MONEY,seventy and six million,1
+MONEY,twelve penny,1
+NORP,christian,604
+NORP,indian,312
+NORP,french,163
+NORP,english,162
+NORP,german,125
+NORP,persian,124
+NORP,venetians,99
+NORP,spanish,89
+NORP,italian,86
+NORP,mans,82
+NORP,tunis,73
+NORP,greek,68
+NORP,dutch,62
+NORP,spaniard,58
+NORP,egyptian,58
+NORP,venetian,54
+NORP,romans,47
+NORP,arabian,42
+NORP,irish,39
+NORP,african,38
+NORP,christians,37
+NORP,latin,26
+NORP,spaniards,25
+NORP,roman,24
+NORP,townes,24
+NORP,decan,23
+NORP,catholic,22
+NORP,vulcan,21
+NORP,jewish,21
+NORP,lacedemonians,18
+NORP,christianity,16
+NORP,turkish,16
+NORP,mahometan,16
+NORP,scythian,15
+NORP,aleppo,15
+NORP,italie,13
+NORP,orenoque,13
+NORP,christs,12
+NORP,arab,12
+NORP,mexican,12
+NORP,plebeian,11
+NORP,al,11
+NORP,persians,11
+NORP,phrygian,11
+NORP,european,11
+NORP,mahometans,11
+NORP,armenian,11
+NORP,jew,10
+NORP,essex,10
+NORP,sauiour,10
+NORP,papists,10
+NORP,libyan,10
+NORP,asian,10
+NORP,physitian,10
+NORP,muslims,10
+NORP,claudian,9
+NORP,hurtfull,9
+NORP,ostadar,9
+NORP,belgian,9
+NORP,carthaginians,9
+NORP,baucamont,9
+NORP,chinese,9
+NORP,grecian,8
+NORP,captaines,8
+NORP,turks,8
+NORP,indians,8
+NORP,athenians,8
+NORP,bramenes,8
+NORP,barbarians,7
+NORP,infidels,7
+NORP,germans,7
+NORP,ethiopian,7
+NORP,thou,7
+NORP,protestants,7
+NORP,scottish,7
+NORP,polonian,7
+NORP,perimal,7
+NORP,pocones,7
+NORP,chans,7
+NORP,antiochus,6
+NORP,parents,6
+NORP,hyrcanian,6
+NORP,poaeneian,6
+NORP,sorean,6
+NORP,barnes,6
+NORP,wyve,6
+NORP,athenian,6
+NORP,british,6
+NORP,claudius,6
+NORP,prestegian,6
+NORP,popayan,6
+NORP,american,6
+NORP,iwarawaqueri,6
+NORP,pattan,6
+NORP,vespasian,5
+NORP,italians,5
+NORP,lacedaemonians,5
+NORP,solimans,5
+NORP,nourish,5
+NORP,assyrian,5
+NORP,graecians,5
+NORP,seeketh,5
+NORP,merchants,5
+NORP,ptolemy,5
+NORP,ishmael,5
+NORP,arabic,5
+NORP,han,5
+NORP,womans,5
+NORP,beasts,5
+NORP,cambaia,5
+NORP,plebeians,5
+NORP,lucan,4
+NORP,iesus,4
+NORP,campe,4
+NORP,confederates,4
+NORP,scithians,4
+NORP,iew,4
+NORP,mahumetans,4
+NORP,physitians,4
+NORP,macedonians,4
+NORP,knavish,4
+NORP,catiline,4
+NORP,iland,4
+NORP,sepulchre,4
+NORP,englands,4
+NORP,nunnes,4
+NORP,priests,4
+NORP,arrian,4
+NORP,dutchman,4
+NORP,bacan,4
+NORP,in^^^,4
+NORP,europaean,4
+NORP,berry,4
+NORP,l l 1614,4
+NORP,highnesse,4
+NORP,normans,4
+NORP,east indian,4
+NORP,fishing,4
+NORP,troian,3
+NORP,cavendish,3
+NORP,republique,3
+NORP,magistracie,3
+NORP,ottoman,3
+NORP,ambassadour,3
+NORP,holinesse,3
+NORP,demosthenes,3
+NORP,albertus,3
+NORP,chaldeans,3
+NORP,egyptians,3
+NORP,russian,3
+NORP,parthians,3
+NORP,phisitians,3
+NORP,tobias,3
+NORP,lacedaemonian,3
+NORP,moses,3
+NORP,lacedemonian,3
+NORP,carthaginian,3
+NORP,prophesie,3
+NORP,rutilians,3
+NORP,patricians,3
+NORP,norimbergians,3
+NORP,austrian,3
+NORP,aegyptians,3
+NORP,venecians,3
+NORP,sarmatian,3
+NORP,carnatian,3
+NORP,carpatian,3
+NORP,horsemans,3
+NORP,romaine,3
+NORP,dealeth,3
+NORP,arcadians,3
+NORP,princesse,3
+NORP,candish,3
+NORP,sylla,3
+NORP,patritians,3
+NORP,britans,3
+NORP,idalcan,3
+NORP,decans,3
+NORP,bannian,3
+NORP,mechonacan,3
+NORP,scylla,2
+NORP,writers,2
+NORP,cam,2
+NORP,oratour,2
+NORP,hebrew,2
+NORP,principalitie,2
+NORP,iustinian,2
+NORP,sforza,2
+NORP,ferrarese,2
+NORP,famagosta,2
+NORP,amaranthus,2
+NORP,ixion,2
+NORP,milkwhite,2
+NORP,olympus,2
+NORP,pylian,2
+NORP,seigniories,2
+NORP,shamelesse,2
+NORP,philistims,2
+NORP,popish,2
+NORP,physicians,2
+NORP,hamans,2
+NORP,christ,2
+NORP,aristocracie,2
+NORP,thebans,2
+NORP,honour,2
+NORP,cottage,2
+NORP,oliue,2
+NORP,bellarmine,2
+NORP,babylonian,2
+NORP,caldean,2
+NORP,amazonian,2
+NORP,assyrians,2
+NORP,pichino,2
+NORP,elmaheli,2
+NORP,carovans,2
+NORP,muachih,2
+NORP,octauian,2
+NORP,mathias,2
+NORP,chaldean,2
+NORP,bulgarians,2
+NORP,ciuilians,2
+NORP,vniuersitie,2
+NORP,arabians,2
+NORP,whereunto,2
+NORP,harbour,2
+NORP,palatines,2
+NORP,castellans,2
+NORP,bellovacians,2
+NORP,sabaudian,2
+NORP,mediolanians,2
+NORP,carrariensians,2
+NORP,scaligerians,2
+NORP,galeatians,2
+NORP,sarazen,2
+NORP,giueth,2
+NORP,pallazzo,2
+NORP,parma,2
+NORP,politique,2
+NORP,poles,2
+NORP,herodian,2
+NORP,appian,2
+NORP,megarians,2
+NORP,adrian,2
+NORP,albanians,2
+NORP,mexicans,2
+NORP,salomon,2
+NORP,saracen,2
+NORP,surian,2
+NORP,arian,2
+NORP,iemoglan,2
+NORP,adonis,2
+NORP,syrian,2
+NORP,albanian,2
+NORP,hegira,2
+NORP,caraian,2
+NORP,caindu,2
+NORP,floridian,2
+NORP,pinchao,2
+NORP,pizarros,2
+NORP,perwian,2
+NORP,guaiacan,2
+NORP,merwan,2
+NORP,muslim,2
+NORP,souldiers,2
+NORP,achaeans,2
+NORP,spaneards,2
+NORP,chaldee,2
+NORP,iewish,2
+NORP,hebrew hon,2
+NORP,timons,2
+NORP,canaries,2
+NORP,saxons,2
+NORP,soueraignes,2
+NORP,fabulist,2
+NORP,steeds,2
+NORP,alchymists,2
+NORP,poets,2
+NORP,romish,2
+NORP,estates,2
+NORP,aristocratique,2
+NORP,popular,2
+NORP,lacedemoni∣ans,2
+NORP,iapan,2
+NORP,smirnean,2
+NORP,sardian,2
+NORP,familie,2
+NORP,inhabitants,2
+NORP,tharshish,2
+NORP,mahomet,2
+NORP,crise,2
+NORP,dominons,2
+NORP,bachian,2
+NORP,tessilims,2
+NORP,zogdian,2
+NORP,aly,2
+NORP,tamerlans,2
+NORP,conchalis,2
+NORP,bonzian,2
+NORP,juan,2
+NORP,marans,2
+NORP,chasib,2
+NORP,salhia,2
+NORP,chika,2
+NORP,magistrates,2
+NORP,statute,2
+NORP,val^etinian,1
+NORP,carnarvan,1
+NORP,chester john,1
+NORP,zores,1
+NORP,fecialians,1
+NORP,rules,1
+NORP,signiours,1
+NORP,videri,1
+NORP,proverb,1
+NORP,entertaine,1
+NORP,halteth,1
+NORP,truth,1
+NORP,ancestours,1
+NORP,sacceans,1
+NORP,lauretans,1
+NORP,iustinians,1
+NORP,thracian,1
+NORP,almaine,1
+NORP,iustiniano,1
+NORP,vincenzans,1
+NORP,paduans,1
+NORP,italiethe,1
+NORP,monasterie,1
+NORP,ionian,1
+NORP,maximillian,1
+NORP,fusts,1
+NORP,uenetian,1
+NORP,baylife,1
+NORP,bashas,1
+NORP,calergians,1
+NORP,ottomans,1
+NORP,gloriousthe,1
+NORP,fortes,1
+NORP,holynesse,1
+NORP,musitians,1
+NORP,caezar,1
+NORP,satur,1
+NORP,elysian,1
+NORP,lemnos,1
+NORP,arabian jew,1
+NORP,phillis,1
+NORP,hippocrates,1
+NORP,brokers indians,1
+NORP,callis,1
+NORP,ermines,1
+NORP,sables,1
+NORP,danish,1
+NORP,berzelay,1
+NORP,aegiptians,1
+NORP,syrians,1
+NORP,themistian,1
+NORP,plentie,1
+NORP,lu^uria,1
+NORP,demensans,1
+NORP,non^,1
+NORP,legendarians,1
+NORP,adiumenta,1
+NORP,landlords,1
+NORP,admireth,1
+NORP,gyants,1
+NORP,pecuniae,1
+NORP,thou diddest,1
+NORP,bever,1
+NORP,miletum,1
+NORP,canonists,1
+NORP,foren,1
+NORP,islanders,1
+NORP,chests,1
+NORP,apples,1
+NORP,tonian,1
+NORP,herians,1
+NORP,carrauans,1
+NORP,tunnes,1
+NORP,iuncke,1
+NORP,charibdis,1
+NORP,carnalist,1
+NORP,patanians,1
+NORP,mosque,1
+NORP,sertorius,1
+NORP,phocian,1
+NORP,oracle,1
+NORP,sectists,1
+NORP,hermotimus,1
+NORP,leuconians,1
+NORP,carians,1
+NORP,stratoes,1
+NORP,thysander,1
+NORP,cyprian,1
+NORP,youth,1
+NORP,gulphish,1
+NORP,hempe,1
+NORP,tobits,1
+NORP,pharaoh,1
+NORP,mirian,1
+NORP,publicans,1
+NORP,achitophels,1
+NORP,psalmist,1
+NORP,vorstius,1
+NORP,babels,1
+NORP,multis,1
+NORP,cstristian,1
+NORP,common^,1
+NORP,maedian,1
+NORP,tiberius,1
+NORP,domitian,1
+NORP,ladies,1
+NORP,flaunders,1
+NORP,cymbrians,1
+NORP,cyrenians,1
+NORP,satisfie,1
+NORP,mooueth,1
+NORP,ptolemey,1
+NORP,francisco,1
+NORP,hedeg,1
+NORP,mecnasa,1
+NORP,tezarin,1
+NORP,mount haugustian,1
+NORP,segelmese,1
+NORP,bezin,1
+NORP,circassian,1
+NORP,mutesib,1
+NORP,nilus,1
+NORP,meshudi,1
+NORP,dalemians,1
+NORP,the persian indian,1
+NORP,melchia,1
+NORP,cobtini,1
+NORP,arabian persian,1
+NORP,ganges,1
+NORP,epiphanie,1
+NORP,shipp,1
+NORP,chimera,1
+NORP,frenchman,1
+NORP,latine,1
+NORP,ieronimus,1
+NORP,beroaldus,1
+NORP,thessalian,1
+NORP,trojans,1
+NORP,amplifie,1
+NORP,campanes,1
+NORP,sicilian,1
+NORP,rhodians,1
+NORP,philodelphus,1
+NORP,senatum,1
+NORP,samaritans,1
+NORP,hebrewes,1
+NORP,sanhedrin,1
+NORP,herodotus,1
+NORP,bydus,1
+NORP,philippolis,1
+NORP,portugese,1
+NORP,ceruius,1
+NORP,chimaera,1
+NORP,crabs,1
+NORP,polititians,1
+NORP,coozeners,1
+NORP,con^,1
+NORP,astrologians,1
+NORP,trojan,1
+NORP,mahumetists,1
+NORP,brittan,1
+NORP,iewes,1
+NORP,spaines,1
+NORP,castillans,1
+NORP,massilians,1
+NORP,chaldaeans,1
+NORP,angoria,1
+NORP,triumvirat,1
+NORP,historie,1
+NORP,ioannits,1
+NORP,antichrists,1
+NORP,candia,1
+NORP,ororke,1
+NORP,cavan,1
+NORP,clancan,1
+NORP,obryans,1
+NORP,irishman,1
+NORP,ennius,1
+NORP,paese,1
+NORP,stoade,1
+NORP,clownish,1
+NORP,neapolitan,1
+NORP,marseile,1
+NORP,schwaben,1
+NORP,posthumus,1
+NORP,valesian,1
+NORP,hanno,1
+NORP,emilij,1
+NORP,whosoeuer,1
+NORP,russians,1
+NORP,stockfish,1
+NORP,priuy,1
+NORP,silesians,1
+NORP,methodus,1
+NORP,iulian,1
+NORP,iohn cuspinian,1
+NORP,africans,1
+NORP,organs,1
+NORP,herods,1
+NORP,laodicians,1
+NORP,essaeians,1
+NORP,essenians,1
+NORP,roman clergy,1
+NORP,freeman,1
+NORP,vrgeth,1
+NORP,noorish,1
+NORP,physician,1
+NORP,cankers,1
+NORP,ephesians,1
+NORP,secular,1
+NORP,communitie,1
+NORP,medius,1
+NORP,sardinians,1
+NORP,atreus,1
+NORP,galatians,1
+NORP,mese,1
+NORP,theaters,1
+NORP,cnidians,1
+NORP,protogenes,1
+NORP,dorian,1
+NORP,barbarian,1
+NORP,hesiodus,1
+NORP,history,1
+NORP,guardians,1
+NORP,combats,1
+NORP,percians,1
+NORP,edmund,1
+NORP,margarite,1
+NORP,margurite,1
+NORP,benedictine,1
+NORP,covetousnesse,1
+NORP,holy,1
+NORP,foelix,1
+NORP,covenants,1
+NORP,hus,1
+NORP,scythians,1
+NORP,phocians,1
+NORP,spartans,1
+NORP,thracians,1
+NORP,aetolians,1
+NORP,multitude,1
+NORP,eleans,1
+NORP,messenians,1
+NORP,outlandish,1
+NORP,europeans,1
+NORP,tuscans,1
+NORP,florentine,1
+NORP,inwards,1
+NORP,sea townes,1
+NORP,yarmouth,1
+NORP,peoples,1
+NORP,reans,1
+NORP,sicilians,1
+NORP,eucharist,1
+NORP,papacie,1
+NORP,moabites,1
+NORP,isma,1
+NORP,samnites,1
+NORP,atheists,1
+NORP,muffle,1
+NORP,porke,1
+NORP,lands,1
+NORP,noe,1
+NORP,wildnesse,1
+NORP,ister,1
+NORP,parish,1
+NORP,hollanders,1
+NORP,carthage∣nians,1
+NORP,iouinian,1
+NORP,britains,1
+NORP,nouatians,1
+NORP,ne∣storians,1
+NORP,sabellians,1
+NORP,ibidem,1
+NORP,realm,1
+NORP,souldans,1
+NORP,belge,1
+NORP,shepheards,1
+NORP,e∣gyptians,1
+NORP,english-saxons,1
+NORP,rivers,1
+NORP,birds,1
+NORP,harmony,1
+NORP,fines,1
+NORP,engin,1
+NORP,wil,1
+NORP,monopolitani∣ans,1
+NORP,swans,1
+NORP,mammonist,1
+NORP,sellers,1
+NORP,lawyers,1
+NORP,chyrurgians,1
+NORP,iaile,1
+NORP,roguery,1
+NORP,iaylers,1
+NORP,hackneymans,1
+NORP,cormorants,1
+NORP,fabian,1
+NORP,drabs,1
+NORP,coasts,1
+NORP,vn∣quiet,1
+NORP,affricans,1
+NORP,apolonians,1
+NORP,bacchus,1
+NORP,iapon,1
+NORP,iaponians,1
+NORP,sathans,1
+NORP,iudge,1
+NORP,th'arabian,1
+NORP,chri∣stian,1
+NORP,suffragans,1
+NORP,troians,1
+NORP,waxeth,1
+NORP,oceans,1
+NORP,iulip,1
+NORP,seuerus,1
+NORP,neighbours,1
+NORP,egypts,1
+NORP,sinne,1
+NORP,satans,1
+NORP,truths,1
+NORP,iu∣dians,1
+NORP,latines,1
+NORP,lewes,1
+NORP,polonians,1
+NORP,rossius,1
+NORP,pelopone∣sian,1
+NORP,argos,1
+NORP,commonweale,1
+NORP,neratius,1
+NORP,gram∣marians,1
+NORP,gala∣ctophagi,1
+NORP,engrosse,1
+NORP,itali∣ans,1
+NORP,wo∣men,1
+NORP,silkes,1
+NORP,alcedonian,1
+NORP,magi,1
+NORP,quintilian,1
+NORP,sophist,1
+NORP,cittizen,1
+NORP,sicyonians,1
+NORP,patrician,1
+NORP,fabians,1
+NORP,veians,1
+NORP,on∣lie,1
+NORP,meridian,1
+NORP,meets,1
+NORP,cler∣gy,1
+NORP,iceni,1
+NORP,armoricans,1
+NORP,nor∣mans,1
+NORP,artisans,1
+NORP,havens,1
+NORP,standerd,1
+NORP,mercians,1
+NORP,west saxons,1
+NORP,fennes,1
+NORP,complin,1
+NORP,watereth,1
+NORP,gornish,1
+NORP,totnes,1
+NORP,ve∣netians,1
+NORP,all european kingdom,1
+NORP,demesne,1
+NORP,floridans,1
+NORP,cilician,1
+NORP,zabaius,1
+NORP,tanassarin,1
+NORP,machian,1
+NORP,potan,1
+NORP,g^nner,1
+NORP,natal,1
+NORP,liquorish,1
+NORP,casans,1
+NORP,georgian,1
+NORP,astracan,1
+NORP,cascar,1
+NORP,north-east,1
+NORP,metheglin,1
+NORP,valachian,1
+NORP,cyngans,1
+NORP,boristhenes,1
+NORP,soltans,1
+NORP,niordur,1
+NORP,guayras,1
+NORP,mecho^acans,1
+NORP,carraks,1
+NORP,navile,1
+NORP,godwit,1
+NORP,bearneansian,1
+NORP,neustrian,1
+NORP,cornish,1
+NORP,dominican,1
+NORP,caesar,1
+NORP,guaicones,1
+NORP,epinitian,1
+NORP,twis,1
+NORP,alchan,1
+NORP,antiochia,1
+NORP,guido,1
+NORP,dominicans,1
+NORP,mustafa,1
+NORP,osman,1
+NORP,mogor,1
+NORP,franciscans,1
+NORP,rominos,1
+NORP,massapa,1
+NORP,calcos,1
+NORP,chandegrin bramenes,1
+NORP,arabs,1
+NORP,aske,1
+NORP,iob,1
+NORP,naamans,1
+NORP,candle,1
+NORP,danes,1
+NORP,chancellour,1
+NORP,brownists,1
+NORP,publique,1
+NORP,chiualrie,1
+NORP,bondmen,1
+NORP,praefectes,1
+NORP,ethique,1
+NORP,mylesian,1
+NORP,scipioe,1
+NORP,manners,1
+NORP,tamberlaine,1
+NORP,thebanes,1
+NORP,machiauillians,1
+NORP,councellours,1
+NORP,feasts,1
+NORP,sons,1
+NORP,goods,1
+NORP,sickmans,1
